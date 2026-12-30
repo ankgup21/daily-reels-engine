@@ -1,0 +1,48 @@
+{
+  "title": "Sample Lyric Reel",
+  "artist": "Replace With Your Song",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "",
+  "theme": {
+    "backgroundStart": "#0A0612",
+    "backgroundEnd": "#1A0F2E",
+    "accent": "#F472B6",
+    "accentSecondary": "#FBBF24",
+    "textPrimary": "#FFFFFF",
+    "textMuted": "rgba(255, 255, 255, 0.34)"
+  },
+  "lines": [
+    {
+      "startSec": 0,
+      "endSec": 3.5,
+      "text": "Raat ki khamoshi mein kuch khwaab jage"
+    },
+    {
+      "startSec": 3.5,
+      "endSec": 7,
+      "text": "Dheere dheere har saaya roshni ban gaya"
+    },
+    {
+      "startSec": 7,
+      "endSec": 10.5,
+      "text": "Jo baat labon tak aakar ruk gayi thi"
+    },
+    {
+      "startSec": 10.5,
+      "endSec": 14,
+      "text": "Aaj wahi dhun banke dil mein bas gayi"
+    },
+    {
+      "startSec": 14,
+      "endSec": 17.5,
+      "text": "Waqt ki raftaar chahe kitni bhi tez ho"
+    },
+    {
+      "startSec": 17.5,
+      "endSec": 21,
+      "text": "Yeh pal hamesha mere saath rahega"
+    }
+  ]
+}

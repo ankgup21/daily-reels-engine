@@ -1,0 +1,102 @@
+{
+  "title": "Nayi Bahu Ka Kitchen Rule",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 50.673,
+  "voiceoverSrc": "story/voiceover_master.wav",
+  "bgmSrc": "story/bgm_story.wav",
+  "sfx": [
+    {
+      "id": "key_clink",
+      "src": "story/sfx_key_clink.wav",
+      "timeSec": 4.908,
+      "volume": 0.7
+    },
+    {
+      "id": "bass_thud",
+      "src": "story/sfx_bass_thud.wav",
+      "timeSec": 5.688,
+      "volume": 0.62
+    },
+    {
+      "id": "paper_flip",
+      "src": "story/sfx_paper_flip.wav",
+      "timeSec": 23.066,
+      "volume": 0.64
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene1",
+      "image": "",
+      "label": "THE HOOK",
+      "caption": "Teesre hi din kitchen ki chaabi?! 🔑😳",
+      "subCaption": "",
+      "highlight": "chaabi?!",
+      "mood": "suspense",
+      "camera": "hook_zoom",
+      "startSec": 0.0,
+      "endSec": 5.628,
+      "voStartSec": 0.18,
+      "voDurationSec": 5.098
+    },
+    {
+      "id": "scene2",
+      "image": "",
+      "label": "CONFLICT",
+      "caption": "\"Is ghar me kitchen mere hisaab se chalta hai!\"",
+      "subCaption": "",
+      "highlight": "mere hisaab se",
+      "mood": "tense",
+      "camera": "tense_push",
+      "startSec": 5.628,
+      "endSec": 14.802,
+      "voStartSec": 5.948,
+      "voDurationSec": 8.434
+    },
+    {
+      "id": "scene3",
+      "image": "",
+      "label": "SUSPENSE",
+      "caption": "Sabko laga aaj jhagda pakka hai...",
+      "subCaption": "",
+      "highlight": "jhagda pakka",
+      "mood": "suspense_soft",
+      "camera": "slow_push",
+      "startSec": 14.802,
+      "endSec": 23.846,
+      "voStartSec": 15.082,
+      "voDurationSec": 8.314
+    },
+    {
+      "id": "scene4",
+      "image": "",
+      "label": "THE TWIST",
+      "caption": "Par us diary ne sab badal diya 🥺❤️",
+      "subCaption": "",
+      "highlight": "sab badal diya",
+      "mood": "emotional",
+      "camera": "emotional_drift",
+      "startSec": 23.846,
+      "endSec": 39.066,
+      "voStartSec": 24.126,
+      "voDurationSec": 14.49
+    },
+    {
+      "id": "scene5",
+      "image": "",
+      "label": "OUTRO",
+      "caption": "Part 2 ke liye Comment \"YES\" 👇",
+      "subCaption": "Ghar me aisi bahu honi chahiye ya nahi?",
+      "highlight": "\"YES\"",
+      "mood": "warm",
+      "camera": "pull_back",
+      "startSec": 39.066,
+      "endSec": 50.673,
+      "voStartSec": 39.286,
+      "voDurationSec": 10.337
+    }
+  ],
+  "ttsProvider": "edge (atempo 1.24x)"
+}

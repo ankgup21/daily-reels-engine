@@ -7,6 +7,10 @@
     "dev": "npx remotion studio src/index.ts",
     "audio": "python3 scripts/generate_audio.py",
     "render": "npx remotion render src/index.ts ReelComposition out/final_reel.mp4",
+    "render:lyric": "npx remotion render src/index.ts LyricVideo out/lyric_video.mp4",
+    "render:roblox": "npx remotion render src/index.ts RobloxLyricVideo out/roblox_lyric_video.mp4",
+    "render:story": "npx remotion render src/index.ts StoryReel out/saas_bahu_reel.mp4",
+    "audio:story": "python3 scripts/build_story_audio.py",
     "build": "npm run audio && npm run render",
     "typecheck": "tsc --noEmit"
   },

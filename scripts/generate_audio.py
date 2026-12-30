@@ -1,38 +1,46 @@
 #!/usr/bin/env python3
 """
-Generate public/voiceover.wav from src/data/reelData.json using Gemini API TTS.
+Generate public/voiceover.wav from src/data/reelData.json using either:
+  - edge-tts (default free fallback, voice: hi-IN-MadhurNeural, no API key needed)
+  - Gemini API TTS (google-genai SDK, model: gemini-2.5-flash-preview-tts)
 
 Requirements:
-    pip install google-genai python-dotenv
+    pip install edge-tts google-genai python-dotenv
 
 Usage:
-    python scripts/generate_audio.py
-    python scripts/generate_audio.py --dry-run
+    python3 scripts/generate_audio.py                          # Auto (env TTS_PROVIDER, Gemini if key set, else Edge)
+    python3 scripts/generate_audio.py --provider edge          # Free Edge TTS (hi-IN-MadhurNeural)
+    python3 scripts/generate_audio.py --provider gemini        # Gemini API TTS
+    python3 scripts/generate_audio.py --voice hi-IN-SwaraNeural
+    python3 scripts/generate_audio.py --dry-run
 """
 
 from __future__ import annotations
 
 import argparse
+import asyncio
 import base64
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import wave
 from pathlib import Path
 from typing import Tuple
 
 from dotenv import load_dotenv
-from google import genai
-from google.genai import types
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = ROOT_DIR / ".env"
 DATA_PATH = ROOT_DIR / "src" / "data" / "reelData.json"
 OUTPUT_PATH = ROOT_DIR / "public" / "voiceover.wav"
 
-DEFAULT_MODEL = "gemini-2.5-flash-preview-tts"
-DEFAULT_VOICE = "Kore"
+DEFAULT_GEMINI_MODEL = "gemini-2.5-flash-preview-tts"
+DEFAULT_GEMINI_VOICE = "Kore"
+DEFAULT_EDGE_VOICE = "hi-IN-MadhurNeural"
 DEFAULT_SAMPLE_RATE = 24000
 
 
@@ -57,19 +65,88 @@ def write_wav_file(output_path: Path, audio_bytes: bytes, mime_type: str) -> Non
         wf.writeframes(audio_bytes)
 
 
+def convert_mp3_to_wav(mp3_path: Path, wav_path: Path) -> None:
+    """Convert MP3 to 16-bit mono 24kHz WAV using ffmpeg (or macOS afconvert)."""
+    wav_path.parent.mkdir(parents=True, exist_ok=True)
+    if shutil.which("ffmpeg"):
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-loglevel",
+                "error",
+                "-i",
+                str(mp3_path),
+                "-ar",
+                str(DEFAULT_SAMPLE_RATE),
+                "-ac",
+                "1",
+                "-c:a",
+                "pcm_s16le",
+                str(wav_path),
+            ],
+            check=True,
+        )
+        return
+
+    if shutil.which("afconvert"):
+        subprocess.run(
+            [
+                "afconvert",
+                "-f",
+                "WAVE",
+                "-d",
+                f"LEI16@{DEFAULT_SAMPLE_RATE}",
+                "-c",
+                "1",
+                str(mp3_path),
+                str(wav_path),
+            ],
+            check=True,
+        )
+        return
+
+    sys.exit("ERROR: Neither ffmpeg nor afconvert found to convert Edge TTS MP3 to WAV.")
+
+
 def get_wav_duration_seconds(wav_path: Path) -> float:
     with wave.open(str(wav_path), "rb") as wf:
         rate = wf.getframerate()
         return wf.getnframes() / float(rate) if rate else 0.0
 
 
-def synthesize_speech(
+def synthesize_edge_tts(text: str, voice_name: str, output_wav: Path) -> None:
+    """Generate speech via free Microsoft Edge TTS and save as WAV."""
+    try:
+        import edge_tts
+    except ImportError:
+        sys.exit("ERROR: edge-tts is not installed. Run: pip install edge-tts")
+
+    with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as tmp:
+        tmp_mp3 = Path(tmp.name)
+
+    try:
+        async def _run() -> None:
+            communicate = edge_tts.Communicate(text=text, voice=voice_name)
+            await communicate.save(str(tmp_mp3))
+
+        asyncio.run(_run())
+        convert_mp3_to_wav(tmp_mp3, output_wav)
+    finally:
+        if tmp_mp3.exists():
+            tmp_mp3.unlink()
+
+
+def synthesize_gemini_tts(
     api_key: str,
     text: str,
-    model: str = DEFAULT_MODEL,
-    voice_name: str = DEFAULT_VOICE,
+    model: str = DEFAULT_GEMINI_MODEL,
+    voice_name: str = DEFAULT_GEMINI_VOICE,
 ) -> Tuple[bytes, str]:
     """Call Gemini TTS via google-genai SDK and return (audio_bytes, mime_type)."""
+    from google import genai
+    from google.genai import types
+
     client = genai.Client(api_key=api_key)
 
     response = client.models.generate_content(
@@ -103,11 +180,22 @@ def synthesize_speech(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Generate voiceover.wav via Gemini API TTS.")
+    parser = argparse.ArgumentParser(description="Generate voiceover.wav via Edge TTS or Gemini TTS.")
+    parser.add_argument(
+        "--provider",
+        choices=["auto", "edge", "gemini"],
+        default="auto",
+        help="TTS backend to use (default: auto).",
+    )
+    parser.add_argument(
+        "--voice",
+        default="",
+        help="Override voice name (e.g. hi-IN-MadhurNeural or Kore).",
+    )
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Validate reelData.json and print audioText without calling the API.",
+        help="Validate reelData.json and print audioText without calling any TTS API.",
     )
     args = parser.parse_args()
 
@@ -129,23 +217,48 @@ def main() -> None:
         return
 
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    if not api_key or api_key == "your_gemini_api_key_here":
+    has_gemini_key = bool(api_key and api_key != "your_gemini_api_key_here")
+
+    provider = args.provider
+    if provider == "auto":
+        env_provider = os.getenv("TTS_PROVIDER", "").strip().lower()
+        if env_provider in {"edge", "gemini"}:
+            provider = env_provider
+        else:
+            provider = "gemini" if has_gemini_key else "edge"
+
+    if provider == "edge":
+        voice_name = (
+            args.voice.strip()
+            or os.getenv("EDGE_TTS_VOICE", "").strip()
+            or DEFAULT_EDGE_VOICE
+        )
+        print(f"Generating voiceover using edge-tts voice='{voice_name}'...")
+        synthesize_edge_tts(audio_text, voice_name, OUTPUT_PATH)
+        duration = get_wav_duration_seconds(OUTPUT_PATH)
+        size = OUTPUT_PATH.stat().st_size
+        print(f"Saved {OUTPUT_PATH} ({duration:.2f}s, {size} bytes)")
+        return
+
+    if not has_gemini_key:
         sys.exit(
             "ERROR: GEMINI_API_KEY is not configured. "
-            "Copy .env.example to .env and add your real Gemini API key."
+            "Add your key to .env or run with --provider edge (free, no key needed)."
         )
 
-    model = os.getenv("GEMINI_TTS_MODEL", DEFAULT_MODEL).strip() or DEFAULT_MODEL
-    voice_name = os.getenv("GEMINI_TTS_VOICE", DEFAULT_VOICE).strip() or DEFAULT_VOICE
-
-    print(f"Generating voiceover using model='{model}', voice='{voice_name}'...")
-    audio_bytes, mime_type = synthesize_speech(
+    model = os.getenv("GEMINI_TTS_MODEL", DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL
+    voice_name = (
+        args.voice.strip()
+        or os.getenv("GEMINI_TTS_VOICE", "").strip()
+        or DEFAULT_GEMINI_VOICE
+    )
+    print(f"Generating voiceover using Gemini model='{model}', voice='{voice_name}'...")
+    audio_bytes, mime_type = synthesize_gemini_tts(
         api_key=api_key,
         text=audio_text,
         model=model,
         voice_name=voice_name,
     )
-
     write_wav_file(OUTPUT_PATH, audio_bytes, mime_type)
     duration = get_wav_duration_seconds(OUTPUT_PATH)
     print(f"Saved {OUTPUT_PATH} ({duration:.2f}s, {len(audio_bytes)} bytes)")

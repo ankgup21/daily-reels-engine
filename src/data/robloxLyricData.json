@@ -1,0 +1,53 @@
+{
+  "title": "BLOCKY VIBES",
+  "artist": "Replace With Your Song",
+  "badge": "LYRIC OBBY",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "",
+  "bpm": 120,
+  "theme": {
+    "skyTop": "#1D4ED8",
+    "skyMid": "#38BDF8",
+    "skyHorizon": "#FDE68A",
+    "baseplate": "#16A34A",
+    "baseplateDark": "#15803D",
+    "accent": "#FACC15",
+    "accentSecondary": "#22D3EE",
+    "accentPink": "#FB7185",
+    "ink": "#0B1020"
+  },
+  "lines": [
+    {
+      "startSec": 0,
+      "endSec": 3.0,
+      "text": "LEVEL UP KARO YAAR AAJ RAAT APNI HAI"
+    },
+    {
+      "startSec": 3.0,
+      "endSec": 6.0,
+      "text": "HAR JUMP PE NAYA SAPNA SAJTA HAI"
+    },
+    {
+      "startSec": 6.0,
+      "endSec": 9.0,
+      "text": "NO LAG NO STRESS BAS FULL SPEED CHALO"
+    },
+    {
+      "startSec": 9.0,
+      "endSec": 12.0,
+      "text": "DOSTON KE SAATH HAR STAGE CLEAR KARO"
+    },
+    {
+      "startSec": 12.0,
+      "endSec": 15.0,
+      "text": "NEON SKY KE NEECHE APNA HI SWAG HAI"
+    },
+    {
+      "startSec": 15.0,
+      "endSec": 18.0,
+      "text": "YEH VIBE KABHI STOP NAHI HONE WALI"
+    }
+  ]
+}
