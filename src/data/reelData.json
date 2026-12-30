@@ -1,0 +1,60 @@
+{
+  "niche": "AI & Tech",
+  "title": "3 AI Habits That Save 10 Hours Every Week",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": {
+    "backgroundStart": "#070B14",
+    "backgroundEnd": "#11182D",
+    "accent": "#38BDF8",
+    "accentSecondary": "#A855F7",
+    "textPrimary": "#F8FAFC",
+    "textSecondary": "#94A3B8"
+  },
+  "audioText": "Most people still use AI like a basic search engine and waste hours every week. Here are three upgrades that change everything. First, stop writing vague prompts and always give context, role, and output format. Second, turn repetitive notes, emails, and reports into reusable templates you can run in seconds. Third, batch your weekly planning with AI so every Monday starts automated. Save this reel and follow for daily AI systems that actually work.",
+  "scenes": [
+    {
+      "startSec": 0,
+      "endSec": 5,
+      "label": "THE HOOK",
+      "mainText": "Stop using AI like a basic search engine.",
+      "highlightWord": "basic"
+    },
+    {
+      "startSec": 5,
+      "endSec": 11,
+      "label": "HABIT 01",
+      "mainText": "Give clear context, role, and output format.",
+      "highlightWord": "context,"
+    },
+    {
+      "startSec": 11,
+      "endSec": 17,
+      "label": "HABIT 02",
+      "mainText": "Turn repeat tasks into reusable prompt templates.",
+      "highlightWord": "reusable"
+    },
+    {
+      "startSec": 17,
+      "endSec": 23,
+      "label": "HABIT 03",
+      "mainText": "Batch your weekly planning so Mondays stay automated.",
+      "highlightWord": "automated."
+    },
+    {
+      "startSec": 23,
+      "endSec": 27,
+      "label": "THE RESULT",
+      "mainText": "Reclaim 10 hours of deep focus every single week.",
+      "highlightWord": "10 hours"
+    },
+    {
+      "startSec": 27,
+      "endSec": 30,
+      "label": "FOLLOW & SAVE",
+      "mainText": "Save this reel for daily AI systems that work.",
+      "highlightWord": "daily AI"
+    }
+  ]
+}

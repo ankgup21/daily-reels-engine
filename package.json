@@ -1,0 +1,25 @@
+{
+  "name": "daily-reels-engine",
+  "version": "1.0.0",
+  "description": "Automated 9:16 Instagram Reels generation engine powered by Remotion and Gemini API TTS",
+  "private": true,
+  "scripts": {
+    "dev": "npx remotion studio src/index.ts",
+    "audio": "python3 scripts/generate_audio.py",
+    "render": "npx remotion render src/index.ts ReelComposition out/final_reel.mp4",
+    "build": "npm run audio && npm run render",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.409",
+    "@remotion/media": "4.0.409",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.409"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2"
+  }
+}
