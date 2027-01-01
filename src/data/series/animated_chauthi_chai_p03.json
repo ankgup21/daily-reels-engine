@@ -1,0 +1,88 @@
+{
+  "slug": "animated_chauthi_chai_p03",
+  "niche": "animated",
+  "subCategory": "Corporate Thriller",
+  "seriesTitle": "Chauthi Chai Ka Raaz",
+  "partLabel": "FINALE 3 / 3",
+  "scriptPath": "animated/chauthi_chai_ka_raaz/part_03.txt",
+  "outputMp4": "out/daily/animated/chauthi_chai_ka_raaz/part_03.mp4",
+  "visualTheme": "chai_p3",
+  "title": "Asli Double Bluff",
+  "accent": "#10B981",
+  "bgTop": "#0B1120",
+  "bgBot": "#064E3B",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 48.07,
+  "audioFile": "generated/series/animated_chauthi_chai_p03_mix.wav",
+  "voRawFile": "generated/series/animated_chauthi_chai_p03_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "en-us-riko"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 7.87,
+      "caption": "Boss ne laptop band karwa diya… 'Kal sab sun liya!' 😏",
+      "hinglish": "Board meeting mein Boss ne hans kar Kavya ka laptop band karwa diya — kyunki kal chai par woh sab sun chuka tha!",
+      "hindi": "बोर्ड मीटिंग में बॉस ने हँस कर काव्या का लैपटॉप बंद करवा दिया— क्योंकि कल चाय पर वो सब सुन चुका था!",
+      "sfx": [
+        "file_thud"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "CONFRONTATION",
+      "startSec": 7.87,
+      "endSec": 15.1,
+      "caption": "Nakul muskuraaya… aur DOOSRA USB nikala! 🔥",
+      "hinglish": "Boss ne Nakul ka ID uchhaala — 'Tum dono fired!' Par Nakul muskuraaya aur jeb se doosra USB nikala.",
+      "hindi": "बॉस ने नकुल का आईडी उछाला— तुम दोनों फायर्ड! पर नकुल मुस्कुराया और जेब से दूसरा यूएसबी निकाला।",
+      "sfx": [
+        "teacup_clink",
+        "usb_click"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + DOUBLE BLUFF",
+      "startSec": 15.1,
+      "endSec": 29.72,
+      "caption": "DOUBLE BLUFF! Mic dikhte hi plan badal diya! ♟️💥",
+      "hinglish": "Nakul bola — 'Jab Kavya ne card ka mic dekha, tabhi humne plan badal diya tha! Laptop mein dummy files thi — is USB se CCTV-off clip chali, aur asli ledger Tanya ne pehle hi board ko mail kar diya hai!'",
+      "hindi": "नकुल बोला— जब काव्या ने कार्ड का माइक देखा, तभी हमने प्लान बदल दिया था! लैपटॉप में डमी फाइलें थीं— इस यूएसबी से सीसीटीवी ऑफ क्लिप चली, और असली लेजर तान्या ने पहले ही बोर्ड को मेल कर दिया है!",
+      "sfx": [
+        "hdmi_click",
+        "crowd_gasp"
+      ],
+      "silenceDrop": 0.7
+    },
+    {
+      "label": "RESOLUTION",
+      "startSec": 29.72,
+      "endSec": 39.49,
+      "caption": "4 cup chai: teen unki… chauthi ek sabak ☕❤️",
+      "hinglish": "Boss suspend hua, Tanya clear hui. Ab har Friday wahi tapri — chaar cup chai: teen unki, aur chauthi us galti ki jisne sabko azaad kar diya.",
+      "hindi": "बॉस सस्पेंड हुआ, तान्या क्लियर हुई। अब हर शुक्रवार वही टपरी— चार कप चाय: तीन उनकी, और चौथी उस गलती की जिसने सबको आज़ाद कर दिया।",
+      "sfx": [
+        "teacup_clink",
+        "warm_chord"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "CTA",
+      "startSec": 39.49,
+      "endSec": 48.07,
+      "caption": "Aisa credit-chor boss mila hai? Comment YES 👇",
+      "hinglish": "Kya aapko bhi aisa 'credit-chor' boss mila hai? Comment 'YES' ya apna kissa — agli thriller series ke liye follow!",
+      "hindi": "क्या आपको भी ऐसा क्रेडिट-चोर बॉस मिला है? कमेंट यस या अपना किस्सा— अगली थ्रिलर सीरीज़ के लिए फॉलो!",
+      "sfx": [],
+      "silenceDrop": 0.0
+    }
+  ]
+}

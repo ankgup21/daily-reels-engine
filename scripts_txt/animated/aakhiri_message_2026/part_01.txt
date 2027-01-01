@@ -1,0 +1,45 @@
+STATUS: FINAL v2 (targeting 9.5+/10 — 'Okay.' 243 days + rooftop single-tick twist)
+NICHE: animated
+SERIES: New Year 2027 Special
+TITLE: "12 Bajne Mein 10 Second — 'Peeche Dekh' Twist!"
+CHARACTER STYLE: Custom topic-specific 2D animated rigs (KabirChar, MeeraChar) matching sheet_a_family_animated.png
+TARGET DURATION: ~42s (~104 words, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (edge-tts default) | Approved Gemini alt: en-us-riko (sleek thriller male)
+============================================================
+
+[HOOK — 0.0s-3.6s]
+[AMB: midnight rooftop breeze + distant muffled crowd]
+[SFX: countdown_ticks + sub_boom]
+[VISUAL: Extreme close-up — trembling thumb hovering over glowing green Send button as clock reads '11:59:50']
+HINGLISH: "12 bajne mein 10 second — aur Send button ke upar Kabir ka angutha kaamp raha tha."
+HINDI: "बारह बजने में दस सेकंड— और सेंड बटन के ऊपर कबीर का अंगूठा काँप रहा था।"
+CAPTION: "11:59:50 · Send button par haath kaamp raha tha! 📱"
+
+[FLASHBACK: THE 'OKAY.' — 3.6s-13.5s]
+[SFX: paper_flip + soft glass chime]
+[VISUAL: Cold blue split chat card zooming on final message: 'Okay.' + glowing red counter '243 DIN PEHLE']
+HINGLISH: "Chaar saal ki dosti sirf ek 'Okay.' par khatam hui thi — 243 din pehle. Har mahine type kiya, par ego ne Send dabane nahi diya."
+HINDI: "चार साल की दोस्ती सिर्फ एक ओके पर खत्म हुई थी— दो सौ तैंतालीस दिन पहले। हर महीने टाइप किया, पर ईगो ने सेंड दबाने नहीं दिया।"
+CAPTION: "Sirf ek 'Okay.' · 243 DIN chup! 💔"
+
+[COUNTDOWN ESCALATION — 13.5s-21.5s]
+[SFX: heartbeat + countdown_ticks]
+[VISUAL: Slow dolly-in on Kabir's tense face lit by phone glow; rising sky-rocket trails outside without exploding yet; big '5… 4… 3…']
+HINGLISH: "5… 4… 3… agar aaj bhi chup raha, toh kya woh hamesha ke liye block kar degi? Kabir ne aankhen band ki… aur Send daba diya!"
+HINDI: "पाँच… चार… तीन… अगर आज भी चुप रहा, तो क्या वो हमेशा के लिए ब्लॉक कर देगी? कबीर ने आँखें बंद कीं… और सेंड दबा दिया!"
+CAPTION: "5… 4… 3… Send daba diya! 😰"
+
+[SILENCE DROP + GOOSEBUMPS TWIST — 21.5s-35.0s]
+[SILENCE DROP: 0.75s]
+[SFX: door_creak + phone_buzz + fireworks + warm_chord]
+[VISUAL: Macro screen shows SINGLE GREY TICK — heart sinks! Whip-pan as rooftop door opens behind Kabir; phone flashes 'Meera: Peeche dekh.' → Massive fireworks burst behind smiling Meera!]
+HINGLISH: "Screen par sirf ek grey tick aaya… uska dil baith gaya. Tabhi chhat ka darwaza khula — aur phone baja: 'Peeche dekh.' Darwaze par Meera khadi thi, aur aasman mein 2027 phoot pada!"
+HINDI: "स्क्रीन पर सिर्फ एक ग्रे टिक आया… उसका दिल बैठ गया। तभी छत का दरवाज़ा खुला— और फोन बजा: पीछे देख। दरवाज़े पर मीरा खड़ी थी, और आसमान में दो हज़ार सत्ताईस फूट पड़ा!"
+CAPTION: "Single grey tick… tabhi message: ‘Peeche dekh.’ ❤️🎆"
+
+[CTA — 35.0s-42.0s]
+[SFX: warm_chord]
+[VISUAL: Warm golden dawn skyline; glowing badge '2026 EGO → 2027 DOSTI']
+HINGLISH: "2026 ki ego yahin chhod do — us ek insaan ka sirf PEHLA LETTER comment karo jise aaj message bhejna baaki hai!"
+HINDI: "दो हज़ार छब्बीस की ईगो यहीं छोड़ दो— उस एक इंसान का सिर्फ पहला अक्षर कमेंट करो जिसे आज मैसेज भेजना बाकी है!"
+CAPTION: "Unka PEHLA LETTER comment karo 👇✨"

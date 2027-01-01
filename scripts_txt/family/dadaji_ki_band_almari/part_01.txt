@@ -1,0 +1,92 @@
+# DADAJI KI BAND ALMARI
+**PART 1 / 3 — "Gyarah Baje Ki Chabi"**
+
+**STATUS:** PENDING APPROVAL  
+**NICHE:** Family Horror  
+**TARGET DURATION:** ~36 Seconds  
+**FORMAT:** 1080x1920 | 30 FPS  
+**VOICE:** hi-IN-SwaraNeural (Female Hindi Storyteller, rate=+6%, pitch=-2Hz)  
+**CHARACTERS:** Dadaji, Maa Ji, Ananya, Shadow Child
+
+============================================================
+
+### [HOOK — 0s–4.5s]
+
+[SFX: Sharp brass key clink + deep bass thud]  
+[AMB: Quiet ticking wall clock]
+
+**HINGLISH:**  
+"Dadaji marne se pehle ek baat keh gaye the... raat 11 baje agar us almari se awaaz aaye, toh use kabhi mat kholna!"
+
+**HINDI:**  
+"दादाजी मरने से पहले एक बात कह गए थे… रात ग्यारह बजे अगर उस अलमारी से आवाज़ आए, तो उसे कभी मत खोलना!"
+
+**CAPTION:**  
+"11 बजे अलमारी से आवाज़ आती है! 😨🔑"
+
+============================================================
+
+### [BUILDUP — 4.5s–13s]
+
+[SFX: Distant footsteps + wooden floor creaking]
+
+**HINGLISH:**  
+"Hum sabne unki baat ko andhvishwas samjha. Lekin aaj unki barsi ki raat... theek 11 baje, almari ki chabi apne aap taale mein ghoomne lagi!"
+
+**HINDI:**  
+"हम सबने उनकी बात को अंधविश्वास समझा। लेकिन आज उनकी बरसी की रात… ठीक ग्यारह बजे, अलमारी की चाबी अपने आप ताले में घूमने लगी!"
+
+**CAPTION:**  
+"CHABI KHUD TALE MEIN GHUMNE LAGI! 😱"
+
+============================================================
+
+### [SUSPENSE — 13s–23s]
+
+[SILENCE DROP: 0.7s]  
+[SFX: Heavy wooden almirah creak + low horror drone]
+
+**HINGLISH:**  
+"Maa ji ka chehra safed pad gaya. Maine kaanpte haathon se almari kholi... andar kapde nahi the. Sirf chaar laal lifaafe... aur ek bachche ki tasveer!"
+
+**HINDI:**  
+"माँ जी का चेहरा सफेद पड़ गया। मैंने काँपते हाथों से अलमारी खोली… अंदर कपड़े नहीं थे। सिर्फ चार लाल लिफाफे… और एक बच्चे की तस्वीर!"
+
+**CAPTION:**  
+"4 LAAL LIFAAFE... AUR EK ANJAAN BACHCHA! 📩"
+
+============================================================
+
+### [CLIFFHANGER — 23s–36s]
+
+[SFX: Clock stops + whisper wind riser + sudden ghungroo sound]
+
+**HINGLISH:**  
+"Photo ke peeche meri hi handwriting mein likha tha... 'Ise kabhi bahar mat nikalna!' Lekin main toh pehli baar woh photo dekh rahi thi... tabhi mere bilkul peeche se kisi bachche ke ghungroo bajne lage!"
+
+**HINDI:**  
+"फोटो के पीछे मेरी ही हैंडराइटिंग में लिखा था… 'इसे कभी बाहर मत निकालना!' लेकिन मैं तो पहली बार वो तस्वीर देख रही थी… तभी मेरे बिल्कुल पीछे से किसी बच्चे के घुंघरू बजने लगे!"
+
+**CAPTION:**  
+"MERI HANDWRITING... LEKIN MAINE LIKHA KAB?! 😨"
+
+[END SCREEN — LAST 1.5s]
+
+"उस बच्चे का राज़ जानना है? PART 2 के लिए FOLLOW करो!"
+
+============================================================
+
+### PRODUCTION NOTES
+
+- First frame: Old almirah and brass key close-up.
+- No logo or channel intro.
+- Captions: 5–7 words maximum per screen.
+- Highlight keywords: 11 BAJE, CHABI, 4 LIFAAFE.
+- Voice: Suspenseful storytelling with natural pauses.
+- Use silence before the almirah reveal.
+- End with sudden ghungroo sound and cut to black.
+- Do not reveal Shadow Child's complete face.
+
+**RENDER STATUS: PENDING APPROVAL**
+
+**DO NOT RENDER WITHOUT APPROVAL.**

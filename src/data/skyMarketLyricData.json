@@ -1,0 +1,45 @@
+{
+  "title": "Aasmani Bazaar",
+  "artist": "Original Vector Lyric Edit",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "",
+  "lines": [
+    {
+      "startSec": 0,
+      "endSec": 3.8,
+      "scene": "bazaar",
+      "text": "आसमान में लगी थीं सितारों की दुकानें",
+      "subText": "Aasman mein lagi thi sitaaron ki dukaanein"
+    },
+    {
+      "startSec": 3.8,
+      "endSec": 7.6,
+      "scene": "moon_pour",
+      "text": "चाँदनी चुराकर वो झुमके सजा लाया",
+      "subText": "Chaandni churaakar woh jhumke sajaa laaya"
+    },
+    {
+      "startSec": 7.6,
+      "endSec": 11.4,
+      "scene": "rooftop_girl",
+      "text": "छत पर हवाओं में उसका नाम घुल गया",
+      "subText": "Chhat par hawaaon mein uska naam ghul gaya"
+    },
+    {
+      "startSec": 11.4,
+      "endSec": 15.2,
+      "scene": "rooftop_boy",
+      "text": "दूर से देखता रहा वो चुपचाप रात भर",
+      "subText": "Door se dekhta raha woh chupchaap raat bhar"
+    },
+    {
+      "startSec": 15.2,
+      "endSec": 19.0,
+      "scene": "duet",
+      "text": "इक नज़्म बन गई तेरी और मेरी ख़ामोशी",
+      "subText": "Ik nazm ban gayi teri aur meri khaamoshi"
+    }
+  ]
+}

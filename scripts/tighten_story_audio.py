@@ -23,7 +23,7 @@ PUBLIC_STORY_DIR = ROOT_DIR / "public" / "story"
 DATA_PATH = ROOT_DIR / "src" / "data" / "storyReelData.json"
 SAMPLE_RATE = 44100
 
-TEMPO = 1.24  # Natural crisp Instagram Reels pacing (~49s total)
+TEMPO = 1.18  # Natural expressive Hinglish Reels pacing (~50s total)
 
 # Import BGM & SFX helpers from build_story_audio.py
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -151,10 +151,12 @@ def main() -> None:
             {"id": "paper_flip", "src": "story/sfx_paper_flip.wav", "timeSec": paper_flip_sec, "volume": 0.64},
         ],
         "scenes": timeline_scenes,
-        "ttsProvider": "edge (atempo 1.24x)",
+        "ttsProvider": "edge (en-IN-NeerjaExpressiveNeural, atempo 1.18x)",
     }
     DATA_PATH.write_text(json.dumps(reel_data, ensure_ascii=False, indent=2), encoding="utf-8")
+    txt_path = bsa.write_story_script_txt(reel_data, bsa.SCENES_SPEC)
     print(f"Updated {DATA_PATH}")
+    print(f"Wrote {txt_path}")
 
 
 if __name__ == "__main__":

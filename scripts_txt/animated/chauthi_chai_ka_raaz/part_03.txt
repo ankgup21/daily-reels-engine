@@ -1,0 +1,44 @@
+STATUS: FINAL v3 (targeting 9.5+/10)
+NICHE: animated
+SERIES: Chauthi Chai Ka Raaz
+PART: 3 / 3 (FINALE) — "Asli Double Bluff"
+CHARACTER STYLE: sheet_a_family_animated.png (Nakul, Kavya, Tanya, Boss)
+TARGET DURATION: ~42s (~106 words @ rate=+5%, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (Deep calm male narrator, rate=+5%, pitch=-12Hz)
+============================================================
+
+[HOOK — 0.0s-4.8s]
+[AMB: tense boardroom AC hum + faint anxious murmurs]
+[SFX: heavy folder slam + sharp laptop lid snap]
+[VISUAL: Boardroom wide shot; Boss smirks slamming Kavya's laptop shut before stern board members]
+HINGLISH: "Board meeting mein Boss ne hans kar Kavya ka laptop band karwa diya — kyunki kal chai par woh sab sun chuka tha!"
+HINDI: "बोर्ड मीटिंग में बॉस ने हँस कर काव्या का लैपटॉप बंद करवा दिया— क्योंकि कल चाय पर वो सब सुन चुका था!"
+CAPTION: "Boss ne laptop band karwa diya… 'Kal sab sun liya!' 😏"
+
+[CONFRONTATION — 4.8s-12.5s]
+[SFX: chair scrape + crisp USB click]
+[VISUAL: Boss waves Nakul's ID badge mockingly; Nakul calmly holds up a tiny silver USB drive]
+HINGLISH: "Boss ne Nakul ka ID uchhaala — 'Tum dono fired!' Par Nakul muskuraaya aur jeb se doosra USB nikala."
+HINDI: "बॉस ने नकुल का आईडी उछाला— तुम दोनों फायर्ड! पर नकुल मुस्कुराया और जेब से दूसरा यूएसबी निकाला।"
+CAPTION: "Nakul muskuraaya… aur DOOSRA USB nikala! 🔥"
+
+[SILENCE DROP + DOUBLE BLUFF — 12.5s-28.5s]
+[SILENCE DROP: 0.7s]
+[SFX: electronic HDMI click + crowd gasp + low brass impact]
+[VISUAL: Huge screen flashes crimson: 'CCTV OFF CLIP + SERVER LOGIN TIMESTAMPS'; Tanya smiles with relief]
+HINGLISH: "Nakul bola — 'Jab Kavya ne card ka mic dekha, tabhi humne plan badal diya tha! Laptop mein dummy files thi — is USB se CCTV-off clip chali, aur asli ledger Tanya ne pehle hi board ko mail kar diya hai!'"
+HINDI: "नकुल बोला— जब काव्या ने कार्ड का माइक देखा, तभी हमने प्लान बदल दिया था! लैपटॉप में डमी फाइलें थीं— इस यूएसबी से सीसीटीवी ऑफ क्लिप चली, और असली लेजर तान्या ने पहले ही बोर्ड को मेल कर दिया है!"
+CAPTION: "DOUBLE BLUFF! Mic dikhte hi plan badal diya! ♟️💥"
+
+[RESOLUTION — 28.5s-37.0s]
+[SFX: warm cozy pluck chord + 4 cutting-chai glasses clinking]
+[VISUAL: Golden sunset at tapri; Nakul, Kavya & Tanya raise steaming glasses beside a 4th untouched cup]
+HINGLISH: "Boss suspend hua, Tanya clear hui. Ab har Friday wahi tapri — chaar cup chai: teen unki, aur chauthi us galti ki jisne sabko azaad kar diya."
+HINDI: "बॉस सस्पेंड हुआ, तान्या क्लियर हुई। अब हर शुक्रवार वही टपरी— चार कप चाय: तीन उनकी, और चौथी उस गलती की जिसने सबको आज़ाद कर दिया।"
+CAPTION: "4 cup chai: teen unki… chauthi ek sabak ☕❤️"
+
+[CTA — 37.0s-42.0s]
+[VISUAL: Warm dusk card with prompt bubble]
+HINGLISH: "Kya aapko bhi aisa 'credit-chor' boss mila hai? Comment 'YES' ya apna kissa — agli thriller series ke liye follow!"
+HINDI: "क्या आपको भी ऐसा क्रेडिट-चोर बॉस मिला है? कमेंट यस या अपना किस्सा— अगली थ्रिलर सीरीज़ के लिए फॉलो!"
+CAPTION: "Aisa credit-chor boss mila hai? Comment YES 👇"

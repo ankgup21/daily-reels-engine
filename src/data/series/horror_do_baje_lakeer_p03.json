@@ -1,0 +1,86 @@
+{
+  "slug": "horror_do_baje_lakeer_p03",
+  "niche": "horror",
+  "subCategory": "Folk Horror",
+  "seriesTitle": "Do Baje Ki Lakeer",
+  "partLabel": "FINALE 3 / 3",
+  "scriptPath": "horror/do_baje_ki_lakeer/part_03.txt",
+  "outputMp4": "out/daily/horror/do_baje_ki_lakeer/part_03.mp4",
+  "visualTheme": "lakeer_p3",
+  "title": "Sindoor Ki Lakeer",
+  "accent": "#B91C1C",
+  "bgTop": "#080205",
+  "bgBot": "#30050A",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 53.75,
+  "audioFile": "generated/series/horror_do_baje_lakeer_p03_mix.wav",
+  "voRawFile": "generated/series/horror_do_baje_lakeer_p03_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algenib"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 9.18,
+      "caption": "“दरवाज़ा मत खोलना — बाहर वाली मैं नहीं हूँ!”",
+      "hinglish": "'DARWAZA MAT KHOLNA — BAHAR WALI MAIN NAHI HOON!' Mere peeche band almari se meri asli biwi ki cheekh nikli!",
+      "hindi": "दरवाज़ा मत खोलना— बाहर वाली मैं नहीं हूँ! मेरे पीछे बंद अलमारी से मेरी असली बीवी की चीख निकली!",
+      "sfx": [
+        "wardrobe_bang"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SINDOOR CLIMAX",
+      "startSec": 9.18,
+      "endSec": 24.1,
+      "caption": "सिंदूर की लकीर अंगारे की तरह जल उठी! 🔥",
+      "hinglish": "Jaise hi bahar wali ne sindoor ki lakeer par paon rakha — woh laal lakeer angare ki tarah jal uthi! Woh cheekhi — aur uska chehra pighal kar khaali khaal ki tarah zameen par gir kar raakh ho gaya!",
+      "hindi": "जैसे ही बाहर वाली ने सिंदूर की लकीर पर पाँव रखा— वो लाल लकीर अंगारे की तरह जल उठी! वो चीखी— और उसका चेहरा पिघल कर खाली खाल की तरह ज़मीन पर गिर कर राख हो गया!",
+      "sfx": [
+        "sindoor_sizzle",
+        "whoosh"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "RESCUE",
+      "startSec": 24.1,
+      "endSec": 32.84,
+      "caption": "असली बीवी अंदर बंद थी… लगा सब खत्म हो गया।",
+      "hinglish": "Maine turant almari kholi toh meri asli biwi andar kaamp rahi thi. Hum dono ko laga… sab khatam ho gaya.",
+      "hindi": "मैंने तुरंत अलमारी खोली तो मेरी असली बीवी अंदर काँप रही थी। हम दोनों को लगा… सब खत्म हो गया।",
+      "sfx": [
+        "wardrobe_bang"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + KILLER STINGER",
+      "startSec": 32.84,
+      "endSec": 44.05,
+      "caption": "लकीर अब दरवाज़े पर नहीं… बिस्तर के चारों तरफ़ थी! 😱",
+      "hinglish": "Par subah meri nazar zameen par gayi — woh taazi sindoor ki lakeer ab darwaze par nahi thi… humare bistar ke chaaro taraf khinchi hui thi!",
+      "hindi": "पर सुबह मेरी नज़र ज़मीन पर गई— वो ताज़ी सिंदूर की लकीर अब दरवाज़े पर नहीं थी… हमारे बिस्तर के चारों तरफ़ खिंची हुई थी!",
+      "sfx": [
+        "sub_boom"
+      ],
+      "silenceDrop": 0.9
+    },
+    {
+      "label": "CTA",
+      "startSec": 44.05,
+      "endSec": 53.75,
+      "caption": "रोंगटे खड़े हुए? Comment 'DAR' 😱",
+      "hinglish": "Sunn kar agar rongte khade hue toh comment mein DAR likho — aur kal raat 2 baje nayi kahani ke liye follow karo!",
+      "hindi": "सुन कर अगर रोंगटे खड़े हुए तो कमेंट में डर लिखो— और कल रात दो बजे नई कहानी के लिए फॉलो करो!",
+      "sfx": [],
+      "silenceDrop": 0.0
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+STATUS: FINAL v2 (targeting 9.4+/10 — fixed copper+milk, Friday Rahu Kaal overlap, दीपक, 'अपने परिवार')
+NICHE: mythology
+SUB-CATEGORY: Devotion Guide · Shiv Ji Puja 1 January 2027 (Shukrawar)
+TITLE: "1 January Ko Shiv Puja Mein Yeh 4 Cheezein Bhoolkar Bhi Mat Chadhana!"
+CHARACTER STYLE: Full-frame Kailash panorama + Shivling/Jalabhishek + 4 real SVG props + midday golden Abhijit sun dial + 108-bead Rudraksha mala
+TARGET DURATION: ~44s (~118 words, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (edge-tts default, rate=+5%, pitch=-6Hz) | Approved Gemini alt: Charon
+============================================================
+
+[HOOK — 0.0s-3.4s]
+[SFX: temple_bell + sub_boom]
+[VISUAL: Extreme close-up — moonlit Kailash peak, glowing trishul & pulsing crimson aura around Shivling]
+HINGLISH: "1 January ko Shiv puja mein yeh 4 cheezein bhoolkar bhi mat chadhana!"
+HINDI: "एक जनवरी को शिव पूजा में ये चार चीज़ें भूलकर भी मत चढ़ाना!"
+CAPTION: "1 Jan Shiv Puja · Yeh 4 cheezein MAT chadhana! 🔱"
+
+[SILENCE DROP + 4 FORBIDDEN ITEMS — 3.4s-16.0s]
+[SILENCE DROP: 0.6s]
+[SFX: war_drum + stamp_slam]
+[VISUAL: 4 crisp SVG props slam in beside Shivling and get crossed with red brush slash: Tulsi twig | turmeric bowl | kumkum box | white conch shell]
+HINGLISH: "Pehli: Tulsi. Doosri: Haldi. Teesri: Kumkum — kyunki yeh shringar hain, tyag nahi. Aur chauthi: Shankh se jal! Yeh chaaron Shiv puja mein varjit hain."
+HINDI: "पहली: तुलसी। दूसरी: हल्दी। तीसरी: कुमकुम, क्योंकि ये श्रृंगार हैं, त्याग नहीं। और चौथी: शंख से जल! ये चारों शिव पूजा में वर्जित हैं।"
+CAPTION: "TULSI ❌ · HALDI ❌ · KUMKUM ❌ · SHANKH JAL ❌"
+
+[CORRECT VIDHI — 16.0s-28.0s]
+[AMB: deep cosmic tanpura drone]
+[SFX: whoosh + bell_chime]
+[VISUAL: Glowing North (उत्तर) arrow; copper kalash pours plain water + silver/steel lota pours raw milk with splash ripples; 3-leaf Belpatra lands smoothly + 3 white Chandan tripund strokes + brass ghee deepak]
+HINGLISH: "Sahi tarika: uttar mukh baitho. Taambe se sirf shuddh jal, aur steel ya chandi se kachha doodh chadhaao. Belpatra chhikni taraf se, safed chandan, aur ghee ka deepak jalao."
+HINDI: "सही तरीका: उत्तर मुख बैठो। ताँबे से सिर्फ शुद्ध जल, और स्टील या चाँदी से कच्चा दूध चढ़ाओ। बेलपत्र चिकनी तरफ से, सफेद चंदन, और घी का दीपक जलाओ।"
+CAPTION: "Taamba = Jal · Steel/Chandi = Doodh · Belpatra + Deepak 🪔"
+
+[MUHURTA & MANTRA — 28.0s-39.0s]
+[SFX: warm_chord]
+[VISUAL: Sky shifts night -> radiant golden MIDDAY SUN over Kailash! Golden clock arc highlights 12:25–12:45 PM (past Rahu Kaal 11:07–12:25 PM); 108-bead Rudraksha mala orbits 'ॐ नमः शिवाय']
+HINGLISH: "Shukrawar, Paush Krishna Navami se Dashami. Rahu Kaal subah gyarah saat se barah pachees tak hai, isliye Abhijit Muhurta mein barah pachees se barah paintalis ke beech japo: Om Namah Shivaya!"
+HINDI: "शुक्रवार, पौष कृष्ण नवमी से दशमी। राहुकाल सुबह ग्यारह बजकर सात मिनट से बारह बजकर पच्चीस मिनट तक है, इसलिए अभिजीत मुहूर्त में बारह पच्चीस से बारह पैंतालीस के बीच जपो: ओम नमः शिवाय!"
+CAPTION: "Clean Abhijit: 12:25–12:45 PM · ‘ॐ नमः शिवाय’ 🙏"
+
+[CTA — 39.0s-44.0s]
+[SFX: temple_bell]
+[VISUAL: Golden trishul sunray rising over Kailash peak + animated Save bookmark + single clean caption line]
+HINGLISH: "Subah puja se pehle bhool na jaao, abhi SAVE karo, aur apne parivar ke liye comment mein likho: HAR HAR MAHADEV!"
+HINDI: "सुबह पूजा से पहले भूल न जाओ, अभी सेव करो, और अपने परिवार के लिए कमेंट में लिखो: हर हर महादेव!"
+CAPTION: "SAVE karo · Comment: HAR HAR MAHADEV 🔱"

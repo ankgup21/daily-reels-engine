@@ -1,0 +1,45 @@
+STATUS: FINAL v2 (targeting 9.5+/10 — Roman Sept/Oct/Nov/Dec twist + VS 2084 accuracy)
+NICHE: mythology
+SUB-CATEGORY: New Year Special · Purana + Calendar Twist
+TITLE: "1 January Nahi… Bharat Ka Asli Naya Saal + Roman Calendar Ka Raaz!"
+CHARACTER STYLE: Custom topic-specific 2D animated rig (BrahmaLotusChar) matching sheet_a_family_animated.png
+TARGET DURATION: ~44s (~112 words, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (edge-tts default) | Approved Gemini alt: Charon (epic deep male)
+============================================================
+
+[HOOK — 0.0s-3.2s]
+[SFX: fireworks + sub_boom]
+[VISUAL: Extreme close-up — midnight 1 Jan fireworks freeze and shatter into a spinning golden cosmic clock]
+HINGLISH: "1 January ko naya saal? Jis raat poori prakriti jam kar so rahi ho!"
+HINDI: "एक जनवरी को नया साल? जिस रात पूरी प्रकृति जमकर सो रही हो!"
+CAPTION: "1 Jan ko Naya Saal? Jab sab SO raha hai! ❄️"
+
+[REVEAL: BRAHMA'S CREATION DAY — 3.2s-14.0s]
+[AMB: deep cosmic tanpura]
+[SFX: shankh + warm_chord]
+[VISUAL: Slow dolly-in — golden lotus unfolds over cosmic ocean; celestial BrahmaLotusChar glows serenely as sunrise spreads]
+HINGLISH: "Hamare Puranon mein Chaitra Shukla Pratipada par hi Bhagwan Brahma ne srishti rachi thi. Tabhi pedon par naye patte aate hain — aur adhik maas se yeh calendar mausam ke saath chalta hai!"
+HINDI: "हमारे पुराणों में चैत्र शुक्ल प्रतिपदा पर ही भगवान ब्रह्मा ने सृष्टि रची थी। तभी पेड़ों पर नए पत्ते आते हैं— और अधिक मास से यह कैलेंडर मौसम के साथ चलता है!"
+CAPTION: "Chaitra Shukla Pratipada = Srishti ki shuruat! ✨"
+
+[HERITAGE & VS 2084 — 14.0s-24.5s]
+[SFX: war_drum + temple_bell]
+[VISUAL: Rapid whip-pan grid lighting up Gudi Padwa, Ugadi, Navreh, Cheti Chand + glowing gold banner '2027 = VS 2084']
+HINGLISH: "Ek hi din, alag naam — Gudi Padwa, Ugadi, Navreh, Cheti Chand! Aur jab duniya 2027 manayegi, Bharat ke Vikram Samvat mein 2084 shuru hone wala hoga — 57 BCE se!"
+HINDI: "एक ही दिन, अलग नाम— गुड़ी पड़वा, उगादी, नवरेह, चेटी चंड! और जब दुनिया दो हज़ार सत्ताईस मनाएगी, भारत के विक्रम संवत में दो हज़ार चौरासी शुरू होने वाला होगा— सत्तावन ईसा पूर्व से!"
+CAPTION: "2027 = Vikram Samvat 2084! 🇮🇳"
+
+[SILENCE DROP + VIRAL TWIST — 24.5s-37.0s]
+[SILENCE DROP: 0.7s]
+[SFX: chalk_strike + bell_chime]
+[VISUAL: Macro slate card slams in highlighting Roman numbers: 'SEPT = 7 · OCT = 8 · NOV = 9 · DEC = 10' shifting red to gold!]
+HINGLISH: "Aur sabse bada jhatka suno — khud purana Roman calendar bhi March se hi shuru hota tha! Tabhi September saat, October aath, November nau, aur December das aaj bhi galat number par latke hain!"
+HINDI: "और सबसे बड़ा झटका सुनो— खुद पुराना रोमन कैलेंडर भी मार्च से ही शुरू होता था! तभी सितंबर सात, अक्टूबर आठ, नवंबर नौ, और दिसंबर दस आज भी गलत नंबर पर लटके हैं!"
+CAPTION: "SEPT=7 · OCT=8 · NOV=9 · DEC=10! Mind BLOWN! 🤯"
+
+[CTA — 37.0s-46.0s]
+[SFX: shankh + temple_bell]
+[VISUAL: Radiant golden sunrise temple silhouette with Khatu Shyam Baba peacock feather (morpankh), 3 golden arrows & glowing badge 'HARE KA SAHARA · 2084']
+HINGLISH: "2027 mein jab bhi raasta mushkil lage, teen baan dhaari Khatu Shyam Baba ko yaad rakhna — Haare ka Sahara! Comment mein 'JAI SHRI SHYAM' aur '2084' zaroor likhna!"
+HINDI: "दो हज़ार सत्ताईस में जब भी रास्ता मुश्किल लगे, तीन बाण धारी खाटू श्याम बाबा को याद रखना— हारे का सहारा! कमेंट में जय श्री श्याम और दो हज़ार चौरासी ज़रूर लिखना!"
+CAPTION: "Haare Ka Sahara · Jai Shri Shyam 🙏 · 2084"

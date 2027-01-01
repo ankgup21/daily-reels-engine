@@ -1,0 +1,101 @@
+# DADAJI KI BAND ALMARI
+**PART 2 / 3 — "Chaar Laal Lifaafe"**
+
+**STATUS:** PENDING APPROVAL  
+**NICHE:** Family Horror  
+**TARGET DURATION:** ~36 Seconds  
+**FORMAT:** 1080x1920 | 30 FPS  
+**VOICE:** hi-IN-SwaraNeural (Female Hindi Storyteller, rate=+6%, pitch=-2Hz)  
+**CHARACTERS:** Maa Ji, Ananya, Shadow Child
+
+============================================================
+
+### [HOOK — 0s–4.5s]
+
+[SFX: Ghungroo jingle in darkness + deep bass hit]
+
+**HINGLISH:**
+
+"Ghungroo ki awaaz sunte hi maine peeche mudkar dekha... wahan koi nahi tha! Bas deewar par ek chhote bachche ki parchhai thi!"
+
+**HINDI:**
+
+"घुंघरू की आवाज़ सुनते ही मैंने पीछे मुड़कर देखा… वहाँ कोई नहीं था! बस दीवार पर एक छोटे बच्चे की परछाई थी!"
+
+**CAPTION:**
+
+"PEECHE KOI NAHI THA... SIRF EK PARCHHAI! 😨"
+
+============================================================
+
+### [ESCALATION — 4.5s–15s]
+
+[SFX: Paper tearing + tense tanpura swell]
+
+**HINGLISH:**
+
+"Maa ji kaanpte haathon se pehla laal lifaafa kholne lagi. Andar 1998 ka hospital record tha... jismein ek bachchi ka naam likha tha — 'Kavita'!"
+
+**HINDI:**
+
+"माँ जी काँपते हाथों से पहला लाल लिफाफा खोलने लगीं। अंदर उन्नीस सौ अट्ठानवे का हॉस्पिटल रिकॉर्ड था… जिसमें एक बच्ची का नाम लिखा था— 'कविता'!"
+
+**CAPTION:**
+
+"1998 KA RECORD... EK CHHUPI HUI BETI?! 📄"
+
+============================================================
+
+### [TWIST — 15s–27s]
+
+[SILENCE DROP: 0.6s]
+
+[SFX: Sudden thunder clap + dining plate rattle]
+
+**HINGLISH:**
+
+"Maa ji ki aankhon mein aansu aa gaye. Woh dheere se boli — 'Beta, Kavita meri badi behen thi... Dadaji ne use hum sabse chhupakar rakha tha!' Tabhi dining table par rakhi teesri thaali apne aap sarak gayi!"
+
+**HINDI:**
+
+"माँ जी की आँखों में आँसू आ गए। वो धीरे से बोलीं— 'बेटा, कविता मेरी बड़ी बहन थी… दादाजी ने उसे हम सबसे छुपाकर रखा था!' तभी डाइनिंग टेबल पर रखी तीसरी थाली अपने आप सरक गई!"
+
+**CAPTION:**
+
+"MAA JI KI CHHUPI HUI BEHEN... KAVITA! 😱"
+
+============================================================
+
+### [CLIFFHANGER — 27s–36s]
+
+[SFX: Wooden door slam + dramatic boom + distant ghungroo]
+
+**HINGLISH:**
+
+"Maine khidki ki taraf dekha... bahar wahi bachche ki parchhai khadi thi! Aur is baar... usne dheere se meri taraf haath badhaya! Kya woh Kavita thi? Finale Part 3 miss mat karna!"
+
+**HINDI:**
+
+"मैंने खिड़की की तरफ देखा… बाहर वही बच्चे की परछाई खड़ी थी! और इस बार… उसने धीरे से मेरी तरफ हाथ बढ़ाया! क्या वो कविता थी? फिनाले पार्ट थ्री मिस मत करना!"
+
+**CAPTION:**
+
+"KHIDKI KE BAHAAR WAHI PARCHHAI! 😨 PART 3 FINALE!"
+
+============================================================
+
+### PRODUCTION NOTES
+
+- First frame: Dark wall with a small child-shaped shadow.
+- No logo or channel intro.
+- Keep the Shadow Child's face hidden.
+- Hospital record should visibly show the name KAVITA and year 1998.
+- Maa Ji's confession should feel emotional, not overly dramatic.
+- Third plate should move without anyone touching it.
+- Final shot: Shadow Child outside the window, slowly raising its hand.
+- End with a sudden cut to black and ghungroo sound.
+- Maintain character appearance and wardrobe continuity from Part 1.
+
+**RENDER STATUS: PENDING APPROVAL**
+
+**DO NOT RENDER WITHOUT APPROVAL.**

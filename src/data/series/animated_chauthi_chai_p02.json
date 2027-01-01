@@ -1,0 +1,86 @@
+{
+  "slug": "animated_chauthi_chai_p02",
+  "niche": "animated",
+  "subCategory": "Corporate Thriller",
+  "seriesTitle": "Chauthi Chai Ka Raaz",
+  "partLabel": "PART 2 / 3",
+  "scriptPath": "animated/chauthi_chai_ka_raaz/part_02.txt",
+  "outputMp4": "out/daily/animated/chauthi_chai_ka_raaz/part_02.mp4",
+  "visualTheme": "chai_p2",
+  "title": "Chauthi Chai Ka Raaz",
+  "accent": "#F59E0B",
+  "bgTop": "#1C1917",
+  "bgBot": "#431407",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 44.92,
+  "audioFile": "generated/series/animated_chauthi_chai_p02_mix.wav",
+  "voRawFile": "generated/series/animated_chauthi_chai_p02_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "en-us-riko"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 9.43,
+      "caption": "Chup-chap designer… ya 3 SAAL ka raaz kholne wali? ☕",
+      "hinglish": "Jo ladki office mein sabke liye coffee aur slides banati thi… usne chauthi cutting chai rakhte hi 3 saal ke dark secrets table par phenk diye!",
+      "hindi": "जो लड़की ऑफिस में सबके लिए कॉफ़ी और स्लाइड्स बनाती थी… उसने चौथी कटिंग चाय रखते ही तीन साल के काले राज़ टेबल पर फेंक दिए!",
+      "sfx": [
+        "teacup_clink"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "REVEAL",
+      "startSec": 9.43,
+      "endSec": 21.19,
+      "caption": "Har Tuesday 'Chauthi Chai' = CCTV OFF + Forgery! 🎥",
+      "hinglish": "Kavya boli — 'Har Tuesday chauthi chai par Boss CCTV off karke fake bills sign karta hai. Aaj uski desk file maine click ki — aur raw audit sheet mere paas pehle se thi!'",
+      "hindi": "काव्या बोली— हर मंगलवार चौथी चाय पर बॉस सीसीटीवी ऑफ करके फ़र्ज़ी बिल साइन करता है। आज उसकी डेस्क फाइल मैंने क्लिक की— और असली ऑडिट शीट मेरे पास पहले से थी!",
+      "sfx": [
+        "paper_flip"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "PLAN",
+      "startSec": 21.19,
+      "endSec": 29.0,
+      "caption": "Board plan ready… tabhi ID card par nazar ruki!",
+      "hinglish": "Nakul bola — 'Kal board meeting mein use expose karunga!' Tabhi Kavya ki nazar Nakul ke ID card ke peeche ruki…",
+      "hindi": "नकुल बोला— कल बोर्ड मीटिंग में उसे एक्सपोज़ करूँगा! तभी काव्या की नज़र नकुल के आईडी कार्ड के पीछे रुकी…",
+      "sfx": [],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + CHILL CLIFFHANGER",
+      "startSec": 29.0,
+      "endSec": 37.43,
+      "caption": "ID card mein RED MIC?! Boss ne sab SUN liya! 😱",
+      "hinglish": "Card ke peeche ek laal mic jal raha tha! Saamne kaali gaadi ka sheesha upar chadha — aur Boss earpiece band karke muskura raha tha!",
+      "hindi": "कार्ड के पीछे एक लाल माइक जल रहा था! सामने काली गाड़ी का शीशा ऊपर चढ़ा— और बॉस ईयरपीस बंद करके मुस्कुरा रहा था!",
+      "sfx": [
+        "mic_chirp",
+        "car_lock"
+      ],
+      "silenceDrop": 0.8
+    },
+    {
+      "label": "CTA",
+      "startSec": 37.43,
+      "endSec": 44.92,
+      "caption": "SAFE ya TRAP? Comment karo · Finale Part 3 → FOLLOW",
+      "hinglish": "Ab Nakul bachega ya Kavya fasegi? Comment karo 'SAFE' ya 'TRAP' — Finale Part 3 ke liye follow!",
+      "hindi": "अब नकुल बचेगा या काव्या फँसेगी? कमेंट करो सेफ़ या ट्रैप— फ़िनाले पार्ट 3 के लिए फॉलो!",
+      "sfx": [
+        "sub_boom"
+      ],
+      "silenceDrop": 0.0
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "animated_chauthi_chai_p01",
+  "niche": "animated",
+  "subCategory": "Corporate Thriller",
+  "seriesTitle": "Chauthi Chai Ka Raaz",
+  "partLabel": "PART 1 / 3",
+  "scriptPath": "animated/chauthi_chai_ka_raaz/part_01.txt",
+  "outputMp4": "out/daily/animated/chauthi_chai_ka_raaz/part_01.mp4",
+  "visualTheme": "chai_p1",
+  "title": "Page 4 Ka Code",
+  "accent": "#F43F5E",
+  "bgTop": "#0F172A",
+  "bgBot": "#312E81",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 50.02,
+  "audioFile": "generated/series/animated_chauthi_chai_p01_mix.wav",
+  "voRawFile": "generated/series/animated_chauthi_chai_p01_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "en-us-riko"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 8.45,
+      "caption": "30 Lakh · 60 sec · 'Page 4 mat padhna!' 💼😳",
+      "hinglish": "30 lakh ka promotion, par sirf 60 second — Boss ne Nakul ke aage file patak kar kaha: 'Page 4 mat padhna, bas sign karo!'",
+      "hindi": "तीस लाख का प्रमोशन, पर सिर्फ साठ सेकंड— बॉस ने नकुल के आगे फाइल पटक कर कहा: पेज चार मत पढ़ना, बस साइन करो!",
+      "sfx": [
+        "stamp_slam",
+        "file_thud"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "CLUE",
+      "startSec": 8.45,
+      "endSec": 22.6,
+      "caption": "2 Crore ka fake bill… naam: JUNIOR TANYA! 📄",
+      "hinglish": "Nakul auditor tha — usne pen roka aur seedha chauthe panne ke kone mein dekha. Wahan do crore ke fake bill ki approval ID chhupi thi — aur naam tha uski junior Tanya ka, jise kal hi HR notice mila tha!",
+      "hindi": "नकुल ऑडिटर था— उसने पेन रोका और सीधा चौथे पन्ने के कोने में देखा। वहाँ दो करोड़ के फ़र्ज़ी बिल की अप्रूवल आईडी छुपी थी— और नाम था उसकी जूनियर तान्या का, जिसे कल ही एचआर नोटिस मिला था!",
+      "sfx": [
+        "paper_flip"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + TWIST",
+      "startSec": 22.6,
+      "endSec": 37.22,
+      "caption": "File ki TAAZI photo phone par?! 'Chauthi chai par milo.' 📱",
+      "hinglish": "Agar Nakul sign karta, toh poora blame Tanya par girta. Tabhi table ke neeche uska phone baja — screen par usi file ke chauthe panne ki taazi photo thi! Message tha: 'Sign mat karo. Chauthi cutting chai par milo. Akela.'",
+      "hindi": "अगर नकुल साइन करता, तो पूरा इल्ज़ाम तान्या पर गिरता। तभी टेबल के नीचे उसका फोन बजा— स्क्रीन पर उसी फाइल के चौथे पन्ने की ताज़ी फोटो थी! मैसेज था: साइन मत करो। चौथी कटिंग चाय पर मिलो। अकेला।",
+      "sfx": [
+        "phone_buzz"
+      ],
+      "silenceDrop": 0.65
+    },
+    {
+      "label": "SUSPENSE CLOSE",
+      "startSec": 37.22,
+      "endSec": 50.02,
+      "caption": "Photo kisne kheench kar bheji? Comment + Part 2 → FOLLOW",
+      "hinglish": "Bina cabin chhode, andar rakhi file ki photo kisi ne bahar bhej di thi! Boss ke apne cabin se yeh photo kisne kheench kar bheji? Comment mein guess karo — Part 2 ke liye follow!",
+      "hindi": "बिना केबिन छोड़े, अंदर रखी फाइल की फोटो किसी ने बाहर भेज दी थी! बॉस के अपने केबिन से यह फोटो किसने खींचकर भेजी? कमेंट में गेस करो— पार्ट टू के लिए फॉलो!",
+      "sfx": [
+        "sub_boom"
+      ],
+      "silenceDrop": 0.0
+    }
+  ]
+}

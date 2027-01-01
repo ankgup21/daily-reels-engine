@@ -1,0 +1,83 @@
+{
+  "slug": "family_moral_papa_phone_p01",
+  "niche": "family",
+  "subCategory": "Moral Story",
+  "seriesTitle": "Papa Ka Purana Phone",
+  "partLabel": "MORAL STORY",
+  "scriptPath": "family/moral_papa_ka_phone/part_01.txt",
+  "outputMp4": "out/daily/family/moral_papa_ka_phone/part_01.mp4",
+  "visualTheme": "papa_phone",
+  "title": "Papa Ke Purane Phone Ka Password",
+  "accent": "#60A5FA",
+  "bgTop": "#0B192C",
+  "bgBot": "#2D1E10",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 57.4,
+  "audioFile": "generated/series/family_moral_papa_phone_p01_mix.wav",
+  "voRawFile": "generated/series/family_moral_papa_phone_p01_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 11.25,
+      "caption": "Gusse mein iPhone maanga… Papa ne apna phone de diya.",
+      "hinglish": "20 saal ke bete ne gusse mein naya iPhone maanga... Papa chup rahe, aur apna purana phone badhakar bole — 'Beta, mere Notes mein se apna bank password dekh le.'",
+      "hindi": "बीस साल के बेटे ने गुस्से में नया आईफोन माँगा… पापा चुप रहे, और अपना पुराना फोन बढ़ाकर बोले— बेटा, मेरे नोट्स में से अपना बैंक पासवर्ड देख ले।",
+      "sfx": [
+        "phone_buzz"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "BUILDUP",
+      "startSec": 11.25,
+      "endSec": 23.65,
+      "caption": "'Bete ki fees: PAID · Bike: cancel · Mera chashma…'",
+      "hinglish": "Password ke neeche ek dusra note khula — title tha: 'Is Saal Ka Hisaab'. Pehli line: Bete ki college fees, 85,000, PAID. Doosri: Bike service, cancel. Teesri: Mera toota chashma...",
+      "hindi": "पासवर्ड के नीचे एक दूसरा नोट खुला— टाइटल था: इस साल का हिसाब। पहली लाइन: बेटे की कॉलेज फीस, पचासी हज़ार, पेड। दूसरी: बाइक सर्विस, कैंसल। तीसरी: मेरा टूटा चश्मा…",
+      "sfx": [],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + GUT PUNCH",
+      "startSec": 23.65,
+      "endSec": 34.65,
+      "caption": "Papa ka chashma 6 mahine se TAPE se juda tha! 🥺",
+      "hinglish": "Aage likha tha — 'Agle saal dekhunga. Bete ka naya iPhone: Diwali tak save karna hai.' Tabhi bete ko yaad aaya... Papa ka chashma pichhle 6 mahine se tape se juda tha!",
+      "hindi": "आगे लिखा था— अगले साल देखूँगा। बेटे का नया आईफोन: दिवाली तक सेव करना है। तभी बेटे को याद आया… पापा का चश्मा पिछले छह महीने से टेप से जुड़ा था!",
+      "sfx": [
+        "warm_chord"
+      ],
+      "silenceDrop": 0.75
+    },
+    {
+      "label": "PAYOFF",
+      "startSec": 34.65,
+      "endSec": 47.98,
+      "caption": "Papa mana nahi karte… apna naam list se hata dete hain ❤️",
+      "hinglish": "Usne apna bacha hua pocket-money envelope nikala, iPhone ki zidd khatam ki, aur shaam tak Papa ke table par ek naya chashma rakh diya. Papa kabhi mana nahi karte — bas apna naam list se hata dete hain.",
+      "hindi": "उसने अपना बचा हुआ पॉकेट-मनी लिफाफा निकाला, आईफोन की ज़िद खत्म की, और शाम तक पापा के टेबल पर एक नया चश्मा रख दिया। पापा कभी मना नहीं करते— बस अपना नाम लिस्ट से हटा देते हैं।",
+      "sfx": [
+        "warm_chord"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "CTA",
+      "startSec": 47.98,
+      "endSec": 57.4,
+      "caption": "Papa ne aapke liye kya chhoda? Comment mein likho 👇",
+      "hinglish": "Woh ek cheez kya thi jo aapke Papa ne apne liye kabhi nahi li, par aapke liye bina soche le aaye? Comment mein zaroor likhna.",
+      "hindi": "वो एक चीज़ क्या थी जो आपके पापा ने अपने लिए कभी नहीं ली, पर आपके लिए बिना सोचे ले आए? कमेंट में ज़रूर लिखना।",
+      "sfx": [],
+      "silenceDrop": 0.0
+    }
+  ]
+}

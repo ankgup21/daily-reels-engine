@@ -1,0 +1,64 @@
+{
+  "title": "2:00 AM KI LAKEER",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "generated/horror_mix.wav",
+  "scenes": [
+    {
+      "id": "hook_mask",
+      "sceneType": "mask_reveal",
+      "startSec": 0.0,
+      "endSec": 3.56,
+      "caption": "रात को वो अपना चेहरा उतारती थी।",
+      "narration": "रात को वो अपना चेहरा उतारती थी।"
+    },
+    {
+      "id": "clock_two",
+      "sceneType": "digital_clock",
+      "startSec": 3.56,
+      "endSec": 6.92,
+      "caption": "रात के ठीक दो बजे...",
+      "narration": "रात के ठीक दो बजे मेरी आंख खुली।"
+    },
+    {
+      "id": "sindoor_line",
+      "sceneType": "sindoor_floor",
+      "startSec": 6.92,
+      "endSec": 11.3,
+      "caption": "दरवाज़े पर ताज़ी सिंदूर की लकीर थी।",
+      "narration": "मेरे कमरे के दरवाजे पर ताजी सिंदूर की लकीर थी।"
+    },
+    {
+      "id": "bangles",
+      "sceneType": "bangles_row",
+      "startSec": 11.3,
+      "endSec": 15.2,
+      "caption": "कांच की चूड़ियां अपने आप खनकीं।",
+      "narration": "अंधेरे में कांच की चूड़ियां अपने आप खनकीं।"
+    },
+    {
+      "id": "door_shadow",
+      "sceneType": "doorway_eyes",
+      "startSec": 15.2,
+      "endSec": 18.99,
+      "caption": "दरवाज़े के पीछे कोई झुका हुआ खड़ा था।",
+      "narration": "दरवाजे के पीछे कोई सिर झुकाकर खड़ा था।"
+    },
+    {
+      "id": "moon_end",
+      "sceneType": "moon_silhouette",
+      "startSec": 18.99,
+      "endSec": 23.44,
+      "caption": "तभी छत पर किसी के चलने की आवाज़ आई।",
+      "narration": "तभी छत पर किसी के चलने की आवाज आई।"
+    }
+  ],
+  "durationSec": 23.44,
+  "voiceProfile": {
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "-10%",
+    "pitch": "-4Hz",
+    "bgmStyle": "folk_horror"
+  }
+}

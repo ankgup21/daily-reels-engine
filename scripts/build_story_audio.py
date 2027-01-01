@@ -22,7 +22,7 @@ import sys
 import tempfile
 import wave
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 from dotenv import load_dotenv
@@ -32,11 +32,12 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = ROOT_DIR / ".env"
 PUBLIC_STORY_DIR = ROOT_DIR / "public" / "story"
 DATA_OUT_PATH = ROOT_DIR / "src" / "data" / "storyReelData.json"
+SCRIPT_TXT_DIR = ROOT_DIR / "scripts_txt"
 
 SAMPLE_RATE = 44100
 DEFAULT_GEMINI_MODEL = "gemini-2.5-flash-preview-tts"
 DEFAULT_GEMINI_VOICE = "Kore"
-DEFAULT_EDGE_VOICE = "hi-IN-SwaraNeural"
+DEFAULT_EDGE_VOICE = "en-IN-NeerjaExpressiveNeural"
 
 SCENES_SPEC = [
     {
@@ -47,6 +48,7 @@ SCENES_SPEC = [
         "subCaption": "",
         "highlight": "chaabi?!",
         "spokenText": "शादी के तीसरे ही दिन… बहू ने किचन की चाबी सास के हाथ से लेकर टेबल पर रख दी।",
+        "hinglishText": "Shaadi ke teesre hi din... bahu ne kitchen ki chaabi, saas ke haath se lekar table par rakh di.",
         "mood": "suspense",
         "camera": "hook_zoom",
         "leadInSec": 0.25,
@@ -61,6 +63,7 @@ SCENES_SPEC = [
         "subCaption": "",
         "highlight": "mere hisaab se",
         "spokenText": "सास ने गुस्से से देखा और बोली— इतनी जल्दी राज चलाना है? इस घर में सुबह छह बजे सबको चाय मिलती है, और किचन मेरे हिसाब से चलता है।",
+        "hinglishText": "Saas ne gusse se dekha aur boli... Itni jaldi raaj chalana hai? Is ghar me subah 6 baje sabko chai milti hai, aur kitchen mere hisaab se chalta hai.",
         "mood": "tense",
         "camera": "tense_push",
         "leadInSec": 0.40,
@@ -75,6 +78,7 @@ SCENES_SPEC = [
         "subCaption": "",
         "highlight": "jhagda pakka",
         "spokenText": "पूरा घर शांत हो गया। सबको लगा आज पहला झगड़ा पक्का है। बहू ने धीरे से एक छोटी सी डायरी निकाली और सास के आगे रख दी।",
+        "hinglishText": "Poora ghar shaant ho gaya. Sabko laga aaj pehla jhagda pakka hai. Bahu ne dheere se ek chhoti si diary nikali, aur saas ke aage rakh di.",
         "mood": "suspense_soft",
         "camera": "slow_push",
         "leadInSec": 0.35,
@@ -89,6 +93,7 @@ SCENES_SPEC = [
         "subCaption": "",
         "highlight": "sab badal diya",
         "spokenText": "बहू मुस्कुरा कर बोली— माँ जी, चाबी आपकी ही रहेगी। इस डायरी में बस उन सभी डिशेज़ के नाम लिखे हैं जो आपने अपने बेटे के लिए पच्चीस साल से बनाई हैं। कल से सुबह छह बजे मैं बनाऊँगी… आप बस बैठकर चाय पीजिएगा।",
+        "hinglishText": "Bahu muskura kar boli... Maa ji, chaabi aapki hi rahegi. Is diary me bas un sabhi dishes ke naam likhe hain, jo aapne apne bete ke liye 25 saal se banayi hain. Kal se subah 6 baje main banaugi... aap bas baith kar chai peejiyega.",
         "mood": "emotional",
         "camera": "emotional_drift",
         "leadInSec": 0.35,
@@ -103,6 +108,7 @@ SCENES_SPEC = [
         "subCaption": "Ghar me aisi bahu honi chahiye ya nahi?",
         "highlight": "\"YES\"",
         "spokenText": "सास की आँखों में आँसू आ गए, और उन्होंने बहू को गले लगा लिया। आपको क्या लगता है—घर में ऐसी बहू होनी चाहिए या नहीं? कमेंट में बताओ, और पार्ट टू के लिए YES लिखो!",
+        "hinglishText": "Saas ki aankhon me aansu aa gaye, aur unhone bahu ko gale laga liya. Aapko kya lagta hai, ghar me aisi bahu honi chahiye ya nahi? Comment me batao, aur Part 2 ke liye YES likho!",
         "mood": "warm",
         "camera": "pull_back",
         "leadInSec": 0.30,
@@ -518,9 +524,81 @@ def make_bgm(total_dur: float, twist_start_sec: float, silence_drop_sec: float, 
     return bgm.astype(np.float32)
 
 
+def slugify(text: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")
+    return slug or "story_reel"
+
+
+def write_story_script_txt(reel_data: Dict, specs: List[Dict], out_path: Optional[Path] = None) -> Path:
+    """Save a clean, ready-to-use .txt script for every story reel."""
+    SCRIPT_TXT_DIR.mkdir(parents=True, exist_ok=True)
+    title = str(reel_data.get("title", "Story Reel")).strip()
+    if out_path is None:
+        out_path = SCRIPT_TXT_DIR / f"{slugify(title)}.txt"
+
+    spec_by_id = {s["id"]: s for s in specs}
+    lines: List[str] = [
+        f"TITLE: {title}",
+        f"DURATION: {reel_data.get('totalDurationSec', 0):.2f}s",
+        f"FORMAT: {reel_data.get('width', 1080)}x{reel_data.get('height', 1920)} @ {reel_data.get('fps', 30)}fps",
+        f"VOICE: {reel_data.get('ttsProvider', 'edge')}",
+        "=" * 60,
+        "",
+        "FULL VOICEOVER SCRIPT (HINGLISH):",
+        "",
+    ]
+
+    for sc in reel_data.get("scenes", []):
+        spec = spec_by_id.get(sc["id"], {})
+        hinglish = spec.get("hinglishText") or spec.get("spokenText", "")
+        lines.append(f"[{sc['startSec']:.2f}s - {sc['endSec']:.2f}s] {sc['label']}:")
+        lines.append(hinglish)
+        lines.append("")
+
+    lines.extend([
+        "=" * 60,
+        "",
+        "FULL VOICEOVER SCRIPT (DEVANAGARI HINDI):",
+        "",
+    ])
+
+    for sc in reel_data.get("scenes", []):
+        spec = spec_by_id.get(sc["id"], {})
+        devanagari = spec.get("spokenText", "")
+        lines.append(f"[{sc['startSec']:.2f}s - {sc['endSec']:.2f}s] {sc['label']}:")
+        lines.append(devanagari)
+        lines.append("")
+
+    lines.extend([
+        "=" * 60,
+        "",
+        "ON-SCREEN CAPTIONS:",
+        "",
+    ])
+
+    for sc in reel_data.get("scenes", []):
+        sub = f" | {sc['subCaption']}" if sc.get("subCaption") else ""
+        lines.append(f"[{sc['startSec']:.2f}s - {sc['endSec']:.2f}s] {sc['label']}: {sc['caption']}{sub}")
+
+    sfx = reel_data.get("sfx", [])
+    if sfx:
+        lines.extend([
+            "",
+            "=" * 60,
+            "",
+            "SFX CUES:",
+            "",
+        ])
+        for cue in sfx:
+            lines.append(f"- {cue['timeSec']:.2f}s: {cue['id']} ({cue['src']}, vol={cue['volume']})")
+
+    out_path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
+    return out_path
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate story reel audio assets and timing JSON.")
-    parser.add_argument("--provider", choices=["auto", "gemini", "edge"], default="auto")
+    parser.add_argument("--provider", choices=["auto", "gemini", "edge"], default="edge")
     parser.add_argument("--edge-voice", default=DEFAULT_EDGE_VOICE)
     parser.add_argument("--edge-rate", default="+8%")
     parser.add_argument("--gemini-voice", default=DEFAULT_GEMINI_VOICE)
@@ -538,7 +616,7 @@ def main() -> None:
 
     provider = args.provider
     if provider == "auto":
-        provider = "gemini" if has_gemini else "edge"
+        provider = "edge"
 
     scene_wavs: List[Path] = []
     used_provider = provider
@@ -560,11 +638,18 @@ def main() -> None:
                     )
                     continue
                 except Exception as exc:
+                    if args.provider == "gemini":
+                        sys.exit(f"ERROR: Gemini TTS failed on {spec['id']}: {exc}")
                     print(f"  Gemini TTS failed ({exc}); falling back to edge-tts for remaining scenes.")
                     used_provider = "edge"
 
+            edge_text = (
+                spec["hinglishText"]
+                if args.edge_voice.lower().startswith("en-") and spec.get("hinglishText")
+                else spec["spokenText"]
+            )
             print(f"[TTS Edge] {spec['id']} ({args.edge_voice}, rate={args.edge_rate})...")
-            synthesize_edge_tts(spec["spokenText"], args.edge_voice, out_wav, rate=args.edge_rate)
+            synthesize_edge_tts(edge_text, args.edge_voice, out_wav, rate=args.edge_rate)
     else:
         for spec in SCENES_SPEC:
             scene_wavs.append(PUBLIC_STORY_DIR / f"vo_{spec['id']}.wav")
@@ -592,7 +677,7 @@ def main() -> None:
         vo_chunks.append((vo_start_sec, samples))
         timeline_scenes.append({
             "id": spec["id"],
-            "image": spec["image"],
+            "image": "",
             "label": spec["label"],
             "caption": spec["caption"],
             "subCaption": spec["subCaption"],
@@ -655,7 +740,9 @@ def main() -> None:
         "ttsProvider": used_provider,
     }
     DATA_OUT_PATH.write_text(json.dumps(reel_data, ensure_ascii=False, indent=2), encoding="utf-8")
+    txt_path = write_story_script_txt(reel_data, SCENES_SPEC)
     print(f"Wrote {DATA_OUT_PATH}")
+    print(f"Wrote {txt_path}")
     print("SFX cues:", reel_data["sfx"])
 
 

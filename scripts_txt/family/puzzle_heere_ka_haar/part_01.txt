@@ -1,0 +1,45 @@
+STATUS: FINAL v3 (targeting 9.5+/10)
+NICHE: family
+SUB-CATEGORY: Puzzle + Logic Mystery (Airtight!)
+TITLE: "Light Chali Gayi… Phir Heere Ka Haar Kaise Gayab Hua?"
+CHARACTER STYLE: pure-code 2D animated SVG (offline ref: sheet_a_family_animated.png)
+TARGET DURATION: ~44s (~112 words @ rate=+5%, 1080x1920 @ 30fps)
+VOICE: hi-IN-SwaraNeural (Sharp suspenseful female storyteller, rate=+5%, pitch=-1Hz)
+============================================================
+
+[HOOK — 0.0s-5.0s]
+[AMB: quiet night house hum + soft cricket chirp]
+[SFX: electrical power-cut zap + jewellery box snap]
+[VISUAL: Bulb flickers and dies into blue moonlight; glowing red badge '10:00 PM · BLACKOUT']
+HINGLISH: "Raat 10 baje se poore ghar ki bijli gayi hui thi — aadhe ghante baad Dadi ka heere ka haar gayab mila! Dadi ke alawa sirf 3 log ghar mein the."
+HINDI: "रात दस बजे से पूरे घर की बिजली गई हुई थी— आधे घंटे बाद दादी का हीरे का हार गायब मिला! दादी के अलावा सिर्फ तीन लोग घर में थे।"
+CAPTION: "10 PM BLACKOUT → Dadi ka heere ka haar GAYAB! 💎"
+
+[CLUES — 5.0s-20.0s]
+[SFX: 3 crisp spotlight clicks panning left-to-right]
+[VISUAL: 3 vertical suspect panels with SVG icons: gas flame | mobile battery | electric steam iron]
+HINGLISH: "Mami boli: 'Main gas par doodh garam kar rahi thi.' Chhota bhai bola: 'Main phone par offline game khel raha tha.' Chacha bole: 'Main abhi bhi electric iron se shirt press kar raha tha — bahar kuch suna hi nahi!'"
+HINDI: "मामी बोलीं: मैं गैस पर दूध गर्म कर रही थी। छोटा भाई बोला: मैं फोन पर ऑफलाइन गेम खेल रहा था। चाचा बोले: मैं अभी भी इलेक्ट्रिक आयरन से शर्ट प्रेस कर रहा था— बाहर कुछ सुना ही नहीं!"
+CAPTION: "Gas doodh · Offline phone · Electric iron — Kaun JHOOTA?"
+
+[PAUSE COUNTDOWN — 20.0s-26.0s]
+[SFX: accelerating wooden clock ticks 5-4-3-2-1]
+[VISUAL: Big golden radial countdown ring around 3 panels]
+HINGLISH: "5 seconds — sirf ek bahaana namumkin hai. Asli chor kaun?"
+HINDI: "पाँच सेकंड— सिर्फ एक बहाना नामुमकिन है। असली चोर कौन?"
+CAPTION: "5… 4… 3… 2… 1… ⏳"
+
+[SILENCE DROP + REVEAL — 26.0s-36.0s]
+[SILENCE DROP: 0.6s]
+[SFX: heavy gavel slam + red stamp thud]
+[VISUAL: Crimson 'JHOOT!' stamp slams over Chacha's panel; iron plug sparks red]
+HINGLISH: "Asli chor hai CHACHA! Gas aur phone battery bina bijli ke chal sakte hain — par blackout mein electric iron chal hi nahi sakta!"
+HINDI: "असली चोर है चाचा! गैस और फोन बैटरी बिना बिजली के चल सकते हैं— पर ब्लैकआउट में इलेक्ट्रिक आयरन चल ही नहीं सकता!"
+CAPTION: "CHOR = CHACHA! Blackout mein iron? ❌"
+
+[PART 2 CLIFFHANGER — 36.0s-44.0s]
+[SFX: faint brass key clink + low mystery swell]
+[VISUAL: Dadi's dark doorway cracks open; three glowing numbered keys glint inside]
+HINGLISH: "Haar abhi ghar ke andar hai — teen taalon mein se kis mein? Sahi jagah comment karo, Part 2 mein reveal!"
+HINDI: "हार अभी घर के अंदर है— तीन तालों में से किस में? सही जगह कमेंट करो, पार्ट टू में रिवील!"
+CAPTION: "Haar abhi ghar mein hai… Kahan? Part 2 → FOLLOW"

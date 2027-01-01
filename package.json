@@ -1,29 +1,47 @@
 {
   "name": "daily-reels-engine",
   "version": "1.0.0",
-  "description": "Automated 9:16 Instagram Reels generation engine powered by Remotion and Gemini API TTS",
+  "description": "Automated 9:16 pure-code Instagram Reels engine across lyrics, family mystery, animated drama, and horror niches",
   "private": true,
   "scripts": {
     "dev": "npx remotion studio src/index.ts",
     "audio": "python3 scripts/generate_audio.py",
+    "audio:niches": "python3 scripts/generate_niche_audio.py --niche all",
+    "audio:family": "python3 scripts/generate_niche_audio.py --niche family",
+    "audio:animated": "python3 scripts/generate_niche_audio.py --niche animated",
+    "audio:horror": "python3 scripts/generate_niche_audio.py --niche horror",
     "render": "npx remotion render src/index.ts ReelComposition out/final_reel.mp4",
+    "render:sky": "npx remotion render src/index.ts SkyMarketLyric out/daily/lyrics/sky_market_lyric.mp4",
+    "render:rap": "npx remotion render src/index.ts VoxelRapLyric out/daily/lyrics/voxel_rap_lyric.mp4",
+    "render:noir": "npx remotion render src/index.ts NoirVoxelLyric out/daily/lyrics/noir_voxel_lyric.mp4",
+    "render:family": "npx remotion render src/index.ts FamilyMysteryReel out/daily/family/family_mystery.mp4",
+    "render:animated": "npx remotion render src/index.ts AnimatedDramaReel out/daily/animated/animated_drama.mp4",
+    "render:horror": "npx remotion render src/index.ts HorrorReel out/daily/horror/horror_reel.mp4",
     "render:lyric": "npx remotion render src/index.ts LyricVideo out/lyric_video.mp4",
     "render:roblox": "npx remotion render src/index.ts RobloxLyricVideo out/roblox_lyric_video.mp4",
     "render:story": "npx remotion render src/index.ts StoryReel out/saas_bahu_reel.mp4",
     "audio:story": "python3 scripts/build_story_audio.py",
+    "series:audio": "python3 scripts/build_all_series.py",
+    "series:render": "python3 scripts/render_all_series.py",
+    "series:all": "python3 scripts/build_all_series.py && python3 scripts/render_all_series.py",
+    "daily:all": "python3 scripts/run_daily_all.py --niche all",
     "build": "npm run audio && npm run render",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@react-three/fiber": "^8.18.0",
     "@remotion/cli": "4.0.409",
     "@remotion/media": "4.0.409",
+    "@remotion/three": "^4.0.409",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "remotion": "4.0.409"
+    "remotion": "4.0.409",
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.188.0",
     "typescript": "^5.7.2"
   }
 }

@@ -1,0 +1,85 @@
+{
+  "slug": "family_puzzle_heere_ka_haar_p01",
+  "niche": "family",
+  "subCategory": "Puzzle Mystery",
+  "seriesTitle": "Heere Ka Haar",
+  "partLabel": "PUZZLE",
+  "scriptPath": "family/puzzle_heere_ka_haar/part_01.txt",
+  "outputMp4": "out/daily/family/puzzle_heere_ka_haar/part_01.mp4",
+  "visualTheme": "puzzle_haar",
+  "title": "Blackout Mein Heere Ka Haar Kaun Le Gaya?",
+  "accent": "#38BDF8",
+  "bgTop": "#090E1A",
+  "bgBot": "#1E293B",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 43.17,
+  "audioFile": "generated/series/family_puzzle_heere_ka_haar_p01_mix.wav",
+  "voRawFile": "generated/series/family_puzzle_heere_ka_haar_p01_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 9.67,
+      "caption": "10 PM BLACKOUT → Dadi ka heere ka haar GAYAB! 💎",
+      "hinglish": "Raat 10 baje se poore ghar ki bijli gayi hui thi — aadhe ghante baad Dadi ka heere ka haar gayab mila! Dadi ke alawa sirf 3 log ghar mein the.",
+      "hindi": "रात दस बजे से पूरे घर की बिजली गई हुई थी— आधे घंटे बाद दादी का हीरे का हार गायब मिला! दादी के अलावा सिर्फ तीन लोग घर में थे।",
+      "sfx": [
+        "electrical_zap"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "CLUES",
+      "startSec": 9.67,
+      "endSec": 23.13,
+      "caption": "Gas doodh · Offline phone · Electric iron — Kaun JHOOTA?",
+      "hinglish": "Mami boli: 'Main gas par doodh garam kar rahi thi.' Chhota bhai bola: 'Main phone par offline game khel raha tha.' Chacha bole: 'Main abhi bhi electric iron se shirt press kar raha tha — bahar kuch suna hi nahi!'",
+      "hindi": "मामी बोलीं: मैं गैस पर दूध गर्म कर रही थी। छोटा भाई बोला: मैं फोन पर ऑफलाइन गेम खेल रहा था। चाचा बोले: मैं अभी भी इलेक्ट्रिक आयरन से शर्ट प्रेस कर रहा था— बाहर कुछ सुना ही नहीं!",
+      "sfx": [],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "PAUSE COUNTDOWN",
+      "startSec": 23.13,
+      "endSec": 27.15,
+      "caption": "5… 4… 3… 2… 1… ⏳",
+      "hinglish": "5 seconds — sirf ek bahaana namumkin hai. Asli chor kaun?",
+      "hindi": "पाँच सेकंड— सिर्फ एक बहाना नामुमकिन है। असली चोर कौन?",
+      "sfx": [
+        "clock_ticks"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + REVEAL",
+      "startSec": 27.15,
+      "endSec": 35.51,
+      "caption": "CHOR = CHACHA! Blackout mein iron? ❌",
+      "hinglish": "Asli chor hai CHACHA! Gas aur phone battery bina bijli ke chal sakte hain — par blackout mein electric iron chal hi nahi sakta!",
+      "hindi": "असली चोर है चाचा! गैस और फोन बैटरी बिना बिजली के चल सकते हैं— पर ब्लैकआउट में इलेक्ट्रिक आयरन चल ही नहीं सकता!",
+      "sfx": [
+        "stamp_slam"
+      ],
+      "silenceDrop": 0.6
+    },
+    {
+      "label": "PART 2 CLIFFHANGER",
+      "startSec": 35.51,
+      "endSec": 43.17,
+      "caption": "Haar abhi ghar mein hai… Kahan? Part 2 → FOLLOW",
+      "hinglish": "Haar abhi ghar ke andar hai — teen taalon mein se kis mein? Sahi jagah comment karo, Part 2 mein reveal!",
+      "hindi": "हार अभी घर के अंदर है— तीन तालों में से किस में? सही जगह कमेंट करो, पार्ट टू में रिवील!",
+      "sfx": [
+        "key_clink"
+      ],
+      "silenceDrop": 0.0
+    }
+  ]
+}

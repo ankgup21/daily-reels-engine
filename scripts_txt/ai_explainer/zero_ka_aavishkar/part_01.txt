@@ -1,0 +1,52 @@
+STATUS: FINAL v3 (targeting 9.5+/10)
+NICHE: ai_explainer
+SUB-CATEGORY: History + Scientist + India Innovation
+TITLE: "Zero Se Pehle Bhi Zero Tha — Phir India Ne Duniya Kaise Badli?"
+CHARACTER STYLE: pure-code 2D animated SVG (offline ref: sheet_a_family_animated.png)
+TARGET DURATION: ~44s (~118 words @ rate=+6%, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (Crisp documentary explainer, rate=+6%, pitch=-3Hz)
+============================================================
+
+[HOOK — 0.0s-4.8s]
+[AMB: deep cosmic tanpura drone + soft vinyl crackle]
+[SFX: sharp chalk strike + sub-bass boom]
+[VISUAL: Pitch-slate 9:16 canvas; ancient Babylonian wedge mark beside glowing golden chalk '0']
+HINGLISH: "Babylonians ke paas bhi zero jaisa nishaan tha — phir duniya India ko credit kyun deti hai? Ek aise rule ki wajah se jisne calculation badal di!"
+HINDI: "बेबीलोनियंस के पास भी ज़ीरो जैसा निशान था— फिर दुनिया भारत को क्रेडिट क्यों देती है? एक ऐसे नियम की वजह से जिसने कैलकुलेशन बदल दी!"
+CAPTION: "Babylon ke paas bhi '0' tha… phir INDIA kyun jeeta? 🤯"
+
+[BEAT 1: ARYABHATA — 4.8s-12.5s]
+[SFX: parchment unroll whoosh + quill scratch]
+[VISUAL: Animated SVG timeline pin '499 CE · Patna'; grid flips 1 → 10 → 100]
+HINGLISH: "499 CE mein Patna ke Aryabhata ne place-value system banaya — par '0' ka alag symbol nahi diya."
+HINDI: "चार सौ निन्यानवे ईस्वी में पटना के आर्यभट्ट ने प्लेस-वैल्यू सिस्टम बनाया— पर ज़ीरो का अलग निशान नहीं दिया।"
+CAPTION: "499 CE · Patna · Aryabhata (Place-Value)"
+
+[BEAT 2: BRAHMAGUPTA BREAKTHROUGH — 12.5s-23.0s]
+[SFX: heavy stone stamp + metallic chime]
+[VISUAL: Split SVG chalk board: '5 + 0 = 5', '5 − 5 = 0']
+HINGLISH: "Game badla 628 CE mein — Bhillamala ke Brahmagupta ne pehli baar '0' ko asli number banaya: paanch plus zero paanch, aur paanch minus paanch zero!"
+HINDI: "गेम बदला छह सौ अट्ठाईस ईस्वी में— भिल्लमाल के ब्रह्मगुप्त ने पहली बार ज़ीरो को असली संख्या बनाया: पाँच प्लस ज़ीरो पाँच, और पाँच माइनस पाँच ज़ीरो!"
+CAPTION: "628 CE · Brahmagupta · '0' bana ASLI NUMBER! 📜"
+
+[BEAT 3: BINARY ROUTE — 23.0s-33.0s]
+[AMB SHIFT: rapid subtle digital synth pulse enters]
+[SFX: crisp whoosh arc + binary key clicks]
+[VISUAL: Animated SVG map arc: India → Baghdad → Europe → glowing '0 / 1' binary rain]
+HINGLISH: "Yeh idea Al-Khwarizmi se Europe pahuncha — aur baad mein Binary Logic bana! Waise India mein Pingala ne sadiyon pehle hi binary pattern likh diya tha."
+HINDI: "यह आइडिया अल-ख़्वारिज़्मी से यूरोप पहुँचा— और बाद में बाइनरी लॉजिक बना! वैसे भारत में पिंगल ने सदियों पहले ही बाइनरी पैटर्न लिख दिया था।"
+CAPTION: "India → Baghdad → Europe → Binary (0/1) 💻"
+
+[SILENCE DROP + PAYOFF — 33.0s-38.0s]
+[SILENCE DROP: 0.55s]
+[SFX: warm bass swell + single crystalline ding]
+[VISUAL: Binary rain freezes; giant golden '0' expands center safe zone]
+HINGLISH: "Aur aaj duniya ka sabse bada idea — 'kuch nahi' (0) — aapki poori screen chala raha hai."
+HINDI: "और आज दुनिया का सबसे बड़ा आइडिया— कुछ नहीं (ज़ीरो)— आपकी पूरी स्क्रीन चला रहा है।"
+CAPTION: "Sabse bada idea = 'Kuch Nahi' (0) ✨"
+
+[CTA — 38.0s-44.0s]
+[VISUAL: Split card 'HAAN / NAA']
+HINGLISH: "Par kya Brahmagupta ne zero se division sahi solve kiya tha? Haan ya naa — comment karo! Part 2 mein unki sabse interesting galti."
+HINDI: "पर क्या ब्रह्मगुप्त ने ज़ीरो से डिवीज़न सही सॉल्व किया था? हाँ या ना— कमेंट करो! पार्ट टू में उनकी सबसे दिलचस्प गलती।"
+CAPTION: "0 se divide sahi kiya? Haan/Naa 👇"

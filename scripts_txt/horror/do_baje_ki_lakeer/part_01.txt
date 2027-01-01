@@ -1,0 +1,45 @@
+STATUS: REWRITTEN FOR RE-REVIEW (v2 — targeting > 9.0/10)
+NICHE: horror
+SERIES: Do Baje Ki Lakeer
+PART: 1 / 3 — "Khaali Khaal"
+CHARACTER STYLE: hybrid horror_cast_v2.png + horror_3d_procedural.png (Malti 3D + Husband 3D + 2D atmospheric props)
+TARGET DURATION: ~44s (~106 words @ rate=-10%, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (Slow eerie male horror narrator, rate=-10%, pitch=-4Hz)
+============================================================
+
+[HOOK — 0.0s-5.2s]
+[AMB: night crickets + slow squeaky ceiling fan + deep sub-bass drone]
+[SFX: sharp bone-crisp fabric tear + sub-bass boom]
+[VISUAL: 3D close-up Malti (HorrorPuppet3D) in dark crimson chiaroscuro pulling porcelain face edge slightly downward]
+HINGLISH: "Meri biwi raat 2 baje apni khaal utaar kar mere bagal mein rakh deti thi... aur mujhe saat din tak pata hi nahi chala!"
+HINDI: "मेरी बीवी रात दो बजे अपनी खाल उतार कर मेरे बगल में रख देती थी… और मुझे सात दिन तक पता ही नहीं चला!"
+CAPTION: "रात 2 बजे… वो अपनी खाल उतार देती थी।"
+
+[BUILDUP — 5.2s-16.5s]
+[SFX: faint soft glass bangle clink + digital clock beep]
+[VISUAL: 2D painterly inserts — tight pallu hiding neck; fresh crimson sindoor line glowing across dark wooden doorway]
+HINGLISH: "Sirf do ajeeb baatein thi — woh gardan hamesha pallu se dhak kar rakhti, aur roz sone se pehle darwaze par sindoor ki taazi lakeer kheenchti."
+HINDI: "सिर्फ दो अजीब बातें थीं— वो गर्दन हमेशा पल्लू से ढक कर रखती, और रोज़ सोने से पहले दरवाज़े पर सिंदूर की ताज़ी लकीर खींचती।"
+CAPTION: "दरवाज़े पर रोज़ ताज़ी सिंदूर की लकीर।"
+
+[NIGHT 7 TRIGGER — 16.5s-23.5s]
+[SFX: light bulb pop + sudden quiet wind]
+[VISUAL: 2D glowing red '2:00 AM' digital clock snaps; Husband 3D wakes in cold blue moonlight]
+HINGLISH: "Saatvin raat theek 2 baje bulb band hua — aur pehli baar uski saans ki aawaz kamre se nahi, seedhi CHHAT se aayi!"
+HINDI: "सातवीं रात ठीक दो बजे बल्ब बंद हुआ— और पहली बार उसकी साँस की आवाज़ कमरे से नहीं, सीधी छत से आई!"
+CAPTION: "2:00 AM — उसकी साँस छत से आई…"
+
+[SILENCE DROP + SCARE — 23.5s-35.0s]
+[SILENCE DROP: 0.8s]
+[SFX: accelerating heartbeat + limp hollow fabric collapse + single glass bangle crack on tile]
+[VISUAL: Husband pulls blanket back; empty maroon saree & thin pale peeled mask lie flat on pillow; cracked red glass bangle rolls beside bed]
+HINGLISH: "Maine uske kandhe par haath rakha — kandha khaali takiye ki tarah dab gaya! Chadar hataayi toh woh nahi thi… sirf uski khaali saari aur patli khaal padi thi!"
+HINDI: "मैंने उसके कंधे पर हाथ रखा— कंधा खाली तकिये की तरह दब गया! चादर हटाई तो वो नहीं थी… सिर्फ उसकी खाली साड़ी और पतली खाल पड़ी थी!"
+CAPTION: "बिस्तर पर सिर्फ उसकी खाली खाल थी…"
+
+[CLIFFHANGER — 35.0s-44.0s]
+[SFX: slow hollow barefoot heel-drag thuds overhead panning L→R + faint wet fingernail scrape + glass shard fall]
+[VISUAL: Slow POV tilt up to cracked plaster ceiling; one broken red bangle drops from darkness]
+HINGLISH: "Tabhi chhat par ulte pair chalne ki aawaz aayi — aur ek tooti laal choodi mere kandhe par giri, bilkul gali wali boodhi choodi wali jaisi! Upar dekhte ya bahar bhagte? Comment karo — Part 2!"
+HINDI: "तभी छत पर उल्टे पैर चलने की आवाज़ आई— और एक टूटी लाल चूड़ी मेरे कंधे पर गिरी, बिल्कुल गली वाली बूढ़ी चूड़ी वाली जैसी! ऊपर देखते या बाहर भागते? कमेंट करो— पार्ट टू!"
+CAPTION: "टूटी लाल चूड़ी छत से गिरी… ऊपर देखते या भागते? Part 2!"

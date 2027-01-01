@@ -1,0 +1,77 @@
+{
+  "slug": "horror_do_baje_lakeer_p02",
+  "niche": "horror",
+  "subCategory": "Folk Horror",
+  "seriesTitle": "Do Baje Ki Lakeer",
+  "partLabel": "PART 2 / 3",
+  "scriptPath": "horror/do_baje_ki_lakeer/part_02.txt",
+  "outputMp4": "out/daily/horror/do_baje_ki_lakeer/part_02.mp4",
+  "visualTheme": "lakeer_p2",
+  "title": "Chheeni Hui Aawaz",
+  "accent": "#EF4444",
+  "bgTop": "#060409",
+  "bgBot": "#1E060B",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 52.38,
+  "audioFile": "generated/series/horror_do_baje_lakeer_p02_mix.wav",
+  "voRawFile": "generated/series/horror_do_baje_lakeer_p02_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algenib"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 10.12,
+      "caption": "कमरे की टूटी चूड़ी… उसके हाथ में थी!",
+      "hinglish": "Subah mere kamre wali tooti laal choodi gayab thi — aur woh baahar khadi boodhi choodi wali ke haath mein thi!",
+      "hindi": "सुबह मेरे कमरे वाली टूटी लाल चूड़ी गायब थी— और वो बाहर खड़ी बूढ़ी चूड़ी वाली के हाथ में थी!",
+      "sfx": [
+        "glass_shatter",
+        "sub_boom"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "WARNING LORE",
+      "startSec": 10.12,
+      "endSec": 24.11,
+      "caption": "“उसने मेरी आवाज़ छीन ली… लकीर मत मिटाना!”",
+      "hinglish": "Uski ungliyon par chhat ka geela choona tha. Woh phusphusayi — 'Uss daayan ne meri aawaz chheen li hai… sindoor lakeer mat mitana, warna woh andar ghus jayegi!'",
+      "hindi": "उसकी उंगलियों पर छत का गीला चूना था। वो फुसफुसाई— उस डायन ने मेरी आवाज़ छीन ली है… सिंदूर लकीर मत मिटाना, वरना वो अंदर घुस जाएगी!",
+      "sfx": [
+        "door_creak"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + 2 AM KNOCK",
+      "startSec": 24.11,
+      "endSec": 34.73,
+      "caption": "लकीर के पार: “ये सिंदूर मिटा दो ना…”",
+      "hinglish": "Us raat 2 baje teesri dastak hui. Lakeer ke paar meri biwi khadi thi… aur boli — 'Suno… yeh sindoor mita do na.'",
+      "hindi": "उस रात दो बजे तीसरी दस्तक हुई। लकीर के पार मेरी बीवी खड़ी थी… और बोली— सुनो… ये सिंदूर मिटा दो ना।",
+      "sfx": [
+        "hollow_knock",
+        "heartbeat"
+      ],
+      "silenceDrop": 0.7
+    },
+    {
+      "label": "NECK-CRACK CLIFFHANGER",
+      "startSec": 34.73,
+      "endSec": 52.38,
+      "caption": "आवाज़ उस बूढ़ी चूड़ी वाली की थी! Finale Part 3 → FOLLOW",
+      "hinglish": "Tabhi uski gardan ek taraf jhuk gayi — aur aawaz us boodhi choodi wali ki nikli! 2 baje aise koi darwaza khatkhataye toh kya karoge? Comment karo — Finale Part 3 miss mat karna!",
+      "hindi": "तभी उसकी गर्दन एक तरफ झुक गई— और आवाज़ उस बूढ़ी चूड़ी वाली की निकली! दो बजे ऐसे कोई दरवाज़ा खटखटाए तो क्या करोगे? कमेंट करो— फ़िनाले पार्ट 3 मिस मत करना!",
+      "sfx": [
+        "bone_crack"
+      ],
+      "silenceDrop": 0.0
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "ai_pokhran_1998_p01",
+  "niche": "ai_explainer",
+  "subCategory": "India Event + Science",
+  "seriesTitle": "Pokhran 1998",
+  "partLabel": "PART 1",
+  "scriptPath": "ai_explainer/pokhran_1998/part_01.txt",
+  "outputMp4": "out/daily/ai_explainer/pokhran_1998/part_01.mp4",
+  "visualTheme": "pokhran_explainer",
+  "title": "Pokhran 1998 — Satellites Ke Beech 3 Bombs Kaise Chhupaye?",
+  "accent": "#F97316",
+  "bgTop": "#1C1917",
+  "bgBot": "#451A03",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 54.95,
+  "audioFile": "generated/series/ai_pokhran_1998_p01_mix.wav",
+  "voRawFile": "generated/series/ai_pokhran_1998_p01_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "hi-in-training-7"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 8.14,
+      "caption": "Spy satellites upar… neeche 3 bombs. KAISE? 🛰️",
+      "hinglish": "1998 mein American spy satellites Pokhran par nazar rakh rahe the — phir bhi teen nuclear bombs chupchaap lag gaye. Kaise?",
+      "hindi": "उन्नीस सौ अट्ठानवे में अमेरिकन स्पाई सैटेलाइट पोखरण पर नज़र रख रहे थे— फिर भी तीन न्यूक्लियर बम चुपचाप लग गए। कैसे?",
+      "sfx": [
+        "radar_ping"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "BEAT 1: ORBITAL TIMING",
+      "startSec": 8.14,
+      "endSec": 19.6,
+      "caption": "Blind-spot window → sirf RAAT ko kaam + zero tracks!",
+      "hinglish": "Satellites fixed orbits par guzarte hain. Team ne unka blind-spot chart banaya — kaam sirf raat ko hota, aur subah se pehle tyre tracks aur mitti mita di jaati!",
+      "hindi": "सैटेलाइट फिक्स्ड ऑर्बिट पर गुज़रते हैं। टीम ने उनका ब्लाइंड-स्पॉट चार्ट बनाया— काम सिर्फ रात को होता, और सुबह से पहले टायर के निशान और मिट्टी के ढेर बराबर कर दिए जाते!",
+      "sfx": [
+        "whoosh"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "BEAT 2: MAJOR GENERAL PRITHVIRAJ",
+      "startSec": 19.6,
+      "endSec": 30.71,
+      "caption": "Dr. Kalam's code name: MAJOR GENERAL PRITHVIRAJ 🇮🇳",
+      "hinglish": "Mission army drill bankar chala — 58th Engineer Regiment ke beech scientists uniform mein kaam karte. Aur Dr. A.P.J. Abdul Kalam ka code name tha… Major General Prithviraj!",
+      "hindi": "मिशन आर्मी ड्रिल बनकर चला— अट्ठावनवीं इंजीनियर रेजीमेंट के बीच वैज्ञानिक यूनिफॉर्म में काम करते। और डॉक्टर ए पी जे अब्दुल कलाम का कोड नेम था… मेजर जनरल पृथ्वीराज!",
+      "sfx": [
+        "stamp_slam"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + CLIMAX",
+      "startSec": 30.71,
+      "endSec": 46.35,
+      "caption": "11 May 1998 · 3:45 PM → 5:30 PM World SHOCKED! 📈",
+      "hinglish": "11 May 1998, dopahar 3:45 baje — Operation Shakti. Teen nuclear devices ek saath underground test kiye gaye. Duniya ko karib 1 ghante 45 minute baad pata chala, jab 5:30 baje India ne press conference ki!",
+      "hindi": "ग्यारह मई उन्नीस सौ अट्ठानवे, दोपहर तीन बजकर पैंतालीस मिनट पर— ऑपरेशन शक्ति। तीन न्यूक्लियर डिवाइस एक साथ अंडरग्राउंड टेस्ट किए गए। दुनिया को करीब एक घंटे पैंतालीस मिनट बाद पता चला, जब साढ़े पाँच बजे भारत ने प्रेस कॉन्फ्रेंस की!",
+      "sfx": [
+        "seismograph_rattle",
+        "sub_boom"
+      ],
+      "silenceDrop": 0.75
+    },
+    {
+      "label": "CTA",
+      "startSec": 46.35,
+      "endSec": 54.95,
+      "caption": "13 May ko phir wahi trick kaise? Comment 'SHAKTI' 👇",
+      "hinglish": "Par 13 May ko, jab poori duniya Pokhran dekh rahi thi, India ne do aur tests kaise kiye? Part 2 ke liye 'SHAKTI' comment karo!",
+      "hindi": "पर तेरह मई को, जब पूरी दुनिया पोखरण देख रही थी, भारत ने दो और टेस्ट कैसे किए? पार्ट टू के लिए शक्ति कमेंट करो!",
+      "sfx": [
+        "warm_chord"
+      ],
+      "silenceDrop": 0.0
+    }
+  ]
+}

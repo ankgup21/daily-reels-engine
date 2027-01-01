@@ -1,35 +1,27 @@
-name: Daily Reels Render
+name: Daily Multi-Niche Reels Render
 
 on:
   schedule:
-    # Runs daily at 09:00 AM IST (03:30 UTC)
+    # Runs daily at 09:00 AM IST (03:30 UTC) across ALL reference niches
     - cron: "30 3 * * *"
   workflow_dispatch:
     inputs:
-      target:
-        description: "Which composition to render"
+      niche:
+        description: "Which reference niche folder to render"
         required: true
         default: "all"
         type: choice
         options:
           - all
-          - ReelComposition
-          - LyricVideo
-          - RobloxLyricVideo
-      tts_provider:
-        description: "TTS provider for ReelComposition"
-        required: true
-        default: "auto"
-        type: choice
-        options:
-          - auto
-          - edge
-          - gemini
+          - lyrics
+          - family
+          - animated
+          - horror
 
 jobs:
-  render-reels:
+  render-daily-niches:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -53,31 +45,16 @@ jobs:
         run: npm ci
 
       - name: Install Python dependencies
-        run: pip install --upgrade edge-tts google-genai python-dotenv
+        run: pip install --upgrade edge-tts numpy scipy python-dotenv
 
-      - name: Generate voiceover audio
-        if: ${{ github.event_name == 'schedule' || inputs.target == 'all' || inputs.target == 'ReelComposition' }}
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Run multi-niche daily pipeline (voiceover + BGM + Remotion render)
         run: |
-          PROVIDER="${{ inputs.tts_provider || 'auto' }}"
-          python scripts/generate_audio.py --provider "$PROVIDER"
+          NICHE="${{ inputs.niche || 'all' }}"
+          python scripts/run_daily_all.py --niche "$NICHE"
 
-      - name: Render ReelComposition (out/final_reel.mp4)
-        if: ${{ github.event_name == 'schedule' || inputs.target == 'all' || inputs.target == 'ReelComposition' }}
-        run: npm run render
-
-      - name: Render LyricVideo (out/lyric_video.mp4)
-        if: ${{ github.event_name == 'schedule' || inputs.target == 'all' || inputs.target == 'LyricVideo' }}
-        run: npm run render:lyric
-
-      - name: Render RobloxLyricVideo (out/roblox_lyric_video.mp4)
-        if: ${{ github.event_name == 'schedule' || inputs.target == 'all' || inputs.target == 'RobloxLyricVideo' }}
-        run: npm run render:roblox
-
-      - name: Upload rendered MP4 artifacts
+      - name: Upload rendered MP4 artifacts by niche
         uses: actions/upload-artifact@v4
         with:
-          name: daily-reels-${{ github.run_number }}
-          path: out/*.mp4
+          name: daily-reels-all-${{ github.run_number }}
+          path: out/daily/**/*.mp4
           retention-days: 14

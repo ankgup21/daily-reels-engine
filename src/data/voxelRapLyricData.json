@@ -1,0 +1,53 @@
+{
+  "title": "DABDABA",
+  "artist": "Voxel Rap Edit",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "",
+  "bpm": 128,
+  "lines": [
+    {
+      "startSec": 0,
+      "endSec": 3.0,
+      "scene": "village",
+      "topText": "JO BOL",
+      "heroText": "DABDABA"
+    },
+    {
+      "startSec": 3.0,
+      "endSec": 6.0,
+      "scene": "village",
+      "topText": "THE HIGHER",
+      "heroText": "LEVEL"
+    },
+    {
+      "startSec": 6.0,
+      "endSec": 9.0,
+      "scene": "carnival",
+      "topText": "KYUNKI",
+      "heroText": "FULL POWER"
+    },
+    {
+      "startSec": 9.0,
+      "endSec": 12.0,
+      "scene": "carnival",
+      "topText": "MUJHE",
+      "heroText": "ROK NA PAYE"
+    },
+    {
+      "startSec": 12.0,
+      "endSec": 15.0,
+      "scene": "gold_dust",
+      "topText": "THE BIGGER",
+      "heroText": "FIGURE"
+    },
+    {
+      "startSec": 15.0,
+      "endSec": 18.0,
+      "scene": "gold_dust",
+      "topText": "APNA",
+      "heroText": "GAME STRONG"
+    }
+  ]
+}

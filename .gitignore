@@ -7,8 +7,14 @@ node_modules/
 !.env.example
 
 # Generated media & render outputs
-public/voiceover.wav
+public/
 out/
+reference/
+voice_samples/
+lyrics_inbox/*.mp3
+lyrics_inbox/*.wav
+lyrics_inbox/*.m4a
+lyrics_inbox/*.mp4
 
 # Python cache & virtual environments
 __pycache__/

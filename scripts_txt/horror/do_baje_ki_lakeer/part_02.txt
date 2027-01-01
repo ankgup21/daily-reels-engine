@@ -1,0 +1,39 @@
+STATUS: FINAL v3 (targeting 9.5+/10)
+NICHE: horror
+SERIES: Do Baje Ki Lakeer
+PART: 2 / 3 — "Chheeni Hui Aawaz"
+CHARACTER STYLE: hybrid horror_cast_v2.png + horror_3d_procedural.png (Choodi Wali 3D + Suman 3D as entity wearing Malti's doppelgänger form + Husband 3D)
+TARGET DURATION: ~45s (~98 words @ rate=-10%, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (Slow eerie male horror narrator, rate=-10%, pitch=-4Hz)
+============================================================
+
+[HOOK — 0.0s-5.2s]
+[AMB: heavy morning wind + eerie distant crow caw]
+[SFX: glass bangle shatter + low sub-bass hit]
+[VISUAL: 3D close-up Choodi Wali (HorrorPuppet3D) under hanging glossy bangle rack; pale hazel unblinking stare]
+HINGLISH: "Subah mere kamre wali tooti laal choodi gayab thi — aur woh baahar khadi boodhi choodi wali ke haath mein thi!"
+HINDI: "सुबह मेरे कमरे वाली टूटी लाल चूड़ी गायब थी— और वो बाहर खड़ी बूढ़ी चूड़ी वाली के हाथ में थी!"
+CAPTION: "कमरे की टूटी चूड़ी… उसके हाथ में थी!"
+
+[WARNING LORE — 5.2s-19.0s]
+[SFX: slow wooden door creak + muffled raspy breath]
+[VISUAL: Macro close-up of Choodi Wali's pale knuckles holding cracked red bangle coated with wet white ceiling lime]
+HINGLISH: "Uski ungliyon par chhat ka geela choona tha. Woh phusphusayi — 'Uss daayan ne meri aawaz chheen li hai… sindoor lakeer mat mitana, warna woh andar ghus jayegi!'"
+HINDI: "उसकी उंगलियों पर छत का गीला चूना था। वो फुसफुसाई— उस डायन ने मेरी आवाज़ छीन ली है… सिंदूर लकीर मत मिटाना, वरना वो अंदर घुस जाएगी!"
+CAPTION: "“उसने मेरी आवाज़ छीन ली… लकीर मत मिटाना!”"
+
+[SILENCE DROP + 2 AM KNOCK — 19.0s-30.5s]
+[AMB SHIFT: dead 2 AM wind + distant dog bark cutting abruptly]
+[SILENCE DROP: 0.7s]
+[SFX: three slow hollow wooden knocks + accelerating heartbeat]
+[VISUAL: Peephole framing; entity wearing Malti's doppelgänger face (Suman 3D) half-lit outside door; crimson sindoor line glows beneath bare feet]
+HINGLISH: "Us raat 2 baje teesri dastak hui. Lakeer ke paar meri biwi khadi thi… aur boli — 'Suno… yeh sindoor mita do na.'"
+HINDI: "उस रात दो बजे तीसरी दस्तक हुई। लकीर के पार मेरी बीवी खड़ी थी… और बोली— सुनो… ये सिंदूर मिटा दो ना।"
+CAPTION: "लकीर के पार: “ये सिंदूर मिटा दो ना…”"
+
+[NECK-CRACK CLIFFHANGER — 30.5s-45.0s]
+[SFX: sharp bone neck-crack + dual-voice morph: soft wife whisper pitching down into raspy old-woman croak]
+[VISUAL: Entity's 3D head snaps unnaturally 90° sideways into magenta floral pallu; white sclera widens]
+HINGLISH: "Tabhi uski gardan ek taraf jhuk gayi — aur aawaz us boodhi choodi wali ki nikli! 2 baje aise koi darwaza khatkhataye toh kya karoge? Comment karo — Finale Part 3 miss mat karna!"
+HINDI: "तभी उसकी गर्दन एक तरफ झुक गई— और आवाज़ उस बूढ़ी चूड़ी वाली की निकली! दो बजे ऐसे कोई दरवाज़ा खटखटाए तो क्या करोगे? कमेंट करो— फ़िनाले पार्ट 3 मिस मत करना!"
+CAPTION: "आवाज़ उस बूढ़ी चूड़ी वाली की थी! Finale Part 3 → FOLLOW"

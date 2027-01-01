@@ -1,0 +1,45 @@
+STATUS: FINAL v3 (targeting 9.5+/10)
+NICHE: family
+SUB-CATEGORY: Interesting + Clever Logic Double-Twist
+TITLE: "Dadi Ka ₹500 Wala Test — Double Twist!"
+CHARACTER STYLE: pure-code 2D animated SVG (offline ref: sheet_a_family_animated.png)
+TARGET DURATION: ~44s (~116 words @ rate=+6%, 1080x1920 @ 30fps)
+VOICE: hi-IN-SwaraNeural (Witty expressive storyteller, rate=+6%, pitch=+0Hz)
+============================================================
+
+[HOOK — 0.0s-5.0s]
+[AMB: playful quiet wooden room clock tick]
+[SFX: crisp ₹500 note snap + wooden lock clack]
+[VISUAL: Bright room; Dadi holds crisp ₹500 note + golden envelope labeled 'GIFT: ₹50,000']
+HINGLISH: "Dadi ne teeno bachchon ko 500 rupaye diye — 'Jo kamra poora bhar dega, use 50,000 milenge! Par purani mombatti wali trick mat lagana.'"
+HINDI: "दादी ने तीनों बच्चों को पाँच सौ रुपये दिए— जो कमरा पूरा भर देगा, उसे पचास हज़ार मिलेंगे! पर पुरानी मोमबत्ती वाली ट्रिक मत लगाना।"
+CAPTION: "₹500 se kamra bharo → Prize ₹50,000! (No candle!)"
+
+[ATTEMPTS — 5.0s-16.0s]
+[SFX: balloons pop squeak + paper rustle fail buzzer]
+[VISUAL: Split attempts — Bhai stacks cardboard boxes; Didi inflates balloons; Chhoti smiles holding tiny ₹10 packet]
+HINGLISH: "Bada bhai cardboards laaya — kamra aadha hi bhara. Didi ne gubbaare fulaaye — kone khaali reh gaye. Chhoti par sab hanse — woh sirf 10 rupaye ka packet laayi!"
+HINDI: "बड़ा भाई कार्डबोर्ड लाया— कमरा आधा ही भरा। दीदी ने गुब्बारे फुलाए— कोने खाली रह गए। छोटी पर सब हँसे— वो सिर्फ दस रुपये का पैकेट लाई!"
+CAPTION: "Cardboard ❌ · Gubbaare ❌ · Chhoti: ₹10 ka packet?!"
+
+[PAUSE BEAT — 16.0s-21.0s]
+[SFX: 4 crisp countdown ticks]
+[VISUAL: Warm dim dusk room glow; golden question mark pulses beside '₹490' badge]
+HINGLISH: "3 seconds — bina mombatti ke, us ₹10 ke packet ne poora kamra kaise bhara?"
+HINDI: "तीन सेकंड— बिना मोमबत्ती के, उस दस रुपये के पैकेट ने पूरा कमरा कैसे भरा?"
+CAPTION: "Bina MOMBATTI ke ₹10 se kaise bhara? ⏳"
+
+[SILENCE DROP + DOUBLE TWIST — 21.0s-36.0s]
+[SILENCE DROP: 0.7s]
+[SFX: crisp match strike + warm ember whoosh + coin chime]
+[VISUAL: Golden incense smoke swirls into every corner of the 1080x1920 frame; glowing badge '₹490 BACHAYE!']
+HINGLISH: "Usne ghar ki maachis se ek agarbatti jalayi! 10 second mein mehak har kone aur daraz mein bhar gayi — aur usne 490 rupaye Dadi ko wapas kar diye! Dadi boli: 'Asli dimaag kam kharch mein poora kaam kar deta hai!'"
+HINDI: "उसने घर की माचिस से एक अगरबत्ती जलाई! दस सेकंड में महक हर कोने और दराज़ में भर गई— और उसने चार सौ नब्बे रुपये दादी को वापस कर दिए! दादी बोलीं: असली दिमाग कम खर्च में पूरा काम कर देता है!"
+CAPTION: "₹10 ki AGARBATTI = poora kamra + ₹490 SAVED! ✨"
+
+[CTA — 36.0s-44.0s]
+[SFX: bright warm bell chime]
+[VISUAL: Clean prompt card: 'Bina mombatti & agarbatti ke aap kya laate?']
+HINGLISH: "Bina mombatti aur agarbatti ke aap ₹500 mein kya laate? Sabse smart comment pin karunga!"
+HINDI: "बिना मोमबत्ती और अगरबत्ती के आप पाँच सौ रुपये में क्या लाते? सबसे स्मार्ट कमेंट पिन करूँगा!"
+CAPTION: "Mombatti & agarbatti mana! Aap kya laate? COMMENT 👇"

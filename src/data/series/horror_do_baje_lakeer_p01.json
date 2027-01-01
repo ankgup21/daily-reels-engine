@@ -1,0 +1,87 @@
+{
+  "slug": "horror_do_baje_lakeer_p01",
+  "niche": "horror",
+  "subCategory": "Folk Horror",
+  "seriesTitle": "Do Baje Ki Lakeer",
+  "partLabel": "PART 1 / 3",
+  "scriptPath": "horror/do_baje_ki_lakeer/part_01.txt",
+  "outputMp4": "out/daily/horror/do_baje_ki_lakeer/part_01.mp4",
+  "visualTheme": "lakeer_p1",
+  "title": "Khaali Khaal",
+  "accent": "#DC2626",
+  "bgTop": "#050306",
+  "bgBot": "#24080C",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 65.15,
+  "audioFile": "generated/series/horror_do_baje_lakeer_p01_mix.wav",
+  "voRawFile": "generated/series/horror_do_baje_lakeer_p01_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Algenib"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 10.63,
+      "caption": "रात 2 बजे… वो अपनी खाल उतार देती थी।",
+      "hinglish": "Meri biwi raat 2 baje apni khaal utaar kar mere bagal mein rakh deti thi... aur mujhe saat din tak pata hi nahi chala!",
+      "hindi": "मेरी बीवी रात दो बजे अपनी खाल उतार कर मेरे बगल में रख देती थी… और मुझे सात दिन तक पता ही नहीं चला!",
+      "sfx": [
+        "sub_boom",
+        "fabric_tear"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "BUILDUP",
+      "startSec": 10.63,
+      "endSec": 23.44,
+      "caption": "दरवाज़े पर रोज़ ताज़ी सिंदूर की लकीर।",
+      "hinglish": "Sirf do ajeeb baatein thi — woh gardan hamesha pallu se dhak kar rakhti, aur roz sone se pehle darwaze par sindoor ki taazi lakeer kheenchti.",
+      "hindi": "सिर्फ दो अजीब बातें थीं— वो गर्दन हमेशा पल्लू से ढक कर रखती, और रोज़ सोने से पहले दरवाज़े पर सिंदूर की ताज़ी लकीर खींचती।",
+      "sfx": [
+        "bangle_clink"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "NIGHT 7 TRIGGER",
+      "startSec": 23.44,
+      "endSec": 33.5,
+      "caption": "2:00 AM — उसकी साँस छत से आई…",
+      "hinglish": "Saatvin raat theek 2 baje bulb band hua — aur pehli baar uski saans ki aawaz kamre se nahi, seedhi CHHAT se aayi!",
+      "hindi": "सातवीं रात ठीक दो बजे बल्ब बंद हुआ— और पहली बार उसकी साँस की आवाज़ कमरे से नहीं, सीधी छत से आई!",
+      "sfx": [
+        "bulb_pop"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + SCARE",
+      "startSec": 33.5,
+      "endSec": 46.84,
+      "caption": "बिस्तर पर सिर्फ उसकी खाली खाल थी…",
+      "hinglish": "Maine uske kandhe par haath rakha — kandha khaali takiye ki tarah dab gaya! Chadar hataayi toh woh nahi thi… sirf uski khaali saari aur patli khaal padi thi!",
+      "hindi": "मैंने उसके कंधे पर हाथ रखा— कंधा खाली तकिये की तरह दब गया! चादर हटाई तो वो नहीं थी… सिर्फ उसकी खाली साड़ी और पतली खाल पड़ी थी!",
+      "sfx": [
+        "bangle_clink",
+        "heartbeat"
+      ],
+      "silenceDrop": 0.8
+    },
+    {
+      "label": "CLIFFHANGER",
+      "startSec": 46.84,
+      "endSec": 65.15,
+      "caption": "टूटी लाल चूड़ी छत से गिरी… ऊपर देखते या भागते? Part 2!",
+      "hinglish": "Tabhi chhat par ulte pair chalne ki aawaz aayi — aur ek tooti laal choodi mere kandhe par giri, bilkul gali wali boodhi choodi wali jaisi! Upar dekhte ya bahar bhagte? Comment karo — Part 2!",
+      "hindi": "तभी छत पर उल्टे पैर चलने की आवाज़ आई— और एक टूटी लाल चूड़ी मेरे कंधे पर गिरी, बिल्कुल गली वाली बूढ़ी चूड़ी वाली जैसी! ऊपर देखते या बाहर भागते? कमेंट करो— पार्ट टू!",
+      "sfx": [],
+      "silenceDrop": 0.0
+    }
+  ]
+}

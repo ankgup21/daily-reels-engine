@@ -3,26 +3,26 @@
   "fps": 30,
   "width": 1080,
   "height": 1920,
-  "totalDurationSec": 50.673,
+  "totalDurationSec": 50.807,
   "voiceoverSrc": "story/voiceover_master.wav",
   "bgmSrc": "story/bgm_story.wav",
   "sfx": [
     {
       "id": "key_clink",
       "src": "story/sfx_key_clink.wav",
-      "timeSec": 4.908,
+      "timeSec": 4.692,
       "volume": 0.7
     },
     {
       "id": "bass_thud",
       "src": "story/sfx_bass_thud.wav",
-      "timeSec": 5.688,
+      "timeSec": 5.472,
       "volume": 0.62
     },
     {
       "id": "paper_flip",
       "src": "story/sfx_paper_flip.wav",
-      "timeSec": 23.066,
+      "timeSec": 23.319,
       "volume": 0.64
     }
   ],
@@ -37,9 +37,9 @@
       "mood": "suspense",
       "camera": "hook_zoom",
       "startSec": 0.0,
-      "endSec": 5.628,
+      "endSec": 5.412,
       "voStartSec": 0.18,
-      "voDurationSec": 5.098
+      "voDurationSec": 4.882
     },
     {
       "id": "scene2",
@@ -50,10 +50,10 @@
       "highlight": "mere hisaab se",
       "mood": "tense",
       "camera": "tense_push",
-      "startSec": 5.628,
-      "endSec": 14.802,
-      "voStartSec": 5.948,
-      "voDurationSec": 8.434
+      "startSec": 5.412,
+      "endSec": 14.971,
+      "voStartSec": 5.732,
+      "voDurationSec": 8.819
     },
     {
       "id": "scene3",
@@ -64,10 +64,10 @@
       "highlight": "jhagda pakka",
       "mood": "suspense_soft",
       "camera": "slow_push",
-      "startSec": 14.802,
-      "endSec": 23.846,
-      "voStartSec": 15.082,
-      "voDurationSec": 8.314
+      "startSec": 14.971,
+      "endSec": 24.099,
+      "voStartSec": 15.251,
+      "voDurationSec": 8.398
     },
     {
       "id": "scene4",
@@ -78,10 +78,10 @@
       "highlight": "sab badal diya",
       "mood": "emotional",
       "camera": "emotional_drift",
-      "startSec": 23.846,
-      "endSec": 39.066,
-      "voStartSec": 24.126,
-      "voDurationSec": 14.49
+      "startSec": 24.099,
+      "endSec": 39.121,
+      "voStartSec": 24.379,
+      "voDurationSec": 14.292
     },
     {
       "id": "scene5",
@@ -92,11 +92,11 @@
       "highlight": "\"YES\"",
       "mood": "warm",
       "camera": "pull_back",
-      "startSec": 39.066,
-      "endSec": 50.673,
-      "voStartSec": 39.286,
-      "voDurationSec": 10.337
+      "startSec": 39.121,
+      "endSec": 50.807,
+      "voStartSec": 39.341,
+      "voDurationSec": 10.416
     }
   ],
-  "ttsProvider": "edge (atempo 1.24x)"
+  "ttsProvider": "edge (en-IN-NeerjaExpressiveNeural, atempo 1.18x)"
 }

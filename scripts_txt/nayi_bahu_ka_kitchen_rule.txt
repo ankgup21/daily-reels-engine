@@ -1,0 +1,59 @@
+TITLE: Nayi Bahu Ka Kitchen Rule
+DURATION: 50.81s
+FORMAT: 1080x1920 @ 30fps
+VOICE: edge (en-IN-NeerjaExpressiveNeural, atempo 1.18x)
+============================================================
+
+FULL VOICEOVER SCRIPT (HINGLISH):
+
+[0.00s - 5.41s] THE HOOK:
+Shaadi ke teesre hi din... bahu ne kitchen ki chaabi, saas ke haath se lekar table par rakh di.
+
+[5.41s - 14.97s] CONFLICT:
+Saas ne gusse se dekha aur boli... Itni jaldi raaj chalana hai? Is ghar me subah 6 baje sabko chai milti hai, aur kitchen mere hisaab se chalta hai.
+
+[14.97s - 24.10s] SUSPENSE:
+Poora ghar shaant ho gaya. Sabko laga aaj pehla jhagda pakka hai. Bahu ne dheere se ek chhoti si diary nikali, aur saas ke aage rakh di.
+
+[24.10s - 39.12s] THE TWIST:
+Bahu muskura kar boli... Maa ji, chaabi aapki hi rahegi. Is diary me bas un sabhi dishes ke naam likhe hain, jo aapne apne bete ke liye 25 saal se banayi hain. Kal se subah 6 baje main banaugi... aap bas baith kar chai peejiyega.
+
+[39.12s - 50.81s] OUTRO:
+Saas ki aankhon me aansu aa gaye, aur unhone bahu ko gale laga liya. Aapko kya lagta hai, ghar me aisi bahu honi chahiye ya nahi? Comment me batao, aur Part 2 ke liye YES likho!
+
+============================================================
+
+FULL VOICEOVER SCRIPT (DEVANAGARI HINDI):
+
+[0.00s - 5.41s] THE HOOK:
+शादी के तीसरे ही दिन… बहू ने किचन की चाबी सास के हाथ से लेकर टेबल पर रख दी।
+
+[5.41s - 14.97s] CONFLICT:
+सास ने गुस्से से देखा और बोली— इतनी जल्दी राज चलाना है? इस घर में सुबह छह बजे सबको चाय मिलती है, और किचन मेरे हिसाब से चलता है।
+
+[14.97s - 24.10s] SUSPENSE:
+पूरा घर शांत हो गया। सबको लगा आज पहला झगड़ा पक्का है। बहू ने धीरे से एक छोटी सी डायरी निकाली और सास के आगे रख दी।
+
+[24.10s - 39.12s] THE TWIST:
+बहू मुस्कुरा कर बोली— माँ जी, चाबी आपकी ही रहेगी। इस डायरी में बस उन सभी डिशेज़ के नाम लिखे हैं जो आपने अपने बेटे के लिए पच्चीस साल से बनाई हैं। कल से सुबह छह बजे मैं बनाऊँगी… आप बस बैठकर चाय पीजिएगा।
+
+[39.12s - 50.81s] OUTRO:
+सास की आँखों में आँसू आ गए, और उन्होंने बहू को गले लगा लिया। आपको क्या लगता है—घर में ऐसी बहू होनी चाहिए या नहीं? कमेंट में बताओ, और पार्ट टू के लिए YES लिखो!
+
+============================================================
+
+ON-SCREEN CAPTIONS:
+
+[0.00s - 5.41s] THE HOOK: Teesre hi din kitchen ki chaabi?! 🔑😳
+[5.41s - 14.97s] CONFLICT: "Is ghar me kitchen mere hisaab se chalta hai!"
+[14.97s - 24.10s] SUSPENSE: Sabko laga aaj jhagda pakka hai...
+[24.10s - 39.12s] THE TWIST: Par us diary ne sab badal diya 🥺❤️
+[39.12s - 50.81s] OUTRO: Part 2 ke liye Comment "YES" 👇 | Ghar me aisi bahu honi chahiye ya nahi?
+
+============================================================
+
+SFX CUES:
+
+- 4.69s: key_clink (story/sfx_key_clink.wav, vol=0.7)
+- 5.47s: bass_thud (story/sfx_bass_thud.wav, vol=0.62)
+- 23.32s: paper_flip (story/sfx_paper_flip.wav, vol=0.64)

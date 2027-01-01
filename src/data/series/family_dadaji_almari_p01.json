@@ -1,0 +1,75 @@
+{
+  "slug": "family_dadaji_almari_p01",
+  "niche": "family",
+  "subCategory": "Suspense Mystery",
+  "seriesTitle": "Dadaji Ki Band Almari",
+  "partLabel": "PART 1 / 3",
+  "scriptPath": "family/dadaji_ki_band_almari/part_01.txt",
+  "outputMp4": "out/daily/family/dadaji_ki_band_almari/part_01.mp4",
+  "visualTheme": "dadaji_p1",
+  "title": "Gyarah Baje Ki Chabi",
+  "accent": "#F59E0B",
+  "bgTop": "#0F172A",
+  "bgBot": "#2B1418",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 39.82,
+  "audioFile": "generated/series/family_dadaji_almari_p01_mix.wav",
+  "voRawFile": "generated/series/family_dadaji_almari_p01_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 7.56,
+      "caption": "11 बजे अलमारी से आवाज़ आती है! 😨🔑",
+      "hinglish": "Dadaji marne se pehle ek baat keh gaye the... raat 11 baje agar us almari se awaaz aaye, toh use kabhi mat kholna!",
+      "hindi": "दादाजी मरने से पहले एक बात कह गए थे… रात ग्यारह बजे अगर उस अलमारी से आवाज़ आए, तो उसे कभी मत खोलना!",
+      "sfx": [
+        "key_clink",
+        "sub_boom"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "BUILDUP",
+      "startSec": 7.56,
+      "endSec": 16.56,
+      "caption": "CHABI KHUD TALE MEIN GHUMNE LAGI! 😱",
+      "hinglish": "Hum sabne unki baat ko andhvishwas samjha. Lekin aaj unki barsi ki raat... theek 11 baje, almari ki chabi apne aap taale mein ghoomne lagi!",
+      "hindi": "हम सबने उनकी बात को अंधविश्वास समझा। लेकिन आज उनकी बरसी की रात… ठीक ग्यारह बजे, अलमारी की चाबी अपने आप ताले में घूमने लगी!",
+      "sfx": [],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SUSPENSE",
+      "startSec": 16.56,
+      "endSec": 26.08,
+      "caption": "4 LAAL LIFAAFE... AUR EK ANJAAN BACHCHA! 📩",
+      "hinglish": "Maa ji ka chehra safed pad gaya. Maine kaanpte haathon se almari kholi... andar kapde nahi the. Sirf chaar laal lifaafe... aur ek bachche ki tasveer!",
+      "hindi": "माँ जी का चेहरा सफेद पड़ गया। मैंने काँपते हाथों से अलमारी खोली… अंदर कपड़े नहीं थे। सिर्फ चार लाल लिफाफे… और एक बच्चे की तस्वीर!",
+      "sfx": [
+        "door_creak"
+      ],
+      "silenceDrop": 0.7
+    },
+    {
+      "label": "CLIFFHANGER",
+      "startSec": 26.08,
+      "endSec": 39.82,
+      "caption": "MERI HANDWRITING... LEKIN MAINE LIKHA KAB?! 😨",
+      "hinglish": "Photo ke peeche meri hi handwriting mein likha tha... 'Ise kabhi bahar mat nikalna!' Lekin main toh pehli baar woh photo dekh rahi thi... tabhi mere bilkul peeche se kisi bachche ke ghungroo bajne lage!",
+      "hindi": "फोटो के पीछे मेरी ही हैंडराइटिंग में लिखा था… 'इसे कभी बाहर मत निकालना!' लेकिन मैं तो पहली बार वो तस्वीर देख रही थी… तभी मेरे बिल्कुल पीछे से किसी बच्चे के घुंघरू बजने लगे!",
+      "sfx": [
+        "clock_ticks",
+        "ghungroo"
+      ],
+      "silenceDrop": 0.0
+    }
+  ]
+}

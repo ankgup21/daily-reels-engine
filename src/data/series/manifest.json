@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "ai_zero_ka_aavishkar_p01",
+    "niche": "ai_explainer",
+    "seriesTitle": "Zero Ka Aavishkar",
+    "partLabel": "PART 1",
+    "title": "Zero Se Pehle Bhi Zero Tha — India Ne Duniya Kaise Badli?",
+    "durationSec": 48.57,
+    "voice": "hi-in-training-7",
+    "dataFile": "src/data/series/ai_zero_ka_aavishkar_p01.json",
+    "outputMp4": "out/daily/ai_explainer/zero_ka_aavishkar/part_01.mp4"
+  },
+  {
+    "slug": "ai_pokhran_1998_p01",
+    "niche": "ai_explainer",
+    "seriesTitle": "Pokhran 1998",
+    "partLabel": "PART 1",
+    "title": "Pokhran 1998 — Satellites Ke Beech 3 Bombs Kaise Chhupaye?",
+    "durationSec": 54.95,
+    "voice": "hi-in-training-7",
+    "dataFile": "src/data/series/ai_pokhran_1998_p01.json",
+    "outputMp4": "out/daily/ai_explainer/pokhran_1998/part_01.mp4"
+  },
+  {
+    "slug": "family_dadaji_almari_p01",
+    "niche": "family",
+    "seriesTitle": "Dadaji Ki Band Almari",
+    "partLabel": "PART 1 / 3",
+    "title": "Gyarah Baje Ki Chabi",
+    "durationSec": 39.82,
+    "voice": "Kore",
+    "dataFile": "src/data/series/family_dadaji_almari_p01.json",
+    "outputMp4": "out/daily/family/dadaji_ki_band_almari/part_01.mp4"
+  },
+  {
+    "slug": "family_dadaji_almari_p02",
+    "niche": "family",
+    "seriesTitle": "Dadaji Ki Band Almari",
+    "partLabel": "PART 2 / 3",
+    "title": "Chaar Laal Lifaafe",
+    "durationSec": 46.97,
+    "voice": "Kore",
+    "dataFile": "src/data/series/family_dadaji_almari_p02.json",
+    "outputMp4": "out/daily/family/dadaji_ki_band_almari/part_02.mp4"
+  },
+  {
+    "slug": "family_dadaji_almari_p03",
+    "niche": "family",
+    "seriesTitle": "Dadaji Ki Band Almari",
+    "partLabel": "FINALE 3 / 3",
+    "title": "Aakhiri Lifaafe Ka Sach",
+    "durationSec": 52.62,
+    "voice": "Kore",
+    "dataFile": "src/data/series/family_dadaji_almari_p03.json",
+    "outputMp4": "out/daily/family/dadaji_ki_band_almari/part_03.mp4"
+  },
+  {
+    "slug": "family_moral_papa_phone_p01",
+    "niche": "family",
+    "seriesTitle": "Papa Ka Purana Phone",
+    "partLabel": "MORAL STORY",
+    "title": "Papa Ke Purane Phone Ka Password",
+    "durationSec": 57.4,
+    "voice": "Kore",
+    "dataFile": "src/data/series/family_moral_papa_phone_p01.json",
+    "outputMp4": "out/daily/family/moral_papa_ka_phone/part_01.mp4"
+  },
+  {
+    "slug": "family_puzzle_heere_ka_haar_p01",
+    "niche": "family",
+    "seriesTitle": "Heere Ka Haar",
+    "partLabel": "PUZZLE",
+    "title": "Blackout Mein Heere Ka Haar Kaun Le Gaya?",
+    "durationSec": 43.17,
+    "voice": "Kore",
+    "dataFile": "src/data/series/family_puzzle_heere_ka_haar_p01.json",
+    "outputMp4": "out/daily/family/puzzle_heere_ka_haar/part_01.mp4"
+  },
+  {
+    "slug": "family_logic_500_test_p01",
+    "niche": "family",
+    "seriesTitle": "Dadi Ka ₹500 Test",
+    "partLabel": "LOGIC TWIST",
+    "title": "Dadi Ka ₹500 Wala Test — Double Twist!",
+    "durationSec": 49.1,
+    "voice": "Kore",
+    "dataFile": "src/data/series/family_logic_500_test_p01.json",
+    "outputMp4": "out/daily/family/logic_500_ka_test/part_01.mp4"
+  },
+  {
+    "slug": "animated_chauthi_chai_p01",
+    "niche": "animated",
+    "seriesTitle": "Chauthi Chai Ka Raaz",
+    "partLabel": "PART 1 / 3",
+    "title": "Page 4 Ka Code",
+    "durationSec": 50.02,
+    "voice": "en-us-riko",
+    "dataFile": "src/data/series/animated_chauthi_chai_p01.json",
+    "outputMp4": "out/daily/animated/chauthi_chai_ka_raaz/part_01.mp4"
+  },
+  {
+    "slug": "animated_chauthi_chai_p02",
+    "niche": "animated",
+    "seriesTitle": "Chauthi Chai Ka Raaz",
+    "partLabel": "PART 2 / 3",
+    "title": "Chauthi Chai Ka Raaz",
+    "durationSec": 44.92,
+    "voice": "en-us-riko",
+    "dataFile": "src/data/series/animated_chauthi_chai_p02.json",
+    "outputMp4": "out/daily/animated/chauthi_chai_ka_raaz/part_02.mp4"
+  },
+  {
+    "slug": "animated_chauthi_chai_p03",
+    "niche": "animated",
+    "seriesTitle": "Chauthi Chai Ka Raaz",
+    "partLabel": "FINALE 3 / 3",
+    "title": "Asli Double Bluff",
+    "durationSec": 48.07,
+    "voice": "en-us-riko",
+    "dataFile": "src/data/series/animated_chauthi_chai_p03.json",
+    "outputMp4": "out/daily/animated/chauthi_chai_ka_raaz/part_03.mp4"
+  },
+  {
+    "slug": "horror_do_baje_lakeer_p01",
+    "niche": "horror",
+    "seriesTitle": "Do Baje Ki Lakeer",
+    "partLabel": "PART 1 / 3",
+    "title": "Khaali Khaal",
+    "durationSec": 65.15,
+    "voice": "Algenib",
+    "dataFile": "src/data/series/horror_do_baje_lakeer_p01.json",
+    "outputMp4": "out/daily/horror/do_baje_ki_lakeer/part_01.mp4"
+  },
+  {
+    "slug": "horror_do_baje_lakeer_p02",
+    "niche": "horror",
+    "seriesTitle": "Do Baje Ki Lakeer",
+    "partLabel": "PART 2 / 3",
+    "title": "Chheeni Hui Aawaz",
+    "durationSec": 52.38,
+    "voice": "Algenib",
+    "dataFile": "src/data/series/horror_do_baje_lakeer_p02.json",
+    "outputMp4": "out/daily/horror/do_baje_ki_lakeer/part_02.mp4"
+  },
+  {
+    "slug": "horror_do_baje_lakeer_p03",
+    "niche": "horror",
+    "seriesTitle": "Do Baje Ki Lakeer",
+    "partLabel": "FINALE 3 / 3",
+    "title": "Sindoor Ki Lakeer",
+    "durationSec": 53.75,
+    "voice": "Algenib",
+    "dataFile": "src/data/series/horror_do_baje_lakeer_p03.json",
+    "outputMp4": "out/daily/horror/do_baje_ki_lakeer/part_03.mp4"
+  }
+]

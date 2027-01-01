@@ -1,0 +1,44 @@
+STATUS: REWRITTEN FOR RE-REVIEW (v2 — targeting > 9.0/10)
+NICHE: family
+SUB-CATEGORY: Moral Story (Emotional)
+TITLE: "Papa Ke Purane Phone Ka Password"
+CHARACTER STYLE: sheet_a_family_animated.png (2D animated cast + new Papa & Beta SVG rigs)
+TARGET DURATION: ~42s (~108 words @ rate=+3%, 1080x1920 @ 30fps)
+VOICE: hi-IN-SwaraNeural (Warm emotional female storyteller, rate=+3%, pitch=-1Hz)
+============================================================
+
+[HOOK — 0.0s-5.0s]
+[AMB: soft midnight ceiling-fan hum + faint distant wall clock]
+[SFX: tense wooden door click + gentle phone lock buzz]
+[VISUAL: Cool navy bedroom; Beta stands holding cracked old phone facing Papa with taped glasses corner]
+HINGLISH: "20 saal ke bete ne gusse mein naya iPhone maanga... Papa chup rahe, aur apna purana phone badhakar bole — 'Beta, mere Notes mein se apna bank password dekh le.'"
+HINDI: "बीस साल के बेटे ने गुस्से में नया आईफोन माँगा… पापा चुप रहे, और अपना पुराना फोन बढ़ाकर बोले— बेटा, मेरे नोट्स में से अपना बैंक पासवर्ड देख ले।"
+CAPTION: "Gusse mein iPhone maanga… Papa ne apna phone de diya."
+
+[BUILDUP — 5.0s-15.5s]
+[SFX: glass screen tap + scroll swipe]
+[VISUAL: Extreme close-up of cracked SVG phone screen glowing cold blue; Notes app lines appear one by one]
+HINGLISH: "Password ke neeche ek dusra note khula — title tha: 'Is Saal Ka Hisaab'. Pehli line: Bete ki college fees, 85,000, PAID. Doosri: Bike service, cancel. Teesri: Mera toota chashma..."
+HINDI: "पासवर्ड के नीचे एक दूसरा नोट खुला— टाइटल था: इस साल का हिसाब। पहली लाइन: बेटे की कॉलेज फीस, पचासी हज़ार, पेड। दूसरी: बाइक सर्विस, कैंसल। तीसरी: मेरा टूटा चश्मा…"
+CAPTION: "'Bete ki fees: PAID · Bike: cancel · Mera chashma…'"
+
+[SILENCE DROP + GUT PUNCH — 15.5s-25.5s]
+[SILENCE DROP: 0.75s]
+[SFX: faint soft breath + single warm flute/piano note]
+[VISUAL: Screen zooms on final note line; warm amber light slowly replaces cold blue glow]
+HINGLISH: "Aage likha tha — 'Agle saal dekhunga. Bete ka naya iPhone: Diwali tak save karna hai.' Tabhi bete ko yaad aaya... Papa ka chashma pichhle 6 mahine se tape se juda tha!"
+HINDI: "आगे लिखा था— अगले साल देखूँगा। बेटे का नया आईफोन: दिवाली तक सेव करना है। तभी बेटे को याद आया… पापा का चश्मा पिछले छह महीने से टेप से जुड़ा था!"
+CAPTION: "Papa ka chashma 6 mahine se TAPE se juda tha! 🥺"
+
+[PAYOFF — 25.5s-36.0s]
+[SFX: crisp paper envelope rustle + warm acoustic chord swell]
+[VISUAL: Golden morning sunbeam; Beta slides his own iPhone savings envelope away and hands Papa a new spectacles box]
+HINGLISH: "Usne apna bacha hua pocket-money envelope nikala, iPhone ki zidd khatam ki, aur shaam tak Papa ke table par ek naya chashma rakh diya. Papa kabhi mana nahi karte — bas apna naam list se hata dete hain."
+HINDI: "उसने अपना बचा हुआ पॉकेट-मनी लिफाफा निकाला, आईफोन की ज़िद खत्म की, और शाम तक पापा के टेबल पर एक नया चश्मा रख दिया। पापा कभी मना नहीं करते— बस अपना नाम लिस्ट से हटा देते हैं।"
+CAPTION: "Papa mana nahi karte… apna naam list se hata dete hain ❤️"
+
+[CTA — 36.0s-42.0s]
+[VISUAL: Warm split glow card showing taped old glasses fading into shiny new frame]
+HINGLISH: "Woh ek cheez kya thi jo aapke Papa ne apne liye kabhi nahi li, par aapke liye bina soche le aaye? Comment mein zaroor likhna."
+HINDI: "वो एक चीज़ क्या थी जो आपके पापा ने अपने लिए कभी नहीं ली, पर आपके लिए बिना सोचे ले आए? कमेंट में ज़रूर लिखना।"
+CAPTION: "Papa ne aapke liye kya chhoda? Comment mein likho 👇"

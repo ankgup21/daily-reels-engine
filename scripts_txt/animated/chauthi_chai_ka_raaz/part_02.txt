@@ -1,0 +1,45 @@
+STATUS: FINAL v3 (targeting 9.5+/10)
+NICHE: animated
+SERIES: Chauthi Chai Ka Raaz
+PART: 2 / 3 — "Chauthi Chai Ka Raaz"
+CHARACTER STYLE: sheet_a_family_animated.png (Nakul, Kavya, Boss car silhouette)
+TARGET DURATION: ~42s (~104 words @ rate=+5%, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (Deep calm male narrator, rate=+5%, pitch=-12Hz)
+============================================================
+
+[HOOK — 0.0s-4.8s]
+[AMB: evening roadside tapri murmur + boiling kettle hiss + faint traffic]
+[SFX: crisp cutting-chai glass clink + folder slide]
+[VISUAL: Warm amber roadside Cutting Chai tapri; 4 steaming glasses on wood bench facing Nakul & Kavya]
+HINGLISH: "Jo ladki office mein sabke liye coffee aur slides banati thi… usne chauthi cutting chai rakhte hi 3 saal ke dark secrets table par phenk diye!"
+HINDI: "जो लड़की ऑफिस में सबके लिए कॉफ़ी और स्लाइड्स बनाती थी… उसने चौथी कटिंग चाय रखते ही तीन साल के काले राज़ टेबल पर फेंक दिए!"
+CAPTION: "Chup-chap designer… ya 3 SAAL ka raaz kholne wali? ☕"
+
+[REVEAL — 4.8s-18.0s]
+[SFX: napkin unfold rustle + subtle tension pulse]
+[VISUAL: Kavya taps tiny USB tucked under paper coaster; quick flash of Boss flipping cabin CCTV switch OFF]
+HINGLISH: "Kavya boli — 'Har Tuesday chauthi chai par Boss CCTV off karke fake bills sign karta hai. Aaj uski desk file maine click ki — aur raw audit sheet mere paas pehle se thi!'"
+HINDI: "काव्या बोली— हर मंगलवार चौथी चाय पर बॉस सीसीटीवी ऑफ करके फ़र्ज़ी बिल साइन करता है। आज उसकी डेस्क फाइल मैंने क्लिक की— और असली ऑडिट शीट मेरे पास पहले से थी!"
+CAPTION: "Har Tuesday 'Chauthi Chai' = CCTV OFF + Forgery! 🎥"
+
+[PLAN — 18.0s-26.0s]
+[SFX: crisp glass coaster tap + ID card slap on glass table]
+[VISUAL: Nakul slides glowing ID lanyard beside steaming chai glass; Kavya nods sharply]
+HINGLISH: "Nakul bola — 'Kal board meeting mein use expose karunga!' Tabhi Kavya ki nazar Nakul ke ID card ke peeche ruki…"
+HINDI: "नकुल बोला— कल बोर्ड मीटिंग में उसे एक्सपोज़ करूँगा! तभी काव्या की नज़र नकुल के आईडी कार्ड के पीछे रुकी…"
+CAPTION: "Board plan ready… tabhi ID card par nazar ruki!"
+
+[SILENCE DROP + CHILL CLIFFHANGER — 26.0s-36.0s]
+[SILENCE DROP: 0.8s]
+[SFX: sharp tiny mic-feedback chirp + car central-lock thunk]
+[VISUAL: Macro zoom on blinking RED pinhole LED inside Nakul's ID lanyard → pan to black sedan window rolling up as Boss taps earpiece]
+HINGLISH: "Card ke peeche ek laal mic jal raha tha! Saamne kaali gaadi ka sheesha upar chadha — aur Boss earpiece band karke muskura raha tha!"
+HINDI: "कार्ड के पीछे एक लाल माइक जल रहा था! सामने काली गाड़ी का शीशा ऊपर चढ़ा— और बॉस ईयरपीस बंद करके मुस्कुरा रहा था!"
+CAPTION: "ID card mein RED MIC?! Boss ne sab SUN liya! 😱"
+
+[CTA — 36.0s-42.0s]
+[SFX: low dark bass swell]
+[VISUAL: Split card: 'SAFE' vs 'TRAP' pulsing over boardroom doors]
+HINGLISH: "Ab Nakul bachega ya Kavya fasegi? Comment karo 'SAFE' ya 'TRAP' — Finale Part 3 ke liye follow!"
+HINDI: "अब नकुल बचेगा या काव्या फँसेगी? कमेंट करो सेफ़ या ट्रैप— फ़िनाले पार्ट 3 के लिए फॉलो!"
+CAPTION: "SAFE ya TRAP? Comment karo · Finale Part 3 → FOLLOW"

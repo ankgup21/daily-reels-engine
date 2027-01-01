@@ -2,7 +2,7 @@
 """
 Generate public/voiceover.wav from src/data/reelData.json using either:
   - edge-tts (default free fallback, voice: hi-IN-MadhurNeural, no API key needed)
-  - Gemini API TTS (google-genai SDK, model: gemini-2.5-flash-preview-tts)
+  - Gemini API TTS (google-genai SDK, model: gemini-3.8-flash-tts)
 
 Requirements:
     pip install edge-tts google-genai python-dotenv
@@ -38,9 +38,9 @@ ENV_PATH = ROOT_DIR / ".env"
 DATA_PATH = ROOT_DIR / "src" / "data" / "reelData.json"
 OUTPUT_PATH = ROOT_DIR / "public" / "voiceover.wav"
 
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash-preview-tts"
+DEFAULT_GEMINI_MODEL = "gemini-3.8-flash-tts"
 DEFAULT_GEMINI_VOICE = "Kore"
-DEFAULT_EDGE_VOICE = "hi-IN-MadhurNeural"
+DEFAULT_EDGE_VOICE = "en-IN-NeerjaExpressiveNeural"
 DEFAULT_SAMPLE_RATE = 24000
 
 
@@ -147,7 +147,7 @@ def synthesize_gemini_tts(
     from google import genai
     from google.genai import types
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
 
     response = client.models.generate_content(
         model=model,
@@ -184,8 +184,8 @@ def main() -> None:
     parser.add_argument(
         "--provider",
         choices=["auto", "edge", "gemini"],
-        default="auto",
-        help="TTS backend to use (default: auto).",
+        default="edge",
+        help="TTS backend to use (default: edge, free).",
     )
     parser.add_argument(
         "--voice",
@@ -222,10 +222,7 @@ def main() -> None:
     provider = args.provider
     if provider == "auto":
         env_provider = os.getenv("TTS_PROVIDER", "").strip().lower()
-        if env_provider in {"edge", "gemini"}:
-            provider = env_provider
-        else:
-            provider = "gemini" if has_gemini_key else "edge"
+        provider = env_provider if env_provider in {"edge", "gemini"} else "edge"
 
     if provider == "edge":
         voice_name = (

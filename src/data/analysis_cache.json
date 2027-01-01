@@ -1,0 +1,136 @@
+{
+  "updatedAt": "2027-01-01",
+  "purpose": "Persistent cache of analyzed reference videos, story scores, voice scores, approved assets, and visual audit notes to save time and tokens.",
+  "mandatoryPreRenderGate": "Render PNG still for EVERY scene first -> inspect every scene -> score MUST be > 8.0/10 BEFORE rendering any full MP4.",
+  "referenceBenchmarks": {
+    "family": {
+      "file": "reference/family/reference-02.mp4",
+      "voiceF0Hz": "200-246",
+      "edgeFallback": "hi-IN-SwaraNeural (+4%, -2Hz)",
+      "visualDNA": [
+        "Full-frame illustrated rooms (night blue, wainscoting, window shafts, dining sideboard, gallery wall)",
+        "Large grounded waist-up expressive cast (never floating mid-air torsos)",
+        "Floating golden/dust particles & subtle camera push-ins",
+        "Compact bottom subtitle pill with single highlighted keyword",
+        "Corner pills: series badge left, crimson timestamp/PART badge right, flashback pill"
+      ]
+    },
+    "animated": {
+      "voiceF0Hz": "105-112",
+      "edgeFallback": "hi-IN-MadhurNeural (+4%, -12Hz)"
+    },
+    "horror": {
+      "voiceF0Hz": "147-154",
+      "edgeFallback": "hi-IN-MadhurNeural (-10%, -4Hz)",
+      "style": "Hybrid horror_cast_v2.png + horror_3d_procedural.png (--gl=angle)"
+    }
+  },
+  "approvedVoicesGemini": {
+    "family": { "voice": "Kore", "modelPool": ["gemini-3.8-flash-lite-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts"] },
+    "ai_explainer": { "voice": "hi-in-training-7", "note": "Best overall Hindi pronunciation (9.3/10 sample)" },
+    "animated": { "voice": "en-us-riko", "backup": "Charon", "note": "Do NOT use Riko for horror" },
+    "horror": { "voice": "Algenib", "postFX": "85Hz high-pass + tanh(x*1.9) leveling + 0.44s max pause" },
+    "mythology": { "voice": "Charon", "alt": "hi-in-training-7", "weeklySlot": "Wednesday" }
+  },
+  "storyScores": {
+    "ai_explainer/zero_ka_aavishkar/part_01.txt": 9.4,
+    "ai_explainer/pokhran_1998/part_01.txt": 9.5,
+    "family/moral_papa_ka_phone/part_01.txt": 9.1,
+    "family/puzzle_heere_ka_haar/part_01.txt": 9.6,
+    "family/logic_500_ka_test/part_01.txt": 9.5,
+    "animated/chauthi_chai_ka_raaz/part_01.txt": 9.2,
+    "animated/chauthi_chai_ka_raaz/part_02.txt": 9.5,
+    "animated/chauthi_chai_ka_raaz/part_03.txt": 9.4,
+    "horror/do_baje_ki_lakeer/part_01.txt": 9.3,
+    "horror/do_baje_ki_lakeer/part_02.txt": 9.4,
+    "horror/do_baje_ki_lakeer/part_03.txt": 9.3,
+    "family/dadaji_ki_band_almari/part_01..03.txt": "user-reviewed",
+    "mythology/asli_naya_saal/part_01.txt": 9.2,
+    "animated/aakhiri_message_2026/part_01.txt": 9.25,
+    "mythology/shyam_baba_puja_vidhi/part_01.txt": 9.35,
+    "mythology/shiv_ji_1_jan_2027/part_01.txt": 9.1
+  },
+  "todayAudit2027_01_01": {
+    "shyam_baba_puja_vidhi": { "script": 9.35, "voice": 8.8, "videoV1": 3.5, "videoV2": 4.9, "videoV3": 8.3, "verdict": "PASS_BLOODSHOT_V3", "plate": "public/bloodshot/shyam_altar.png (1080x1920 MetalRT)" },
+    "shiv_ji_1_jan_2027": { "scriptV1": 6.7, "scriptV2": 9.1, "voice": "revoiced_Charon_45.42s", "videoV1": 3.8, "videoV2": 5.5, "videoV3": 8.2, "verdict": "PASS_BLOODSHOT_V3", "plates": ["public/bloodshot/shiv_hero.png", "public/bloodshot/shiv_vessels.png"] },
+    "asli_naya_saal": { "script": 9.20, "voice": 8.9, "videoV1": 3.9, "videoV2": 5.5, "videoV3": 8.2, "verdict": "PASS_BLOODSHOT_V3", "plate": "public/bloodshot/asli_naya_saal.png (1080x1920 MetalRT)" },
+    "horror_do_baje_ki_lakeer": {
+      "scripts": [9.3, 9.4, 9.3],
+      "voices": { "provider": "gemini", "voice": "Algenib", "scores": [7.9, 7.1, 7.0] },
+      "videoProgression": { "v3": 4.4, "v4": 5.9, "v6": 6.8, "v7": 7.7, "v8": 8.0 },
+      "partScoresV8": { "part_01": 7.8, "part_02": 7.8, "part_03": 8.4 },
+      "frameScoresV8": { "p1_s0": 7.9, "p1_s1": 7.9, "p1_s2": 7.2, "p1_s3": 8.1, "p2_s2": 8.1, "p2_s3": 7.5, "p3_s0": 8.3, "p3_s1": 8.6, "p3_s3": 8.3 },
+      "verdict": "PASS_BLOODSHOT_V8",
+      "plates": [
+        "public/bloodshot/horror_doorway.png",
+        "public/bloodshot/horror_doorway_entity.png",
+        "public/bloodshot/horror_doorway_fire.png",
+        "public/bloodshot/horror_bed_empty.png",
+        "public/bloodshot/horror_bed_macro.png",
+        "public/bloodshot/horror_bed_ring.png",
+        "public/bloodshot/horror_almari.png"
+      ]
+    },
+    "aakhiri_message_2026": { "script": 9.25, "voice": 9.1, "videoV1": 3.9, "videoV2": 5.6, "verdict": "RECREATE_FOR_8+", "note": "Next in queue: Bloodshot rooftop night plate or full illustrated scenes" }
+  },
+  "bloodshot": {
+    "path": "/Users/ankitgupta/Downloads/daily reels/bloodshot",
+    "branch": "dev",
+    "cli": "/Users/ankitgupta/.local/bin/bloodshot (0.1.2)",
+    "toolchain": "Blood 0.0.30-c28f09053 + OIDN 2.5.1 (MetalRT arm64)",
+    "status": "verified_pass",
+    "heroStill": {
+      "file": "daily-reels-engine/out/previews/bloodshot_shivling_master_1080x1920.png",
+      "source": "bloodshot/src/examples/flagship/shivling_aarti.blood",
+      "videoReviewerV3": 6.8,
+      "videoReviewerV4": 8.3,
+      "verdict": "PASS (>8.0 gate cleared)",
+      "v5MasterPolish": "Rotated Damru hourglass profile, curled thin saffron petals, forged Kalash collar bands + delicate chains",
+      "warmBench": {
+        "540x960_spp32_adaptive003": "17s total (trace 13.4s, air 1.85s, oidn 1.64s, grade 2.5ms)",
+        "1080x1920_spp48_adaptive0025": "61s total (trace 53.3s, avg 31.6 spp, air 3.3s, oidn 3.0s, grade 7.5ms)"
+      }
+    }
+  },
+  "voiceScores": {
+    "ai_zero_ka_aavishkar_p01": 9.0,
+    "ai_pokhran_1998_p01": 9.0,
+    "family_dadaji_almari_p01": 8.7,
+    "family_dadaji_almari_p02": 8.7,
+    "family_dadaji_almari_p03": 8.8,
+    "family_moral_papa_phone_p01": 8.6,
+    "family_puzzle_heere_ka_haar_p01": 8.8,
+    "family_logic_500_test_p01": 8.9,
+    "animated_chauthi_chai_p01": 8.9,
+    "animated_chauthi_chai_p02": 8.9,
+    "animated_chauthi_chai_p03": 8.7,
+    "horror_do_baje_lakeer_p01": 7.9,
+    "horror_do_baje_lakeer_p02": 7.1,
+    "horror_do_baje_lakeer_p03": 7.0
+  },
+  "dadajiVisualAudit": {
+    "v1FixesAppliedInV2": [
+      "Synced shot cuts strictly to spoken subtitle phrases (eliminated audio/visual drift)",
+      "Replaced cute puppy-like ShadowChild with human EerieGirlSilhouette + arm-raise animation",
+      "Added warm human KavitaWarmPortrait for Part 3 gallery wall reveal",
+      "Grounded waist-up cast firmly to bottom frame edge (eliminated floating torsos)",
+      "Built 5 distinct room backdrops: bedroom, hallway, dining, stormy window, gallery wall"
+    ],
+    "status": "v2_verified",
+    "v2Scores": {
+      "part_01": 8.6,
+      "part_02": 8.5,
+      "part_03": 8.7
+    },
+    "note": "Synced cuts, 5 distinct rooms, grounded waist-up cast, human EerieGirlSilhouette, warm KavitaWarmPortrait, compact highlighted captions."
+  },
+  "weeklySchedule": {
+    "Mon": "ai_explainer (rotate visual styles — pen drawing only when it fits)",
+    "Tue": "family (moral/emotional/interesting)",
+    "Wed": "mythology",
+    "Thu": "animated",
+    "Fri": "family (puzzle/logic)",
+    "Sat": "horror",
+    "Sun": "lyrics_inbox or bonus"
+  }
+}

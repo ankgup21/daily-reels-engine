@@ -1,0 +1,45 @@
+{
+  "title": "DIL KE CHAIN",
+  "artist": "Noir Voxel Romance",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "",
+  "lines": [
+    {
+      "startSec": 0,
+      "endSec": 3.6,
+      "scene": "wall",
+      "text": "देख के तुमको",
+      "accentWord": "तुमको"
+    },
+    {
+      "startSec": 3.6,
+      "endSec": 7.2,
+      "scene": "street",
+      "text": "राहें भी थम गईं",
+      "accentWord": "थम"
+    },
+    {
+      "startSec": 7.2,
+      "endSec": 10.8,
+      "scene": "question",
+      "text": "मेरा क्या होगा",
+      "accentWord": "क्या"
+    },
+    {
+      "startSec": 10.8,
+      "endSec": 14.4,
+      "scene": "street",
+      "text": "सोचो तो जरा",
+      "accentWord": "सोचो"
+    },
+    {
+      "startSec": 14.4,
+      "endSec": 18.0,
+      "scene": "heart_finale",
+      "text": "दिल में दिया जल गया",
+      "accentWord": "दिया"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+STATUS: FINAL v2 (targeting 9.5+/10 — Ekadashi/Mawa-Mishri, Tulsi, Ishaan Kon, Arzi lore)
+NICHE: mythology
+SUB-CATEGORY: Devotion Guide · Khatu Shyam Baba Puja Vidhi
+TITLE: "Khatu Shyam Baba Puja Mein 90% Log Yeh Bhog Galti Karte Hain!"
+CHARACTER STYLE: Custom topic-specific 2D animated rig (ShyamBabaLotusChar + Morpankh + 3 Arrows + Brass Puja Thali + Arzi Scroll)
+TARGET DURATION: ~46s (~122 words, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (edge-tts default, rate=+4%, pitch=-5Hz) | Approved Gemini alt: Charon
+============================================================
+
+[HOOK — 0.0s-3.5s]
+[SFX: temple_bell + shankh]
+[VISUAL: Extreme close-up — glowing golden tilak, morpankh, and flickering brass jyoti illuminating Shyam Baba temple arch]
+HINGLISH: "Khatu Shyam Baba ki puja mein 90% log ek chhoti si bhog galti kar dete hain — kahin aap bhi toh nahi?"
+HINDI: "खाटू श्याम बाबा की पूजा में नब्बे प्रतिशत लोग एक छोटी सी भोग गलती कर देते हैं— कहीं आप भी तो नहीं?"
+CAPTION: "90% log karte hain yeh BHOG GALTI! 🙏"
+
+[STEPS 1-2: DIRECTION & JYOTI — 3.5s-15.0s]
+[AMB: soft cosmic tanpura drone + gentle bansuri flute]
+[SFX: bell_chime]
+[VISUAL: Macro push-in on brass jyoti & rose itra beside card: '1. ISHAAN KON (NORTH-EAST)' | '2. GAY KE GHEE KA DEEPAK + ITRA + MORPANKH']
+HINGLISH: "Pehla — snan karke Baba ki tasveer Ishaan Kon mein rakho, aur poorv ya uttar mukh baitho. Doosra — gay ke ghee ka deepak, gulab itra aur morpankh zaroor arpit karo!"
+HINDI: "पहला— स्नान करके बाबा की तस्वीर ईशान कोण में रखो, और पूर्व या उत्तर मुख बैठो। दूसरा— गाय के घी का दीपक, गुलाब इत्र और मोरपंख ज़रूर अर्पित करो!"
+CAPTION: "1. Ishaan Kon · 2. Ghee Deepak + Itra + Morpankh 🪔"
+
+[STEP 3: TULSI & EKADASHI RULE — 15.0s-27.0s]
+[SFX: bell_chime + warm_chord]
+[VISUAL: Smooth pan across brass bhog thali splitting into 'REGULAR: Kheer-Churma + Tulsi' vs 'EKADASHI: Mawa-Mishri (No Grain!)']
+HINGLISH: "Teesra — aur yahi sabse badi galti hai! Bhog mein Tulsi patta zaroor dalo… par Ekadashi par chawal ki kheer nahi, mawa-mishri chadhaao! Kheer-churma baaki dinon ya Dwadashi par."
+HINDI: "तीसरा— और यही सबसे बड़ी गलती है! भोग में तुलसी पत्ता ज़रूर डालो… पर एकादशी पर चावल की खीर नहीं, मावा-मिश्री चढ़ाओ! खीर-चूरमा बाकी दिनों या द्वादशी पर।"
+CAPTION: "Ekadashi par KHEER nahi · Mawa-Mishri + Tulsi! 🌺"
+
+[SILENCE DROP + STEPS 4-5: ARZI & MANTRA — 27.0s-39.0s]
+[SILENCE DROP: 0.7s]
+[SFX: shankh + warm_chord]
+[VISUAL: Radiant slow zoom onto white paper Arzi tied with red-yellow kalawa beside 3 golden arrows & mantra card 'ॐ श्री श्याम देवाय नमः']
+HINGLISH: "Chautha — safed kagaz par apni manokamna likho aur kalawa baandh kar arzi chadhaao. Paanchwa — sachche bhaav se 'Om Shri Shyam Devaya Namah' japo… Teen Baan Dhari sabki sunte hain!"
+HINDI: "चौथा— सफेद कागज़ पर अपनी मनोकामना लिखो और कलावा बाँध कर अर्ज़ी चढ़ाओ। पाँचवाँ— सच्चे भाव से 'ओम श्री श्याम देवाय नमः' जपो… तीन बाण धारी सबकी सुनते हैं!"
+CAPTION: "4. Kalawa Arzi · 5. ‘ॐ श्री श्याम देवाय नमः’ ❤️"
+
+[CTA — 39.0s-46.0s]
+[SFX: temple_bell]
+[VISUAL: Golden lotus sunrise + glowing badge 'SAVE FOR EKADASHI · PART 2: SAHI ARZI']
+HINGLISH: "Agli Ekadashi ke liye SAVE karo, dil se 'JAI SHRI SHYAM' likho — aur Part 2 mein jaano sahi Arzi kaise likhte hain!"
+HINDI: "अगली एकादशी के लिए सेव करो, दिल से जय श्री श्याम लिखो— और पार्ट टू में जानो सही अर्ज़ी कैसे लिखते हैं!"
+CAPTION: "Save karo · ‘JAI SHRI SHYAM’ 🙏 · Part 2: Arzi"

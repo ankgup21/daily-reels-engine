@@ -1,0 +1,73 @@
+{
+  "yearBadge": "2026",
+  "partBadge": "11:00 PM · PART 1 / 5",
+  "seriesTitle": "Dadaji Ki Band Almari",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "generated/family_mix.wav",
+  "scenes": [
+    {
+      "id": "morning_rule",
+      "sceneType": "dining_day",
+      "startSec": 0.0,
+      "endSec": 3.83,
+      "caption": "Dadaji ne marne se pehle sirf ek baat kahi thi...",
+      "highlightWord": "ek baat",
+      "narration": "दादाजी ने मरने से पहले सिर्फ एक बात कही थी।"
+    },
+    {
+      "id": "locked_door",
+      "sceneType": "flashback_door",
+      "tag": "25 SAAL PEHLE · FLASHBACK",
+      "startSec": 3.83,
+      "endSec": 7.13,
+      "caption": "Store room ki almari kabhi raat ko mat kholna.",
+      "highlightWord": "mat kholna",
+      "narration": "स्टोर रूम की अलमारी कभी रात को मत खोलना।"
+    },
+    {
+      "id": "night_clock",
+      "sceneType": "night_bedroom",
+      "startSec": 7.13,
+      "endSec": 11.09,
+      "caption": "Par thik gyarah baje, chabi apni jagah se gayab thi.",
+      "highlightWord": "gyarah baje",
+      "narration": "पर ठीक ग्यारह बजे, चाबी अपनी जगह से गायब थी।"
+    },
+    {
+      "id": "dining_bulb",
+      "sceneType": "dining_night",
+      "startSec": 11.09,
+      "endSec": 15.07,
+      "caption": "Table par teen thaaliyan thi... par ghar mein sirf do log.",
+      "highlightWord": "teen thaaliyan",
+      "narration": "टेबल पर तीन थालियां थीं, पर घर में सिर्फ दो लोग।"
+    },
+    {
+      "id": "pendulum",
+      "sceneType": "pendulum_clock",
+      "startSec": 15.07,
+      "endSec": 19.33,
+      "caption": "Achanak ghadi ruki... aur peeche se kisi ne mera naam liya.",
+      "highlightWord": "naam liya",
+      "narration": "अचानक घड़ी रुकी, और पीछे से किसी ने मेरा नाम लिया।"
+    },
+    {
+      "id": "moon_shadow",
+      "sceneType": "moon_corridor",
+      "startSec": 19.33,
+      "endSec": 25.27,
+      "caption": "Bahar andhere mein koi khada tha... Part 2 ke liye follow karo.",
+      "highlightWord": "Part 2",
+      "narration": "बाहर अंधेरे में कोई खड़ा था। पार्ट टू के लिए फॉलो करो।"
+    }
+  ],
+  "durationSec": 25.27,
+  "voiceProfile": {
+    "voice": "hi-IN-SwaraNeural",
+    "rate": "+4%",
+    "pitch": "-2Hz",
+    "bgmStyle": "family_mystery"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "animated_aakhiri_message_2026_p01",
+  "durationSec": 44.58,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "generated/series/animated_aakhiri_message_2026_p01_mix.wav",
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "voice": "Orus"
+}

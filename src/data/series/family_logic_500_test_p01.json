@@ -1,0 +1,85 @@
+{
+  "slug": "family_logic_500_test_p01",
+  "niche": "family",
+  "subCategory": "Logic Twist",
+  "seriesTitle": "Dadi Ka ₹500 Test",
+  "partLabel": "LOGIC TWIST",
+  "scriptPath": "family/logic_500_ka_test/part_01.txt",
+  "outputMp4": "out/daily/family/logic_500_ka_test/part_01.mp4",
+  "visualTheme": "logic_500",
+  "title": "Dadi Ka ₹500 Wala Test — Double Twist!",
+  "accent": "#FACC15",
+  "bgTop": "#1F140A",
+  "bgBot": "#422006",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 49.1,
+  "audioFile": "generated/series/family_logic_500_test_p01_mix.wav",
+  "voRawFile": "generated/series/family_logic_500_test_p01_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 10.3,
+      "caption": "₹500 se kamra bharo → Prize ₹50,000! (No candle!)",
+      "hinglish": "Dadi ne teeno bachchon ko 500 rupaye diye — 'Jo kamra poora bhar dega, use 50,000 milenge! Par purani mombatti wali trick mat lagana.'",
+      "hindi": "दादी ने तीनों बच्चों को पाँच सौ रुपये दिए— जो कमरा पूरा भर देगा, उसे पचास हज़ार मिलेंगे! पर पुरानी मोमबत्ती वाली ट्रिक मत लगाना।",
+      "sfx": [],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "ATTEMPTS",
+      "startSec": 10.3,
+      "endSec": 20.66,
+      "caption": "Cardboard ❌ · Gubbaare ❌ · Chhoti: ₹10 ka packet?!",
+      "hinglish": "Bada bhai cardboards laaya — kamra aadha hi bhara. Didi ne gubbaare fulaaye — kone khaali reh gaye. Chhoti par sab hanse — woh sirf 10 rupaye ka packet laayi!",
+      "hindi": "बड़ा भाई कार्डबोर्ड लाया— कमरा आधा ही भरा। दीदी ने गुब्बारे फुलाए— कोने खाली रह गए। छोटी पर सब हँसे— वो सिर्फ दस रुपये का पैकेट लाई!",
+      "sfx": [],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "PAUSE BEAT",
+      "startSec": 20.66,
+      "endSec": 26.31,
+      "caption": "Bina MOMBATTI ke ₹10 se kaise bhara? ⏳",
+      "hinglish": "3 seconds — bina mombatti ke, us ₹10 ke packet ne poora kamra kaise bhara?",
+      "hindi": "तीन सेकंड— बिना मोमबत्ती के, उस दस रुपये के पैकेट ने पूरा कमरा कैसे भरा?",
+      "sfx": [
+        "countdown_ticks"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + DOUBLE TWIST",
+      "startSec": 26.31,
+      "endSec": 40.91,
+      "caption": "₹10 ki AGARBATTI = poora kamra + ₹490 SAVED! ✨",
+      "hinglish": "Usne ghar ki maachis se ek agarbatti jalayi! 10 second mein mehak har kone aur daraz mein bhar gayi — aur usne 490 rupaye Dadi ko wapas kar diye! Dadi boli: 'Asli dimaag kam kharch mein poora kaam kar deta hai!'",
+      "hindi": "उसने घर की माचिस से एक अगरबत्ती जलाई! दस सेकंड में महक हर कोने और दराज़ में भर गई— और उसने चार सौ नब्बे रुपये दादी को वापस कर दिए! दादी बोलीं: असली दिमाग कम खर्च में पूरा काम कर देता है!",
+      "sfx": [
+        "match_strike",
+        "bell_chime",
+        "whoosh"
+      ],
+      "silenceDrop": 0.7
+    },
+    {
+      "label": "CTA",
+      "startSec": 40.91,
+      "endSec": 49.1,
+      "caption": "Mombatti & agarbatti mana! Aap kya laate? COMMENT 👇",
+      "hinglish": "Bina mombatti aur agarbatti ke aap ₹500 mein kya laate? Sabse smart comment pin karunga!",
+      "hindi": "बिना मोमबत्ती और अगरबत्ती के आप पाँच सौ रुपये में क्या लाते? सबसे स्मार्ट कमेंट पिन करूँगा!",
+      "sfx": [
+        "bell_chime"
+      ],
+      "silenceDrop": 0.0
+    }
+  ]
+}

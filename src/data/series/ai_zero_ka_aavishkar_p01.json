@@ -1,0 +1,98 @@
+{
+  "slug": "ai_zero_ka_aavishkar_p01",
+  "niche": "ai_explainer",
+  "subCategory": "History + Scientist + India",
+  "seriesTitle": "Zero Ka Aavishkar",
+  "partLabel": "PART 1",
+  "scriptPath": "ai_explainer/zero_ka_aavishkar/part_01.txt",
+  "outputMp4": "out/daily/ai_explainer/zero_ka_aavishkar/part_01.mp4",
+  "visualTheme": "zero_explainer",
+  "title": "Zero Se Pehle Bhi Zero Tha — India Ne Duniya Kaise Badli?",
+  "accent": "#FBBF24",
+  "bgTop": "#0B1120",
+  "bgBot": "#1E1B4B",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 48.57,
+  "audioFile": "generated/series/ai_zero_ka_aavishkar_p01_mix.wav",
+  "voRawFile": "generated/series/ai_zero_ka_aavishkar_p01_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "hi-in-training-7"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 8.77,
+      "caption": "Babylon ke paas bhi '0' tha… phir INDIA kyun jeeta? 🤯",
+      "hinglish": "Babylonians ke paas bhi zero jaisa nishaan tha — phir duniya India ko credit kyun deti hai? Ek aise rule ki wajah se jisne calculation badal di!",
+      "hindi": "बेबीलोनियंस के पास भी ज़ीरो जैसा निशान था— फिर दुनिया भारत को क्रेडिट क्यों देती है? एक ऐसे नियम की वजह से जिसने कैलकुलेशन बदल दी!",
+      "sfx": [
+        "chalk_strike",
+        "sub_boom"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "BEAT 1: ARYABHATA",
+      "startSec": 8.77,
+      "endSec": 15.72,
+      "caption": "499 CE · Patna · Aryabhata (Place-Value)",
+      "hinglish": "499 CE mein Patna ke Aryabhata ne place-value system banaya — par '0' ka alag symbol nahi diya.",
+      "hindi": "चार सौ निन्यानवे ईस्वी में पटना के आर्यभट्ट ने प्लेस-वैल्यू सिस्टम बनाया— पर ज़ीरो का अलग निशान नहीं दिया।",
+      "sfx": [
+        "whoosh"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "BEAT 2: BRAHMAGUPTA BREAKTHROUGH",
+      "startSec": 15.72,
+      "endSec": 25.63,
+      "caption": "628 CE · Brahmagupta · '0' bana ASLI NUMBER! 📜",
+      "hinglish": "Game badla 628 CE mein — Bhillamala ke Brahmagupta ne pehli baar '0' ko asli number banaya: paanch plus zero paanch, aur paanch minus paanch zero!",
+      "hindi": "गेम बदला छह सौ अट्ठाईस ईस्वी में— भिल्लमाल के ब्रह्मगुप्त ने पहली बार ज़ीरो को असली संख्या बनाया: पाँच प्लस ज़ीरो बराबर पाँच, और पाँच माइनस पाँच ज़ीरो!",
+      "sfx": [
+        "stamp_slam"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "BEAT 3: BINARY ROUTE",
+      "startSec": 25.63,
+      "endSec": 34.54,
+      "caption": "India → Baghdad → Europe → Binary (0/1) 💻",
+      "hinglish": "Yeh idea Al-Khwarizmi se Europe pahuncha — aur baad mein Binary Logic bana! Waise India mein Pingala ne sadiyon pehle hi binary pattern likh diya tha.",
+      "hindi": "यह आइडिया अल-ख़्वारिज़्मी से यूरोप पहुँचा— और बाद में बाइनरी लॉजिक बना! वैसे भारत में पिंगल ने सदियों पहले ही बाइनरी पैटर्न लिख दिया था।",
+      "sfx": [
+        "whoosh"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "SILENCE DROP + PAYOFF",
+      "startSec": 34.54,
+      "endSec": 39.85,
+      "caption": "Sabse bada idea = 'Kuch Nahi' (0) ✨",
+      "hinglish": "Aur aaj duniya ka sabse bada idea — 'kuch nahi' (0) — aapki poori screen chala raha hai.",
+      "hindi": "और आज दुनिया का सबसे बड़ा आइडिया— कुछ नहीं (ज़ीरो)— आपकी पूरी स्क्रीन चला रहा है।",
+      "sfx": [
+        "sub_boom"
+      ],
+      "silenceDrop": 0.55
+    },
+    {
+      "label": "CTA",
+      "startSec": 39.85,
+      "endSec": 48.57,
+      "caption": "0 se divide sahi kiya? Haan/Naa 👇",
+      "hinglish": "Par kya Brahmagupta ne zero se division sahi solve kiya tha? Haan ya naa — comment karo! Part 2 mein unki sabse interesting galti.",
+      "hindi": "पर क्या ब्रह्मगुप्त ने ज़ीरो से डिवीज़न सही सॉल्व किया था? हाँ या ना— कमेंट करो! पार्ट टू में उनकी सबसे दिलचस्प गलती।",
+      "sfx": [],
+      "silenceDrop": 0.0
+    }
+  ]
+}

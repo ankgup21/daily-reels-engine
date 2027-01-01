@@ -1,0 +1,27 @@
+SONG NAME: Aasmani Bazaar (Original Concept Lyric Sheet)
+STYLE: Sky Market Flat-Vector Night Fantasy (reference/lyrics/lyric-video.mp4)
+AUDIO STATUS: Add your matching romantic Hindi/Indie song MP3 inside public/ and set "audioFile" in src/data/skyMarketLyricData.json — OR pick trending audio directly inside Instagram Audio Picker.
+DURATION: 19.0s (1080x1920 @ 30fps)
+============================================================
+
+LYRICS & TIMING:
+
+[0.0s - 3.8s] SCENE: bazaar (Cloud stalls: तारे, चूड़ियाँ, इत्र)
+आसमान में लगी थीं सितारों की दुकानें
+(Aasman mein lagi thi sitaaron ki dukaanein)
+
+[3.8s - 7.6s] SCENE: moon_pour (Boy tilting glowing moon, silver light pouring)
+चाँदनी चुराकर वो झुमके सजा लाया
+(Chaandni churaakar woh jhumke sajaa laaya)
+
+[7.6s - 11.4s] SCENE: rooftop_girl (Girl with glowing crescent moon jhumka)
+छत पर हवाओं में उसका नाम घुल गया
+(Chhat par hawaaon mein uska naam ghul gaya)
+
+[11.4s - 15.2s] SCENE: rooftop_boy (Boy looking across rooftops under power lines)
+दूर से देखता रहा वो चुपचाप रात भर
+(Door se dekhta raha woh chupchaap raat bhar)
+
+[15.2s - 19.0s] SCENE: duet (Silver thread connecting both rooftops)
+इक नज़्म बन गई तेरी और मेरी ख़ामोशी
+(Ik nazm ban gayi teri aur meri khaamoshi)

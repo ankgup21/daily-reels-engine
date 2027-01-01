@@ -1,0 +1,77 @@
+{
+  "slug": "family_dadaji_almari_p03",
+  "niche": "family",
+  "subCategory": "Emotional Mystery",
+  "seriesTitle": "Dadaji Ki Band Almari",
+  "partLabel": "FINALE 3 / 3",
+  "scriptPath": "family/dadaji_ki_band_almari/part_03.txt",
+  "outputMp4": "out/daily/family/dadaji_ki_band_almari/part_03.mp4",
+  "visualTheme": "dadaji_p3",
+  "title": "Aakhiri Lifaafe Ka Sach",
+  "accent": "#FBBF24",
+  "bgTop": "#1E1B4B",
+  "bgBot": "#451A03",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 52.62,
+  "audioFile": "generated/series/family_dadaji_almari_p03_mix.wav",
+  "voRawFile": "generated/series/family_dadaji_almari_p03_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 10.17,
+      "caption": "AAKHRI LIFAAFE MEIN CHHUPA THA DADAJI KA SACH! ❤️",
+      "hinglish": "Aakhiri laal lifaafe mein koi bhoot ka raaz nahi tha... balki Dadaji ka aisa sach chhupa tha, jise sunkar Maa ji ki aankhon mein aansu aa gaye!",
+      "hindi": "आखिरी लाल लिफाफे में किसी भूत का राज़ नहीं था… बल्कि दादाजी का ऐसा सच छुपा था, जिसे सुनकर माँ जी की आँखों में आँसू आ गए!",
+      "sfx": [
+        "warm_chord",
+        "sub_boom"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "REVEAL",
+      "startSec": 10.17,
+      "endSec": 27.19,
+      "caption": "DADAJI NE KAVITA KE LIYE POORA GHAR GIRVI RAKH DIYA! 🥺",
+      "hinglish": "Us lifaafe mein Dadaji ka khat tha... likha tha, 'Kavita meri bhi beti jaisi thi. Uske ilaaj ke liye maine poora ghar girvi rakh diya... lekin use kabhi akela nahi chhoda!' Maa ji ro padi... woh teesri thaali aaj bhi usi ke liye lagati thi!",
+      "hindi": "उस लिफाफे में दादाजी का खत था… लिखा था, 'कविता मेरी भी बेटी जैसी थी। उसके इलाज के लिए मैंने पूरा घर गिरवी रख दिया… लेकिन उसे कभी अकेला नहीं छोड़ा!' माँ जी रो पड़ीं… वो तीसरी थाली आज भी उसी के लिए लगाती थीं!",
+      "sfx": [
+        "paper_flip"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "RESOLUTION",
+      "startSec": 27.19,
+      "endSec": 39.84,
+      "caption": "AB KAVITA KO MIL GAYI APNI JAGAH... ❤️",
+      "hinglish": "Maine Kavita ki tasveer almari se nikaalkar sabke saamne deewar par laga di. Usi pal ghadi ki ruki hui sui chal padi... aur khidki ke bahar woh parchhai dheere-dheere gayab ho gayi!",
+      "hindi": "मैंने कविता की तस्वीर अलमारी से निकालकर सबके सामने दीवार पर लगा दी। उसी पल घड़ी की रुकी हुई सुई चल पड़ी… और खिड़की के बाहर वो परछाई धीरे-धीरे गायब हो गई!",
+      "sfx": [
+        "ghungroo",
+        "warm_chord"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "EMOTIONAL OUTRO",
+      "startSec": 39.84,
+      "endSec": 52.62,
+      "caption": "DADAJI NE SAHI KIYA? YES ❤️ / NO 💔",
+      "hinglish": "Kabhi-kabhi ghar ke sabse purane raaz mein darr nahi... kisi apne ki adhoori kahaani chhupi hoti hai. Aapke hisaab se Dadaji ne sahi kiya? Comment mein YES ya NO likho!",
+      "hindi": "कभी-कभी घर के सबसे पुराने राज़ में डर नहीं… किसी अपने की अधूरी कहानी छुपी होती है। आपके हिसाब से दादाजी ने सही किया? कमेंट में YES या NO लिखो!",
+      "sfx": [
+        "warm_chord"
+      ],
+      "silenceDrop": 0.0
+    }
+  ]
+}

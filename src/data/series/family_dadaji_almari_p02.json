@@ -1,0 +1,76 @@
+{
+  "slug": "family_dadaji_almari_p02",
+  "niche": "family",
+  "subCategory": "Suspense Mystery",
+  "seriesTitle": "Dadaji Ki Band Almari",
+  "partLabel": "PART 2 / 3",
+  "scriptPath": "family/dadaji_ki_band_almari/part_02.txt",
+  "outputMp4": "out/daily/family/dadaji_ki_band_almari/part_02.mp4",
+  "visualTheme": "dadaji_p2",
+  "title": "Chaar Laal Lifaafe",
+  "accent": "#EF4444",
+  "bgTop": "#111827",
+  "bgBot": "#3B0A14",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationSec": 46.97,
+  "audioFile": "generated/series/family_dadaji_almari_p02_mix.wav",
+  "voRawFile": "generated/series/family_dadaji_almari_p02_vo.wav",
+  "voiceProfile": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Kore"
+  },
+  "scenes": [
+    {
+      "label": "HOOK",
+      "startSec": 0.0,
+      "endSec": 8.75,
+      "caption": "PEECHE KOI NAHI THA... SIRF EK PARCHHAI! 😨",
+      "hinglish": "Ghungroo ki awaaz sunte hi maine peeche mudkar dekha... wahan koi nahi tha! Bas deewar par ek chhote bachche ki parchhai thi!",
+      "hindi": "घुंघरू की आवाज़ सुनते ही मैंने पीछे मुड़कर देखा… वहाँ कोई नहीं था! बस दीवार पर एक छोटे बच्चे की परछाई थी!",
+      "sfx": [
+        "ghungroo",
+        "sub_boom"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "ESCALATION",
+      "startSec": 8.75,
+      "endSec": 20.01,
+      "caption": "1998 KA RECORD... EK CHHUPI HUI BETI?! 📄",
+      "hinglish": "Maa ji kaanpte haathon se pehla laal lifaafa kholne lagi. Andar 1998 ka hospital record tha... jismein ek bachchi ka naam likha tha — 'Kavita'!",
+      "hindi": "माँ जी काँपते हाथों से पहला लाल लिफाफा खोलने लगीं। अंदर उन्नीस सौ अट्ठानवे का हॉस्पिटल रिकॉर्ड था… जिसमें एक बच्ची का नाम लिखा था— 'कविता'!",
+      "sfx": [
+        "paper_flip"
+      ],
+      "silenceDrop": 0.0
+    },
+    {
+      "label": "TWIST",
+      "startSec": 20.01,
+      "endSec": 33.62,
+      "caption": "MAA JI KI CHHUPI HUI BEHEN... KAVITA! 😱",
+      "hinglish": "Maa ji ki aankhon mein aansu aa gaye. Woh dheere se boli — 'Beta, Kavita meri badi behen thi... Dadaji ne use hum sabse chhupakar rakha tha!' Tabhi dining table par rakhi teesri thaali apne aap sarak gayi!",
+      "hindi": "माँ जी की आँखों में आँसू आ गए। वो धीरे से बोलीं— 'बेटा, कविता मेरी बड़ी बहन थी… दादाजी ने उसे हम सबसे छुपाकर रखा था!' तभी डाइनिंग टेबल पर रखी तीसरी थाली अपने आप सरक गई!",
+      "sfx": [],
+      "silenceDrop": 0.6
+    },
+    {
+      "label": "CLIFFHANGER",
+      "startSec": 33.62,
+      "endSec": 46.97,
+      "caption": "KHIDKI KE BAHAAR WAHI PARCHHAI! 😨 PART 3 FINALE!",
+      "hinglish": "Maine khidki ki taraf dekha... bahar wahi bachche ki parchhai khadi thi! Aur is baar... usne dheere se meri taraf haath badhaya! Kya woh Kavita thi? Finale Part 3 miss mat karna!",
+      "hindi": "मैंने खिड़की की तरफ देखा… बाहर वही बच्चे की परछाई खड़ी थी! और इस बार… उसने धीरे से मेरी तरफ हाथ बढ़ाया! क्या वो कविता थी? फिनाले पार्ट थ्री मिस मत करना!",
+      "sfx": [
+        "door_slam",
+        "ghungroo",
+        "sub_boom"
+      ],
+      "silenceDrop": 0.0
+    }
+  ]
+}

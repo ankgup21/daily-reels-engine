@@ -1,0 +1,58 @@
+{
+  "partBadge": "PART 1 / 12",
+  "subBadge": "NEW STORY",
+  "handle": "@dailyreels.hindi",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "audioFile": "generated/animated_mix.wav",
+  "scenes": [
+    {
+      "id": "door_open",
+      "sceneType": "doorway",
+      "startSec": 0.0,
+      "endSec": 3.37,
+      "caption": "Sab khatam ho gaya... siwaye ek sawaal ke.",
+      "narration": "सब खत्म हो गया, सिवाय एक सवाल के।"
+    },
+    {
+      "id": "office_table",
+      "sceneType": "mediation",
+      "startSec": 3.37,
+      "endSec": 6.66,
+      "caption": "Boss ne promotion ke saath file table par rakhi.",
+      "narration": "बॉस ने प्रमोशन के साथ फाइल टेबल पर रखी।"
+    },
+    {
+      "id": "ring_box",
+      "sceneType": "jewellery_box",
+      "startSec": 6.66,
+      "endSec": 10.45,
+      "caption": "Par uss laal dibbi mein woh cheez nahi thi jo sabne socha.",
+      "narration": "पर उस लाल डिब्बी में वो चीज़ नहीं थी जो सबने सोचा।"
+    },
+    {
+      "id": "sofa_truth",
+      "sceneType": "sofa",
+      "startSec": 10.45,
+      "endSec": 13.92,
+      "caption": "Kavya ne chupchaap saari sacchai record kar li thi.",
+      "narration": "काव्या ने चुपचाप सारी सच्चाई रिकॉर्ड कर ली थी।"
+    },
+    {
+      "id": "chai_finale",
+      "sceneType": "cutting_chai",
+      "startSec": 13.92,
+      "endSec": 21.22,
+      "caption": "Har Sunday do cutting chai... aur ek shatranj ki baazi.",
+      "narration": "हर संडे दो कटिंग चाय, और एक शतरंज की बाज़ी। पार्ट टू के लिए फॉलो करो।"
+    }
+  ],
+  "durationSec": 21.22,
+  "voiceProfile": {
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+4%",
+    "pitch": "-12Hz",
+    "bgmStyle": "animated_drama"
+  }
+}

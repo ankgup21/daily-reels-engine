@@ -1,0 +1,38 @@
+STATUS: REWRITTEN FOR RE-REVIEW (v2 — targeting > 9.0/10)
+NICHE: animated
+SERIES: Chauthi Chai Ka Raaz
+PART: 1 / 3 — "Page 4 Ka Code"
+CHARACTER STYLE: sheet_a_family_animated.png (Nakul, Boss, Tanya silhouette)
+TARGET DURATION: ~42s (~112 words @ rate=+5%, 1080x1920 @ 30fps)
+VOICE: hi-IN-MadhurNeural (Deep calm male narrator, rate=+5%, pitch=-12Hz)
+============================================================
+
+[HOOK — 0.0s-4.8s]
+[AMB: sterile corporate AC hum + distant muffled keyboard clatter]
+[SFX: heavy leather file thud + crisp rubber stamp slam]
+[VISUAL: Boss cabin; mahogany desk with brass clock ticking; Boss leans forward pushing red-stamped folder toward Nakul]
+HINGLISH: "30 lakh ka promotion, par sirf 60 second — Boss ne Nakul ke aage file patak kar kaha: 'Page 4 mat padhna, bas sign karo!'"
+HINDI: "तीस लाख का प्रमोशन, पर सिर्फ साठ सेकंड— बॉस ने नकुल के आगे फाइल पटक कर कहा: पेज चार मत पढ़ना, बस साइन करो!"
+CAPTION: "30 Lakh · 60 sec · 'Page 4 mat padhna!' 💼😳"
+
+[CLUE — 4.8s-16.5s]
+[SFX: crisp paper flip + sharp pen hover click]
+[VISUAL: Macro close-up zooming onto tiny footer stamp 'APPROVAL ID: EMP-407 — TANYA VERMA' glowing crimson]
+HINGLISH: "Nakul auditor tha — usne pen roka aur seedha chauthe panne ke kone mein dekha. Wahan do crore ke fake bill ki approval ID chhupi thi — aur naam tha uski junior Tanya ka, jise kal hi HR notice mila tha!"
+HINDI: "नकुल ऑडिटर था— उसने पेन रोका और सीधा चौथे पन्ने के कोने में देखा। वहाँ दो करोड़ के फ़र्ज़ी बिल की अप्रूवल आईडी छुपी थी— और नाम था उसकी जूनियर तान्या का, जिसे कल ही एचआर नोटिस मिला था!"
+CAPTION: "2 Crore ka fake bill… naam: JUNIOR TANYA! 📄"
+
+[SILENCE DROP + TWIST — 16.5s-30.5s]
+[SILENCE DROP: 0.65s]
+[SFX: low desk phone buzz + sharp camera shutter ping]
+[VISUAL: Under-desk POV; Nakul's phone lights up showing a freshly snapped photo of the EXACT Page 4 sitting on Boss's desk]
+HINGLISH: "Agar Nakul sign karta, toh poora blame Tanya par girta. Tabhi table ke neeche uska phone baja — screen par usi file ke chauthe panne ki taazi photo thi! Message tha: 'Sign mat karo. Chauthi cutting chai par milo. Akela.'"
+HINDI: "अगर नकुल साइन करता, तो पूरा इल्ज़ाम तान्या पर गिरता। तभी टेबल के नीचे उसका फोन बजा— स्क्रीन पर उसी फाइल के चौथे पन्ने की ताज़ी फोटो थी! मैसेज था: साइन मत करो। चौथी कटिंग चाय पर मिलो। अकेला।"
+CAPTION: "File ki TAAZI photo phone par?! 'Chauthi chai par milo.' 📱"
+
+[SUSPENSE CLOSE — 30.5s-42.0s]
+[SFX: deep bass drop + ticking cabin clock echo]
+[VISUAL: Nakul slowly closes folder; camera whips to cabin glass wall where a blurry silhouette turns away holding a tray]
+HINGLISH: "Bina cabin chhode, andar rakhi file ki photo kisi ne bahar bhej di thi! Boss ke apne cabin se yeh photo kisne kheench kar bheji? Comment mein guess karo — Part 2 ke liye follow!"
+HINDI: "बिना केबिन छोड़े, अंदर रखी फाइल की फोटो किसी ने बाहर भेज दी थी! बॉस के अपने केबिन से यह फोटो किसने खींचकर भेजी? कमेंट में गेस करो— पार्ट टू के लिए फॉलो!"
+CAPTION: "Photo kisne kheench kar bheji? Comment + Part 2 → FOLLOW"
